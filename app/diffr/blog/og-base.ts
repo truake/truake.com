@@ -130,6 +130,10 @@ export const OG_BASE_SLUGS = new Set<string>([
   'maritime-harbor-edc-brand-guide',
   'wimb-milan-espresso-brand-guide',
   'styling-tokyo-sartorial-brand-guide',
+  'diptyque-vs-jo-malone-brand-guide',
+  'canada-goose-vs-mackage-brand-guide',
+  'hoka-clifton-vs-bondi-brand-guide',
+  'le-labo-santal-33-vs-another-13-brand-guide',
   '54321-packing-method-brand-guide',
   // Aritzia / athleisure rescue pages (2026-09-15)
   'wilfred-brand-guide',
