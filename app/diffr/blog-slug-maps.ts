@@ -111,6 +111,9 @@ export const BLOG_SLUG_TO_START: Record<string, string> = {
   'maritime-harbor-edc-brand-guide': 'maritime-harbor-edc-kit',
   'wimb-milan-espresso-brand-guide': 'wimb-milan-espresso-kit',
   'styling-tokyo-sartorial-brand-guide': 'styling-tokyo-sartorial-kit',
+  'pilot-aviation-edc-brand-guide': 'pilot-aviation-edc-kit',
+  'wimb-seoul-studio-charms-brand-guide': 'wimb-seoul-studio-charms-kit',
+  'styling-technical-gorpcore-brand-guide': 'styling-technical-gorpcore-kit',
 }
 
 /** Inverse map: start funnel slug → SEO-canonical blog post slug. */

@@ -44,6 +44,7 @@ export const posts: BlogPost[] = [
 <h2 id="edc">EDC Scenes</h2>
 <p>Everyday carry flat lays &mdash; knives, watches, pens, and carry bags with one Japanese or Western specialist per slot.</p>
 <ul>
+<li><a href="/diffr/blog/pilot-aviation-edc-brand-guide">Commercial Pilot &amp; Flight-Deck Transit EDC</a> (preset 221)</li>
 <li><a href="/diffr/blog/maritime-harbor-edc-brand-guide">Maritime Coastal &amp; Harbor Field EDC</a> (preset 214)</li>
 <li><a href="/diffr/blog/urban-architect-edc-brand-guide">Urban Architect &amp; Draftsman EDC</a> (preset 209)</li>
 <li><a href="/diffr/blog/alpine-winter-edc-brand-guide">Alpine Winter EDC</a> (preset 204)</li>
@@ -75,6 +76,7 @@ export const posts: BlogPost[] = [
 <h2 id="wimb">WIMB Scenes</h2>
 <p>What&rsquo;s in my bag spills &mdash; luxury card lanes, compact cameras, beauty tint, and travel pain relief without brand monopolies.</p>
 <ul>
+<li><a href="/diffr/blog/wimb-seoul-studio-charms-brand-guide">Seoul Seongsu-dong Studio Carry &amp; Tactile Artisan Charms</a> (preset 222)</li>
 <li><a href="/diffr/blog/wimb-milan-espresso-brand-guide">Milanese Gallery &amp; Espresso Stroll WIMB</a> (preset 215)</li>
 <li><a href="/diffr/blog/wimb-rainy-london-commute-brand-guide">Rainy London Commute WIMB</a> (preset 210)</li>
 <li><a href="/diffr/blog/wimb-parisian-cafe-brand-guide">Parisian Cafe Tote WIMB</a> (preset 203)</li>
@@ -98,6 +100,7 @@ export const posts: BlogPost[] = [
 <h2 id="ootd">OOTD Scenes</h2>
 <p>Outfit flat lays &mdash; trousers, layers, footwear, and accessories with one brand per wardrobe slot.</p>
 <ul>
+<li><a href="/diffr/blog/styling-technical-gorpcore-brand-guide">Technical Commuter &amp; Contemporary Gorpcore Winter Layering</a> (preset 223)</li>
 <li><a href="/diffr/blog/styling-tokyo-sartorial-brand-guide">Downtown Tokyo Sartorial Casual OOTD</a> (preset 216)</li>
 <li><a href="/diffr/blog/styling-ivy-prep-autumn-brand-guide">Ivy-Prep &amp; Heritage Menswear OOTD</a> (preset 211)</li>
 <li><a href="/diffr/blog/styling-nordic-knitwear-brand-guide">Nordic Knitwear &amp; Tailored Wool OOTD</a> (preset 202)</li>
@@ -10124,6 +10127,95 @@ Diffr ends with: here is what you get.</p>
 </tbody></table>
 
 <p>Explore the 4-brand niche perfume lineup (Le Labo, MFK, Creed, D.S. &amp; Durga) on preset 220 in <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr</a>.</p>
+`.trim(),
+  },
+  {
+    slug: 'pilot-aviation-edc-brand-guide',
+    title: 'Commercial Pilot & Flight-Deck Transit EDC: 10 Zero-Filler Essentials (Preset 221)',
+    description: 'One-brand-per-slot pilot EDC: IWC Pilot\'s Watch Mark XX, Benchmade 940 Osborne, SureFire Stiletto Pro, Fisher Space Pen AG7, Dango M1 Maverick, mophie powerstation plus 10K, Bowers & Wilkins Px7 S2e, Randolph Aviator 55mm, Briggs & Riley @work Medium Cargo Backpack, and CamelBak Forge Flow.',
+    date: '2026-11-30',
+    readTime: '6 min read',
+    tags: ['EDC', 'pilot EDC', 'IWC Mark XX', 'Randolph Aviator', 'Benchmade 940', 'Briggs & Riley', 'one brand per slot', 'scene series'],
+    category: 'product',
+    excerpt: 'Ten flight-deck and crew-transit essentials across ten distinct heritage makers—anti-magnetic pilot horology, headset-friendly bayonet aviators, pressurized logbook ink, and ballistic crew luggage.',
+    content: `
+<p>Long-haul flight-deck rosters demand gear that works at 38,000 feet, clears terminal security smoothly, and survives hotel-to-cockpit deadheads without a single wasted ounce. This ten-slot <strong>Commercial Pilot &amp; Flight-Deck Transit EDC</strong> (preset 221) assigns one specialist maker to every slot with zero brand overlap.</p>
+
+<h2>Slot-by-Slot Brand Breakdown</h2>
+<ul>
+<li><strong>Horology &mdash; IWC Schaffhausen</strong>: Pilot&apos;s Watch Mark XX (IW328201) with soft-iron anti-magnetic inner case and 120-hour power reserve.</li>
+<li><strong>Cutting Tool &mdash; Benchmade</strong>: 940 Osborne Folding Knife in anodized green aluminum and CPM-S30V reverse-tanto blade.</li>
+<li><strong>Illumination &mdash; SureFire</strong>: Stiletto Pro (PLR-B) flat-body 1,000-lumen pocket light for pre-flight walk-arounds.</li>
+<li><strong>Writing Instrument &mdash; Fisher Space Pen</strong>: AG7 Original Astronaut Chrome pressurized ballpoint for upside-down cockpit logbooks.</li>
+<li><strong>Wallet &mdash; Dango Products</strong>: M1 Maverick Billet Wallet in CNC-machined 6061 aluminum and top-grain leather.</li>
+<li><strong>Power Bank &mdash; mophie</strong>: powerstation plus 10K with integrated USB-C and Lightning cables for zero-tangle crew charging.</li>
+<li><strong>Audio &mdash; Bowers &amp; Wilkins</strong>: Px7 S2e Wireless ANC Over-Ear Headphones for quiet deadhead rest.</li>
+<li><strong>Eyewear &mdash; Randolph Engineering</strong>: Aviator 55mm Matte Chrome with bayonet temples engineered to fit under aviation headsets.</li>
+<li><strong>Carry Pack &mdash; Briggs &amp; Riley</strong>: @work Medium Cargo Backpack in ballistic nylon with Slip-Through luggage pass-through.</li>
+<li><strong>Hydration &mdash; CamelBak</strong>: Forge Flow 16oz vacuum-insulated travel mug with self-sealing cap for turbulence-safe coffee.</li>
+</ul>
+
+<h2>Swap Any Slot Live</h2>
+<p>Open preset 221 directly in <a href="/diffr/start/pilot-aviation-edc-kit">Diffr&apos;s interactive Pilot EDC Kit</a> or download <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to swap the watch, pen, or pack against real brand alternatives.</p>
+`.trim(),
+  },
+  {
+    slug: 'wimb-seoul-studio-charms-brand-guide',
+    title: 'Seoul Seongsu-dong Studio Carry & Tactile Artisan Charms WIMB: 10 Picks (Preset 222)',
+    description: 'One-brand-per-slot Seoul WIMB: Lemaire Small Croissant Bag, Tamburins The Egg Lip Balm, Nonfiction Santal Cream, Ricola Alpin Peppermint, Hobonichi Techo A6, Native Union 5000mAh power bank, Hender Scheme key charm, Matin Kim Accordion Wallet, Nothing Ear (open), and Maison Louis Marie No.04.',
+    date: '2026-11-30',
+    readTime: '6 min read',
+    tags: ['WIMB', 'Seoul WIMB', 'Lemaire Croissant', 'Tamburins', 'Nonfiction', 'Hender Scheme', 'Matin Kim', 'one brand per slot', 'scene series'],
+    category: 'product',
+    excerpt: 'Inside a Seongsu-dong creative director bag—soft Dark Chocolate nappa leather, raw Japanese veg-tan charms, Seoul botanical scents, Hobonichi planning, and open-ear studio audio.',
+    content: `
+<p>Between showroom visits, espresso stops, and late studio critiques in Seoul&apos;s Seongsu-dong, every object inside your bag earns its keep through both utility and tactile craft. This ten-slot <strong>Seoul Studio Carry &amp; Tactile Artisan Charms WIMB</strong> (preset 222) curates ten distinct Korean, Japanese, and European makers with zero repeats.</p>
+
+<h2>Slot-by-Slot Brand Breakdown</h2>
+<ul>
+<li><strong>Main Bag &mdash; Lemaire</strong>: Small Croissant Bag in Dark Chocolate supple nappa leather.</li>
+<li><strong>Lip Care &mdash; Tamburins</strong>: The Egg Lip Balm in Rose Woody—sculptural pebble case for instant desk-to-street hydration.</li>
+<li><strong>Hand Care &mdash; Nonfiction</strong>: Santal Cream Hand Cream 50mL blending sandalwood, vetiver, and fig.</li>
+<li><strong>Mint Tin &mdash; Ricola</strong>: Alpin Peppermint Click-Box for clean pocket breath control between meetings.</li>
+<li><strong>Planner &mdash; Hobonichi</strong>: Techo Planner A6 English edition with Tomoe River fountain-pen-friendly paper.</li>
+<li><strong>Power Bank &mdash; Native Union</strong>: Fast GaN Magnetic Power Bank 5000mAh in slate-minimalist finish.</li>
+<li><strong>Bag Charm &mdash; Hender Scheme</strong>: Leather River Key Clip &amp; Flower Charm in raw vegetable-tanned cowhide that patinas over time.</li>
+<li><strong>Card Wallet &mdash; Matin Kim</strong>: Accordion Metal Plate Card Wallet in brushed steel and black leather.</li>
+<li><strong>Audio &mdash; Nothing</strong>: Ear (open) White open-ear acoustic hooks for all-day studio awareness.</li>
+<li><strong>Fragrance &mdash; Maison Louis Marie</strong>: No.04 Bois de Balincourt 15mL Perfume Oil rollerball for warm cedar-sandalwood touch-ups.</li>
+</ul>
+
+<h2>Swap Any Slot Live</h2>
+<p>Explore preset 222 in <a href="/diffr/start/wimb-seoul-studio-charms-kit">Diffr&apos;s interactive Seoul Studio WIMB Kit</a> or open it in <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to customize every charm and scent slot.</p>
+`.trim(),
+  },
+  {
+    slug: 'styling-technical-gorpcore-brand-guide',
+    title: 'Technical Commuter & Contemporary Gorpcore Winter Layering OOTD: 9 Makers (Preset 223)',
+    description: 'One-brand-per-slot winter gorpcore OOTD: Arc\'teryx Veilance Monitor Coat, Goldwin High Loft Fleece, Icebreaker 200 Oasis LS Crewe, Gramicci Cordura Relaxed Pant, Roa Hiking Andreas Boots, Fidlock V-Buckle Belt, Klättermusen Mysse 3.0 Cap, Suunto Race Titanium, and D.S. & Durga Radio Bombay.',
+    date: '2026-11-30',
+    readTime: '6 min read',
+    tags: ['OOTD', 'gorpcore', 'Arc\'teryx Veilance', 'Goldwin', 'Roa Hiking', 'Gramicci', 'Klättermusen', 'one brand per slot', 'scene series'],
+    category: 'product',
+    excerpt: 'Nine distinct technical apparel, footwear, hardware, and niche fragrance houses engineered for freezing winter city commutes—zero brand overlap from shell to sole.',
+    content: `
+<p>Modern winter gorpcore works best when architectural tailoring meets genuine alpine hardware without looking like a walking billboard for one brand. This nine-slot <strong>Technical Commuter &amp; Contemporary Gorpcore Winter Layering OOTD</strong> (preset 223) pairs nine independent specialists from base layer to scent.</p>
+
+<h2>Slot-by-Slot Brand Breakdown</h2>
+<ul>
+<li><strong>Outer Shell &mdash; Arc&apos;teryx Veilance</strong>: Monitor Coat in Black—taped 3L GORE-TEX fishtail parka with clean, logo-free seams.</li>
+<li><strong>Mid Layer &mdash; Goldwin</strong>: High Loft Fleece Jacket in Ink Navy for compressible dead-air warmth.</li>
+<li><strong>Base Layer &mdash; Icebreaker</strong>: 200 Oasis Long Sleeve Crewe in Black 100% merino wool for breathable thermoregulation.</li>
+<li><strong>Trousers &mdash; Gramicci</strong>: Cordura Relaxed Pant in Olive—gusseted climbing cut in abrasion-resistant nylon blend.</li>
+<li><strong>Footwear &mdash; Roa Hiking</strong>: Andreas Leather Hybrid Hiking Boots with Vibram Megagrip lugged outsoles.</li>
+<li><strong>Hardware Belt &mdash; Fidlock</strong>: V-Buckle 25mm Webbing Belt in Black with instant magnetic-mechanical release.</li>
+<li><strong>Headwear &mdash; Kl&auml;ttermusen</strong>: Mysse 3.0 Waterproof Cap built for sleet and high wind.</li>
+<li><strong>Wrist Instrument &mdash; Suunto</strong>: Race Titanium Charcoal GPS watch with sapphire crystal and AMOLED display.</li>
+<li><strong>Scent &mdash; D.S. &amp; Durga</strong>: Radio Bombay Eau de Parfum 50mL—warm radiant sandalwood, cedar, and copper accord.</li>
+</ul>
+
+<h2>Swap Any Slot Live</h2>
+<p>Test or swap any layer in <a href="/diffr/start/styling-technical-gorpcore-kit">Diffr&apos;s interactive Technical Gorpcore Kit</a> (preset 223) or open it in <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a>.</p>
 `.trim(),
   },
 ]

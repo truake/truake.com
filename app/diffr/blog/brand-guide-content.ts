@@ -353,6 +353,12 @@ export const BLOG_TLDR: Record<string, string> = {
     'Bottom line: Hoka Clifton 9 is the lighter, snappier daily runner and all-around walking shoe (8.7 oz, balanced EVA), while Hoka Bondi 8 is the maximum-plush tank for standing 10+ hours on concrete and recovery miles. Live 4-brand rotation on preset 219 below.',
   'le-labo-santal-33-vs-another-13-brand-guide':
     'Bottom line: Le Labo Santal 33 is a bold, unmistakable sandalwood-cedar-leather statement with strong projection, while Another 13 is a sheer, magnetic Ambroxan + pear skin-scent that draws closer-range compliments without announcing itself across the room. Live 4-brand niche kit on preset 220 below.',
+  'pilot-aviation-edc-brand-guide':
+    'Bottom line: A 10-slot flight-deck and crew-transit EDC built for zero redundancy across 10 heritage makers—combining the IWC Pilot\'s Watch Mark XX, Randolph Aviator 55mm, Fisher AG7 pressurized pen, SureFire Stiletto Pro, and Briggs & Riley @work Medium Cargo Backpack. Explore preset 221 below.',
+  'wimb-seoul-studio-charms-brand-guide':
+    'Bottom line: A 10-slot Seongsu-dong creative director bag carry uniting tactile Korean and Japanese craftsmanship—featuring the Lemaire Small Croissant Bag in Dark Chocolate, Hender Scheme leather charm, Tamburins Egg Lip Balm, Nonfiction Santal Cream, Hobonichi A6, and Nothing Ear (open). Explore preset 222 below.',
+  'styling-technical-gorpcore-brand-guide':
+    'Bottom line: A 9-slot winter technical commuter system with 9 distinct outdoor and fragrance houses—pairing the Arc\'teryx Veilance Monitor Coat, Goldwin High Loft Fleece, Icebreaker 200 Oasis base layer, Gramicci Cordura pants, and Roa Hiking Andreas boots. Explore preset 223 below.',
 }
 
 export interface FaqItem {
@@ -3867,6 +3873,36 @@ export const BLOG_FAQ: Record<string, FaqItem[]> = {
     {
       q: 'Do Santal 33 and Another 13 last equally long?',
       a: 'Both are long-lasting EDPs (8+ hours on skin and days on coats), though Another 13 can cause temporary nose-blindness to the wearer while still projecting to people nearby.',
+    },
+  ],
+  'pilot-aviation-edc-brand-guide': [
+    {
+      q: 'Why do pilots pair Randolph Aviators with a leather-strap IWC Mark XX?',
+      a: 'Randolph Engineering Aviators use thin bayonet temples engineered to slip comfortably under aviation headsets without breaking ear-cup acoustic seals, while the IWC Mark XX features anti-magnetic soft-iron shielding and 6 bar water resistance.',
+    },
+    {
+      q: 'Can the Briggs & Riley @work Medium Cargo Backpack fit under a regional jet seat?',
+      a: 'Yes, its structured ballistic nylon frame fits standard under-seat clearances while keeping a 16-inch laptop, Bowers & Wilkins Px7 S2e headphones, and flight-deck pouches organized.',
+    },
+  ],
+  'wimb-seoul-studio-charms-brand-guide': [
+    {
+      q: 'How does the Hender Scheme key clip pair with the Lemaire Small Croissant Bag?',
+      a: 'The raw vegetable-tanned Hender Scheme leather key clip and flower charm clip onto the knotted strap ring of the Dark Chocolate Lemaire Croissant Bag, developing a warm patina that contrasts with supple nappa leather.',
+    },
+    {
+      q: 'Why choose Nothing Ear (open) for a Seoul studio carry?',
+      a: 'Open-ear acoustic hooks keep you aware of studio conversations and Seongsu-dong street traffic while delivering clear audio without ear-canal fatigue.',
+    },
+  ],
+  'styling-technical-gorpcore-brand-guide': [
+    {
+      q: 'How do the 3 upper layers in this gorpcore system work together?',
+      a: 'An Icebreaker 200 Oasis merino base layer manages moisture, the Goldwin High Loft Fleece traps dead-air warmth, and the Arc\'teryx Veilance Monitor Coat seals out freezing wind and sleet with a taped GORE-TEX shell.',
+    },
+    {
+      q: 'Why pair Roa Hiking Andreas boots with Gramicci Cordura pants?',
+      a: 'The wide-leg Gramicci Cordura Relaxed Pant drapes cleanly over the Vibram Megagrip lug sole and Kudu-leather upper of the Roa Andreas boot, balancing city proportion with icy-pavement traction.',
     },
   ],
 }

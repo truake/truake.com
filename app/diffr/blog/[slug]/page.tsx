@@ -176,6 +176,9 @@ export const BLOG_SLUG_TO_PRESET: Record<string, number> = {
   'canada-goose-vs-mackage-brand-guide': 218,
   'hoka-clifton-vs-bondi-brand-guide': 219,
   'le-labo-santal-33-vs-another-13-brand-guide': 220,
+  'pilot-aviation-edc-brand-guide': 221,
+  'wimb-seoul-studio-charms-brand-guide': 222,
+  'styling-technical-gorpcore-brand-guide': 223,
 }
 
 export async function generateStaticParams() {
