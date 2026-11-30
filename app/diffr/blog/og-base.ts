@@ -156,6 +156,10 @@ export const OG_BASE_SLUGS = new Set<string>([
   'vuori-vs-alo-brand-guide',
   'aesop-vs-le-labo-brand-guide',
   'rimowa-vs-away-brand-guide',
+  // Daily Scene Series (2026-11-30)
+  'pilot-aviation-edc-brand-guide',
+  'wimb-seoul-studio-charms-brand-guide',
+  'styling-technical-gorpcore-brand-guide',
 ])
 
 export function ogBaseUrl(slug: string): string | null {
