@@ -739,8 +739,8 @@ export const posts: BlogPost[] = [
   },
   {
     slug: 'who-owns-alo-yoga-brand-guide',
-    title: 'Who Owns Alo Yoga? Color Image Apparel, Sister Brand & Honest Verdict',
-    description: 'Who owns Alo Yoga? Color Image Apparel, Inc. — the privately held Los Angeles company founded by Danny Harris and Marco DeGeorge that also owns Bella+Canvas. Full ownership, fabric lines (Airlift vs Airbrush), and what to buy instead.',
+    title: 'Who Owns Alo Yoga in 2026? Color Image Apparel & Best Alternatives',
+    description: 'Alo Yoga is owned by privately held Color Image Apparel, Inc. (co-founded by Danny Harris & Marco DeGeorge alongside Bella+Canvas). Full 2026 ownership, Airlift vs Airbrush, and how it compares to Lululemon & Vuori.',
     date: '2026-11-16',
     readTime: '7 min read',
     tags: ['who owns alo yoga', 'who owns alo', 'alo yoga parent company', 'alo vs lululemon', 'alo airlift vs airbrush', 'athleisure', 'womens activewear', 'one brand rule'],
@@ -827,8 +827,8 @@ export const posts: BlogPost[] = [
   },
   {
     slug: 'alo-yoga-vs-lululemon-brand-guide',
-    title: 'Alo Yoga vs Lululemon: Airlift vs Align, Quality & Which Wins Each Slot',
-    description: 'Alo Yoga vs Lululemon compared honestly: Airlift vs Align (Nulu), Airbrush vs Wunder Train, Accolade vs Scuba pilling, sizing, and which brand actually earns each activewear slot.',
+    title: 'Alo Yoga vs Lululemon (2026): Quality, Pilling & Which Wins Each Slot',
+    description: 'Alo Yoga vs Lululemon compared in 2026: Airlift vs Align Nulu, Airbrush vs Wunder Train, Accolade vs Scuba pilling, sizing, and which brand actually lasts longer.',
     date: '2026-11-16',
     readTime: '7 min read',
     tags: ['alo yoga vs lululemon', 'alo vs lululemon', 'alo airlift vs lululemon align', 'lululemon wunder train', 'athleisure', 'womens activewear', 'one brand rule'],
@@ -1109,8 +1109,8 @@ export const posts: BlogPost[] = [
   },
   {
     slug: 'vuori-vs-alo-brand-guide',
-    title: 'Vuori vs Alo Yoga: DreamKnit vs Airlift, Quality & Which Wins Each Slot',
-    description: 'Vuori vs Alo Yoga compared honestly: DreamKnit loungewear vs Airlift studio compression, pilling & wash longevity, sizing, and which brand earns each slot in your activewear closet.',
+    title: 'Vuori vs Alo Yoga (2026): DreamKnit vs Airlift Quality & Fit',
+    description: 'Vuori vs Alo Yoga compared in 2026: DreamKnit loungewear vs Airlift studio compression, pilling & wash longevity, sizing, and which brand wins each slot.',
     date: '2026-11-17',
     readTime: '6 min read',
     tags: ['vuori vs alo', 'alo vs vuori', 'vuori vs alo yoga', 'athleisure', 'one brand rule'],
@@ -1118,7 +1118,7 @@ export const posts: BlogPost[] = [
     excerpt: 'Vuori wins everyday comfort, travel joggers, and zero-pill DreamKnit longevity; Alo Yoga wins Pilates studio polish and sleek Airlift compression. Here is the clean slot split.',
     content: `
 <p><strong>Vuori vs Alo Yoga</strong> is a choice between two California athleisure aesthetics: <strong>Vuori</strong> (Encinitas coastal comfort built around brushed DreamKnit) and <strong>Alo Yoga</strong> (Beverly Hills studio fashion built around sleek Airlift compression).</p>
-<p>In short: <strong>Vuori wins daily lounging, flights, and fabric longevity</strong>; <strong>Alo Yoga wins fitted studio sets and trend-forward Pilates looks</strong>.</p>
+<p>In short: <strong>Vuori wins daily lounging, flights, and fabric longevity</strong>; <strong>Alo Yoga wins fitted studio sets and trend-forward Pilates looks</strong>. Also cross-shopping Lululemon? See <a href="/diffr/blog/vuori-vs-lululemon-brand-guide">Vuori vs Lululemon</a>, <a href="/diffr/blog/alo-yoga-vs-lululemon-brand-guide">Alo Yoga vs Lululemon</a>, and <a href="/diffr/blog/who-owns-alo-yoga-brand-guide">Who Owns Alo Yoga?</a></p>
 
 <h2>Side-by-Side Comparison: Vuori vs. Alo Yoga</h2>
 <table><thead><tr><th>Category</th><th>Vuori</th><th>Alo Yoga</th><th>Winner</th></tr></thead><tbody>
@@ -10028,6 +10028,102 @@ Diffr ends with: here is what you get.</p>
 </ul>
 
 <p>Explore the interactive scene: <a href="/diffr/start/styling-tokyo-sartorial-kit">Tokyo Sartorial OOTD Kit &rarr;</a> &middot; <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Get the app</a></p>
+`.trim(),
+  },
+  {
+    slug: 'diptyque-vs-jo-malone-brand-guide',
+    title: 'Diptyque vs Jo Malone (2026): Longevity, Scent Profiles & Which Wins',
+    description: 'Diptyque vs Jo Malone London compared: Eau de Parfum longevity (6–8h) vs Cologne layering (3–4h), Tam Dao vs English Pear & Freesia, candles, and gifting.',
+    date: '2026-11-30',
+    readTime: '6 min read',
+    tags: ['diptyque vs jo malone', 'jo malone vs diptyque', 'diptyque longevity', 'niche fragrance', 'one brand rule'],
+    category: 'product',
+    excerpt: 'Diptyque wins longevity and complex woody/fig compositions; Jo Malone London wins bright, effortless single-note layering and gifting. Here is the direct comparison.',
+    content: `
+<p><strong>Diptyque vs Jo Malone London</strong> is the classic luxury fragrance cross-shop: Parisian botanical storytelling versus British clean-note layering. Both own unmistakable apothecary bottles and cult scented candles, yet they wear very differently on skin. (An independent guide; we are not affiliated with Diptyque or Jo Malone London.)</p>
+<p>Also comparing minimalist niche houses? See <a href="/diffr/blog/aesop-vs-le-labo-brand-guide">Aesop vs Le Labo</a> and <a href="/diffr/blog/le-labo-santal-33-vs-another-13-brand-guide">Le Labo Santal 33 vs Another 13</a>.</p>
+
+<h2>Diptyque vs Jo Malone — Head-to-Head Table</h2>
+<table><thead><tr><th>Category</th><th>Diptyque (Paris)</th><th>Jo Malone London (UK)</th></tr></thead><tbody>
+<tr><td><strong>Primary Concentration</strong></td><td>Eau de Parfum (EDP) &amp; EDT</td><td>Cologne &amp; Cologne Intense</td></tr>
+<tr><td><strong>Skin Longevity</strong></td><td><strong>6&ndash;8 hours</strong> (Tam Dao, Orph&eacute;on, Philosykos)</td><td>3&ndash;4 hours (classic Cologne); 6+ (Intense)</td></tr>
+<tr><td><strong>Scent DNA</strong></td><td>Layered woody, fig, incense &amp; botanicals</td><td>Transparent fruit, tea &amp; floral layering</td></tr>
+<tr><td><strong>Signature Pick</strong></td><td>Tam Dao EDP / Baies Candle</td><td>English Pear &amp; Freesia / Wood Sage &amp; Sea Salt</td></tr>
+</tbody></table>
+
+<p>Explore the 4-brand fragrance kit (Diptyque, Jo Malone London, Byredo, Aesop) on preset 217 in <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr</a>.</p>
+`.trim(),
+  },
+  {
+    slug: 'canada-goose-vs-mackage-brand-guide',
+    title: 'Canada Goose vs Mackage (2026): Warmth, Fit & Which Parka Wins',
+    description: 'Canada Goose vs Mackage compared: Arctic TEI warmth vs tailored Montreal city silhouette, shell durability, sizing, and when Moncler or Arc\'teryx wins instead.',
+    date: '2026-11-30',
+    readTime: '6 min read',
+    tags: ['canada goose vs mackage', 'mackage vs canada goose', 'best winter parka', 'luxury outerwear', 'one brand rule'],
+    category: 'product',
+    excerpt: 'Canada Goose wins extreme sub-zero expedition durability; Mackage wins sculpted city tailoring, stretch-nylon comfort, and leather trim. Here is which parka owns your winter.',
+    content: `
+<p><strong>Canada Goose vs Mackage</strong> splits Canadian winter outerwear into two clear philosophies: <strong>Canada Goose</strong> builds boxy, expedition-rated Arctic parkas (TEI 3&ndash;5) engineered for relentless windchill, while <strong>Mackage</strong> tailors Montreal city coats with contoured waists, stretch shells, and signature leather welt pockets. (An independent guide; we are not affiliated with Canada Goose or Mackage.)</p>
+<p>Cross-shopping European puffers or alpine shells? See <a href="/diffr/blog/canada-goose-vs-moncler-brand-guide">Canada Goose vs Moncler</a> and <a href="/diffr/blog/arcteryx-vs-patagonia-brand-guide">Arc&rsquo;teryx vs Patagonia</a>.</p>
+
+<h2>Canada Goose vs Mackage — Comparison Table</h2>
+<table><thead><tr><th>Category</th><th>Canada Goose</th><th>Mackage</th></tr></thead><tbody>
+<tr><td><strong>Silhouette &amp; Fit</strong></td><td>Relaxed, utilitarian expedition cut</td><td>Tailored, contoured city fit (Edward / Calla)</td></tr>
+<tr><td><strong>Shell Fabric</strong></td><td>Rigid 84/16 Arctic Tech&reg; poly-cotton</td><td>Supple 2-way stretch matte nylon</td></tr>
+<tr><td><strong>Extreme Cold (&lt; -20&deg;C)</strong></td><td><strong>Winner</strong> (TEI 4&ndash;5 expedition heritage)</td><td>Warm to -15&deg;C/-20&deg;C; sleeker bulk</td></tr>
+<tr><td><strong>Dress-Up Versatility</strong></td><td>Casual / outdoor utility</td><td><strong>Winner</strong> over knitwear &amp; tailoring</td></tr>
+</tbody></table>
+
+<p>Compare all 4 winter icons (Canada Goose, Mackage, Moncler, Arc&rsquo;teryx) on preset 218 in <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr</a>.</p>
+`.trim(),
+  },
+  {
+    slug: 'hoka-clifton-vs-bondi-brand-guide',
+    title: 'Hoka Clifton 9 vs Bondi 8 (2026): Cushioning, Weight & Standing All Day',
+    description: 'Hoka Clifton 9 vs Bondi 8 compared: stack height, weight, wide-foot fit, running vs standing 10 hours on concrete, and when On or Brooks wins instead.',
+    date: '2026-11-30',
+    readTime: '6 min read',
+    tags: ['hoka clifton vs bondi', 'hoka clifton 9 vs bondi 8', 'best shoes for standing all day', 'hoka running shoes', 'one brand rule'],
+    category: 'product',
+    excerpt: 'Clifton 9 is Hoka’s lighter, nimbler daily trainer; Bondi 8 is the maximum-cushion tank for concrete shifts and recovery days. Here is which Hoka fits your week.',
+    content: `
+<p><strong>Hoka Clifton 9 vs Bondi 8</strong> is the #1 question inside the Hoka lineup: both share Hoka&rsquo;s signature Meta-Rocker geometry and plush EVA cushioning, yet they serve different mileage and shift lengths. (An independent guide; we are not affiliated with Hoka.)</p>
+<p>Cross-shopping Swiss pods or traditional trainers? See <a href="/diffr/blog/on-vs-hoka-brand-guide">On Cloud vs Hoka</a> and <a href="/diffr/blog/on-your-feet-all-day-work-brand-guide">the standing all-day work kit</a>.</p>
+
+<h2>Clifton 9 vs Bondi 8 — Side-by-Side</h2>
+<table><thead><tr><th>Spec</th><th>Hoka Clifton 9</th><th>Hoka Bondi 8</th></tr></thead><tbody>
+<tr><td><strong>Weight (Men&rsquo;s US 9)</strong></td><td><strong>~8.7 oz</strong> (lighter, faster turnover)</td><td>~10.8 oz (planted, protective)</td></tr>
+<tr><td><strong>Cushion Feel</strong></td><td>Balanced plush &amp; responsive</td><td>Maximum-stack pillowy shock absorption</td></tr>
+<tr><td><strong>Best For</strong></td><td>Daily 5K&ndash;10K runs, brisk walks, travel</td><td><strong>10+ hour hospital/retail shifts</strong> &amp; recovery</td></tr>
+<tr><td><strong>Platform Width</strong></td><td>Standard &amp; Wide (2E)</td><td>Wider outsole base + Wide (2E/4E)</td></tr>
+</tbody></table>
+
+<p>Explore the 4-brand rotation (Hoka, On Running, Brooks, ASICS) on preset 219 in <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr</a>.</p>
+`.trim(),
+  },
+  {
+    slug: 'le-labo-santal-33-vs-another-13-brand-guide',
+    title: 'Le Labo Santal 33 vs Another 13 (2026): Sillage, Compliments & Which to Buy',
+    description: 'Le Labo Santal 33 vs Another 13 compared: dry sandalwood-leather projection vs clean Ambroxan-pear skin scent, longevity, nose-blindness, and which bottle wins.',
+    date: '2026-11-30',
+    readTime: '6 min read',
+    tags: ['santal 33 vs another 13', 'le labo another 13 vs santal 33', 'le labo best seller', 'niche perfume', 'one brand rule'],
+    category: 'product',
+    excerpt: 'Santal 33 is Le Labo’s iconic dry sandalwood-leather statement; Another 13 is the hypnotic Ambroxan-and-pear skin scent quietly winning 2026 compliments.',
+    content: `
+<p><strong>Le Labo Santal 33 vs Another 13</strong> represents two eras of modern cult perfumery. <strong>Santal 33</strong> defined 2010s downtown hotels and studio lofts with smoky Australian sandalwood, cardamom, and papyrus; <strong>Another 13</strong> (created with AnOther Magazine) dominates 2026 with a clean, addictive molecular trail of Ambroxan, iso-e-super, jasmine, and crisp pear. (An independent guide; we are not affiliated with Le Labo.)</p>
+<p>Also comparing minimalist houses? See <a href="/diffr/blog/aesop-vs-le-labo-brand-guide">Aesop vs Le Labo</a> and <a href="/diffr/blog/diptyque-vs-jo-malone-brand-guide">Diptyque vs Jo Malone</a>.</p>
+
+<h2>Santal 33 vs Another 13 — Head-to-Head</h2>
+<table><thead><tr><th>Dimension</th><th>Le Labo Santal 33</th><th>Le Labo Another 13</th></tr></thead><tbody>
+<tr><td><strong>Key Notes</strong></td><td>Sandalwood, Virginia cedar, cardamom, leather</td><td>Ambroxan, pear, ambrette seed, mossy musk</td></tr>
+<tr><td><strong>Projection</strong></td><td>Loud, unmistakable room-filler</td><td>Magnetic medium trail (&ldquo;your skin, elevated&rdquo;)</td></tr>
+<tr><td><strong>Compliment Factor</strong></td><td>Iconic but polarizing on some skin</td><td><strong>2026 crowd-pleaser</strong> (clean &amp; intriguing)</td></tr>
+<tr><td><strong>Best Season</strong></td><td>Autumn / Winter / Leather &amp; wool</td><td>Year-round signature (office &amp; evening)</td></tr>
+</tbody></table>
+
+<p>Explore the 4-brand niche perfume lineup (Le Labo, MFK, Creed, D.S. &amp; Durga) on preset 220 in <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr</a>.</p>
 `.trim(),
   },
 ]

@@ -172,6 +172,10 @@ export const BLOG_SLUG_TO_PRESET: Record<string, number> = {
   'maritime-harbor-edc-brand-guide': 214,
   'wimb-milan-espresso-brand-guide': 215,
   'styling-tokyo-sartorial-brand-guide': 216,
+  'diptyque-vs-jo-malone-brand-guide': 217,
+  'canada-goose-vs-mackage-brand-guide': 218,
+  'hoka-clifton-vs-bondi-brand-guide': 219,
+  'le-labo-santal-33-vs-another-13-brand-guide': 220,
 }
 
 export async function generateStaticParams() {

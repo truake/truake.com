@@ -345,6 +345,14 @@ export const BLOG_TLDR: Record<string, string> = {
     'Bottom line: Milanese Gallery & Espresso Stroll WIMB is ten bag-spill slots — Toteme T-Lock small black calfskin bag, Hermès Rouge Hermès lip care balm, Diptyque Velvet Hand Lotion 50mL, Barkleys classic peppermint tin, Appointed Wire-O grid notebook, Twelve South ButterFly Qi2 charger, Fujifilm X100VI silver camera, Apple AirPods Pro 2, Anya Hindmarch In-Flight clear vanity case, and Kilian Paris Angels\' Share travel set — one brand each on preset 215. Live catalog tiles below.',
   'styling-tokyo-sartorial-brand-guide':
     'Bottom line: Downtown Tokyo Sartorial Casual OOTD is nine autumn/winter layers — Margaret Howell proofed cotton drill work jacket, Inverallan 1A cable-knit ecru sweater, Schiesser Revival Karl-Heinz undershirt, A.P.C. Martin pleated tobacco corduroy trousers, Kleman Padror black Tyrolean shoes, Il Bisonte cowhide belt, Cartier Tank Must large watch, Maison Francis Kurkdjian Grand Soir EDP, and Cutler and Gross 1386 round acetate frames — one brand each on preset 216. Live catalog tiles below.',
+  'diptyque-vs-jo-malone-brand-guide':
+    'Bottom line: Diptyque wins complexity and longevity (EDP concentrations like Tam Dao & Philosykos last 6–8 hours), while Jo Malone London wins clean single-note layering and giftable Cologne freshness (English Pear & Freesia lasts 3–4 hours). Live 4-brand fragrance kit on preset 217 below.',
+  'canada-goose-vs-mackage-brand-guide':
+    'Bottom line: Canada Goose wins extreme sub-zero expedition utility (TEI-rated Expedition & Langford parkas), while Mackage wins tailored city silhouettes, stretch-nylon shell comfort, and sleek leather trim (Edward & Calla). Live 4-brand outerwear comparison on preset 218 below.',
+  'hoka-clifton-vs-bondi-brand-guide':
+    'Bottom line: Hoka Clifton 9 is the lighter, snappier daily runner and all-around walking shoe (8.7 oz, balanced EVA), while Hoka Bondi 8 is the maximum-plush tank for standing 10+ hours on concrete and recovery miles. Live 4-brand rotation on preset 219 below.',
+  'le-labo-santal-33-vs-another-13-brand-guide':
+    'Bottom line: Le Labo Santal 33 is a bold, unmistakable sandalwood-cedar-leather statement with strong projection, while Another 13 is a sheer, magnetic Ambroxan + pear skin-scent that draws closer-range compliments without announcing itself across the room. Live 4-brand niche kit on preset 220 below.',
 }
 
 export interface FaqItem {
@@ -3819,6 +3827,46 @@ export const BLOG_FAQ: Record<string, FaqItem[]> = {
     {
       q: 'How do you style navy cotton drill outerwear with tobacco corduroy?',
       a: 'Contrasting matte proofed cotton drill on top with plush 8-wale corduroy ridges below keeps navy-and-brown cohesive without feeling like a uniform.',
+    },
+  ],
+  'diptyque-vs-jo-malone-brand-guide': [
+    {
+      q: 'Does Diptyque last longer than Jo Malone?',
+      a: 'Yes — Diptyque’s Eau de Parfum bottles (Tam Dao, Orphéon, Fleur de Peau) typically last 6–8 hours on skin, whereas Jo Malone’s classic Colognes are lighter concentrations designed for midday reapplication and layering (3–4 hours).',
+    },
+    {
+      q: 'Which is better for gifting: Diptyque or Jo Malone?',
+      a: 'Jo Malone wins accessible floral/citrus gifting (English Pear & Freesia, Wood Sage & Sea Salt); Diptyque wins niche woody/fig/candle enthusiasts.',
+    },
+  ],
+  'canada-goose-vs-mackage-brand-guide': [
+    {
+      q: 'Which is warmer: Canada Goose or Mackage?',
+      a: 'At the expedition extreme (TEI 4–5), Canada Goose edges ahead for prolonged -25°C arctic exposure. For everyday -10°C to -20°C city winters, Mackage down parkas feel equally warm while fitting sharper around the shoulders and waist.',
+    },
+    {
+      q: 'Is Mackage considered more tailored than Canada Goose?',
+      a: 'Yes — Mackage is known for contoured tailoring, leather-trimmed plackets, and softer stretch shells, whereas Canada Goose leans boxy and utilitarian.',
+    },
+  ],
+  'hoka-clifton-vs-bondi-brand-guide': [
+    {
+      q: 'Hoka Clifton 9 vs Bondi 8: which is better for standing all day?',
+      a: 'The Bondi 8 has a thicker, wider foam platform that absorbs hard concrete shock better on 8–12 hour shifts. The Clifton 9 is ~1.5 oz lighter and feels nimbler for brisk walking and daily running.',
+    },
+    {
+      q: 'Does the Hoka Bondi 8 run wider than the Clifton 9?',
+      a: 'Yes — the Bondi 8 has a noticeably wider sole base and slightly roomier midfoot, and both are offered in Wide (2E/D) widths.',
+    },
+  ],
+  'le-labo-santal-33-vs-another-13-brand-guide': [
+    {
+      q: 'Which gets more compliments: Santal 33 or Another 13?',
+      a: 'Another 13 tends to win broader everyday compliments in 2026 because its Ambroxan, iso-e-super, and pear musks smell clean and intriguing rather than polarizing; Santal 33 is bolder and more recognizable.',
+    },
+    {
+      q: 'Do Santal 33 and Another 13 last equally long?',
+      a: 'Both are long-lasting EDPs (8+ hours on skin and days on coats), though Another 13 can cause temporary nose-blindness to the wearer while still projecting to people nearby.',
     },
   ],
 }
