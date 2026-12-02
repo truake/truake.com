@@ -87,9 +87,9 @@
 .blog-prose p { color: rgba(42,38,32,0.82); margin-bottom: 1.4em; }
 .blog-prose p.lead { font-size: 1.15em; color: rgba(42,38,32,0.92); }
 .blog-prose h2 {
-  font-family: var(--font-display), 'Playfair Display', Georgia, serif;
-  font-size: 1.65em; font-weight: 700; color: #2A2620;
-  margin: 2.1em 0 0.7em; letter-spacing: -0.015em; line-height: 1.2;
+  font-family: var(--font-display), 'IBM Plex Sans', sans-serif;
+  font-size: 1.5em; font-weight: 700; color: #2A2620;
+  margin: 2.1em 0 0.7em; letter-spacing: -0.025em; line-height: 1.2;
 }
 /* Short ink rule above each h2 — the editorial "section dash". */
 .blog-prose h2::before {

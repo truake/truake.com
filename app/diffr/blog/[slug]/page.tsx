@@ -453,24 +453,24 @@ export default async function BlogPostPage({ params }: Props) {
             }}>
               {categoryLabel[post.category]}
             </span>
-            <span style={{ color: 'rgba(42,38,32,0.4)', fontSize: '13px' }}>
+            <span style={{ fontFamily: "var(--font-mono), monospace", color: 'rgba(42,38,32,0.55)', fontSize: '12px' }}>
               {new Date(post.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}
               {' · '}{post.readTime}
             </span>
           </div>
           <h1 style={{
-            fontFamily: "var(--font-display), 'Playfair Display', serif",
-            fontSize: 'clamp(28px, 4vw, 44px)',
-            fontWeight: 700, lineHeight: 1.15,
-            letterSpacing: '-0.02em',
-            marginBottom: '20px',
+            fontFamily: "var(--font-display), 'IBM Plex Sans', sans-serif",
+            fontSize: 'clamp(28px, 4.2vw, 44px)',
+            fontWeight: 700, lineHeight: 1.12,
+            letterSpacing: '-0.025em',
+            marginBottom: '18px',
           }}>
             {post.title}
           </h1>
           <p style={{
-            fontFamily: "var(--font-display), 'Playfair Display', Georgia, serif",
-            fontStyle: 'italic',
-            color: 'rgba(42,38,32,0.62)', fontSize: '19px', lineHeight: 1.6,
+            fontFamily: "var(--font-syne), 'IBM Plex Sans', sans-serif",
+            fontStyle: 'normal',
+            color: 'rgba(42,38,32,0.72)', fontSize: '18px', lineHeight: 1.55,
           }}>
             {post.description}
           </p>
@@ -529,7 +529,7 @@ export default async function BlogPostPage({ params }: Props) {
               TL;DR
             </p>
             <p style={{
-              fontFamily: 'Georgia, serif',
+              fontFamily: "var(--font-serif), Georgia, serif",
               fontSize: '16px', lineHeight: 1.7,
               color: 'rgba(42,38,32,0.88)', margin: 0,
             }}>
@@ -541,7 +541,7 @@ export default async function BlogPostPage({ params }: Props) {
         {/* Body */}
         <div
           className="blog-prose"
-          style={{ fontFamily: 'Georgia, serif', lineHeight: 1.8, fontSize: '17px' }}
+          style={{ fontFamily: "var(--font-serif), Georgia, serif", lineHeight: 1.8, fontSize: '17px' }}
           dangerouslySetInnerHTML={{ __html: post.content }}
         />
 
@@ -603,7 +603,7 @@ export default async function BlogPostPage({ params }: Props) {
                     {item.q}
                   </h3>
                   <p style={{
-                    fontFamily: 'Georgia, serif',
+                    fontFamily: "var(--font-serif), Georgia, serif",
                     fontSize: '16px', lineHeight: 1.7,
                     color: 'rgba(42,38,32,0.78)', margin: 0,
                   }}>
