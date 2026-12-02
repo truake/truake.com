@@ -463,17 +463,10 @@ export default async function BlogPostPage({ params }: Props) {
             fontSize: 'clamp(28px, 4.2vw, 44px)',
             fontWeight: 700, lineHeight: 1.12,
             letterSpacing: '-0.025em',
-            marginBottom: '18px',
+            marginBottom: '12px',
           }}>
             {post.title}
           </h1>
-          <p style={{
-            fontFamily: "var(--font-syne), 'IBM Plex Sans', sans-serif",
-            fontStyle: 'normal',
-            color: 'rgba(42,38,32,0.72)', fontSize: '18px', lineHeight: 1.55,
-          }}>
-            {post.description}
-          </p>
           <GooglePreferredSourceButton />
           {shareImage && (
             // WeChat / iMessage often ignore og:image and take the first <img>.
@@ -487,7 +480,7 @@ export default async function BlogPostPage({ params }: Props) {
             />
           )}
           {coverImage && (
-            <div style={{ marginTop: '28px', borderRadius: '14px', overflow: 'hidden', border: '1px solid rgba(42,38,32,0.08)' }}>
+            <div style={{ marginTop: '24px', borderRadius: '14px', overflow: 'hidden', border: '1px solid rgba(42,38,32,0.08)' }}>
               <Image
                 src={coverImage}
                 alt={post.title}
@@ -500,6 +493,17 @@ export default async function BlogPostPage({ params }: Props) {
               />
             </div>
           )}
+          <p style={{
+            fontFamily: "var(--font-syne), 'IBM Plex Sans', sans-serif",
+            fontStyle: 'normal',
+            color: 'rgba(42,38,32,0.66)',
+            fontSize: '15px',
+            lineHeight: 1.55,
+            marginTop: '14px',
+            marginBottom: 0,
+          }}>
+            {post.description}
+          </p>
           <ArticleAudioAndShare
             title={post.title}
             description={post.description}
