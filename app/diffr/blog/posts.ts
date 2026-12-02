@@ -10141,18 +10141,26 @@ Diffr ends with: here is what you get.</p>
     content: `
 <p>Long-haul flight-deck rosters demand gear that works at 38,000 feet, clears terminal security smoothly, and survives hotel-to-cockpit deadheads without a single wasted ounce. This ten-slot <strong>Commercial Pilot &amp; Flight-Deck Transit EDC</strong> (preset 221) assigns one specialist maker to every slot with zero brand overlap.</p>
 
+<h2>The Curation Logic: Why These 10 Pieces</h2>
+<p>Every item in a crew-transit kit has to pass three filters: <strong>cabin-pressure &amp; security compliance</strong>, <strong>one-handed usability in dim cockpit light</strong>, and <strong>zero functional overlap</strong>. Instead of carrying a heavy multi-tool, cutting duties go to a slim 2.9 oz pocket folder; illumination is separated into a flat-profile pocket light that never rolls off a yoke tray; and power is consolidated into a 10,000 mAh brick with integrated USB-C and Lightning leads so you never dig for loose cords during a 25-minute turn.</p>
+<p>Even the material palette is deliberate: brushed stainless steel, matte chrome, green anodized aluminum, and ballistic nylon resist hangar grime and terminal abrasion while keeping visual glare low behind the windscreen.</p>
+
+<h2>Design &amp; Aviation Reading Notes</h2>
+<p>In <em>The Design of Everyday Things</em>, Don Norman argues that well-engineered tools rely on <strong>physical affordances and tactile differentiation</strong> rather than screen menus—when your eyes are scanning instruments or checklists at night, your hand should recognize the side-release button of a Fisher AG7 or the thumb switch of a SureFire Stiletto Pro purely by touch.</p>
+<p>Likewise, Wolfgang Langewiesche&apos;s classic flight manual <em>Stick and Rudder</em> and Ernest K. Gann&apos;s <em>Fate Is the Hunter</em> both return to the same cockpit discipline: calm comes from eliminating small mechanical surprises before takeoff. That is why the IWC Mark XX houses a soft-iron Faraday inner cage to shield its 32111 caliber from avionics magnetic fields, and why Randolph Engineering&apos;s straight bayonet temples slide cleanly beneath over-ear ANR headsets without breaking the acoustic ear-cup seal.</p>
+
 <h2>Slot-by-Slot Brand Breakdown</h2>
 <ul>
-<li><strong>Horology &mdash; IWC Schaffhausen</strong>: Pilot&apos;s Watch Mark XX (IW328201) with soft-iron anti-magnetic inner case and 120-hour power reserve.</li>
-<li><strong>Cutting Tool &mdash; Benchmade</strong>: 940 Osborne Folding Knife in anodized green aluminum and CPM-S30V reverse-tanto blade.</li>
-<li><strong>Illumination &mdash; SureFire</strong>: Stiletto Pro (PLR-B) flat-body 1,000-lumen pocket light for pre-flight walk-arounds.</li>
-<li><strong>Writing Instrument &mdash; Fisher Space Pen</strong>: AG7 Original Astronaut Chrome pressurized ballpoint for upside-down cockpit logbooks.</li>
-<li><strong>Wallet &mdash; Dango Products</strong>: M1 Maverick Billet Wallet in CNC-machined 6061 aluminum and top-grain leather.</li>
-<li><strong>Power Bank &mdash; mophie</strong>: powerstation plus 10K with integrated USB-C and Lightning cables for zero-tangle crew charging.</li>
-<li><strong>Audio &mdash; Bowers &amp; Wilkins</strong>: Px7 S2e Wireless ANC Over-Ear Headphones for quiet deadhead rest.</li>
-<li><strong>Eyewear &mdash; Randolph Engineering</strong>: Aviator 55mm Matte Chrome with bayonet temples engineered to fit under aviation headsets.</li>
-<li><strong>Carry Pack &mdash; Briggs &amp; Riley</strong>: @work Medium Cargo Backpack in ballistic nylon with Slip-Through luggage pass-through.</li>
-<li><strong>Hydration &mdash; CamelBak</strong>: Forge Flow 16oz vacuum-insulated travel mug with self-sealing cap for turbulence-safe coffee.</li>
+<li><strong>Horology &mdash; IWC Schaffhausen</strong>: Pilot&apos;s Watch Mark XX (IW328201) with soft-iron anti-magnetic inner case, high-contrast Arabic numerals, and 120-hour power reserve for multi-day layovers.</li>
+<li><strong>Cutting Tool &mdash; Benchmade</strong>: 940 Osborne Folding Knife in anodized green aluminum and CPM-S30V reverse-tanto blade—slim enough to disappear beside a flight-bag pen pocket.</li>
+<li><strong>Illumination &mdash; SureFire</strong>: Stiletto Pro (PLR-B) flat-body 1,000-lumen pocket light with a low-output 5-lumen mode for preserving night vision during pre-flight walk-arounds.</li>
+<li><strong>Writing Instrument &mdash; Fisher Space Pen</strong>: AG7 Original Astronaut Chrome pressurized ballpoint—sealed thixotropic ink writes reliably upside down, on damp fuel slips, and at altitude.</li>
+<li><strong>Wallet &mdash; Dango Products</strong>: M1 Maverick Billet Wallet in CNC-machined 6061 aluminum and top-grain leather, blocking RFID while keeping crew IDs immediately accessible.</li>
+<li><strong>Power Bank &mdash; mophie</strong>: powerstation plus 10K with integrated USB-C and Lightning cables for zero-tangle crew charging between gates.</li>
+<li><strong>Audio &mdash; Bowers &amp; Wilkins</strong>: Px7 S2e Wireless ANC Over-Ear Headphones for quiet deadhead rest and hotel recovery without bulk.</li>
+<li><strong>Eyewear &mdash; Randolph Engineering</strong>: Aviator 55mm Matte Chrome with bayonet temples engineered to sit flat under aviation headsets and non-polarized optics so LCD flight displays remain readable.</li>
+<li><strong>Carry Pack &mdash; Briggs &amp; Riley</strong>: @work Medium Cargo Backpack in ballistic nylon with Slip-Through luggage pass-through and self-repairing YKK zippers.</li>
+<li><strong>Hydration &mdash; CamelBak</strong>: Forge Flow 16oz vacuum-insulated travel mug with a self-sealing cap for turbulence-safe coffee.</li>
 </ul>
 
 <h2>Swap Any Slot Live</h2>
@@ -10171,18 +10179,26 @@ Diffr ends with: here is what you get.</p>
     content: `
 <p>Between showroom visits, espresso stops, and late studio critiques in Seoul&apos;s Seongsu-dong, every object inside your bag earns its keep through both utility and tactile craft. This ten-slot <strong>Seoul Studio Carry &amp; Tactile Artisan Charms WIMB</strong> (preset 222) curates ten distinct Korean, Japanese, and European makers with zero repeats.</p>
 
+<h2>The Curation Logic: Why These 10 Pieces</h2>
+<p>Unlike rigid tactical EDC, a studio carry balances <strong>soft organic volume</strong> with <strong>sharp tactile contrast</strong>. A supple Dark Chocolate nappa Lemaire Small Croissant Bag molds to your side on crowded subway transfers, so the objects inside must be compact, leak-proof, and pleasant to handle dozens of times a day. Every touchpoint here is deliberate: brushed stainless steel on the Matin Kim card wallet, raw vegetable-tanned cowhide on the Hender Scheme key charm, matte pebble polymer on Tamburins&apos; lip balm, and open-weave Tomoe River paper inside the Hobonichi A6.</p>
+<p>Notice the scent discipline as well: rather than competing floral notes, Nonfiction&apos;s Santal Cream hand cream and Maison Louis Marie&apos;s No.04 Bois de Balincourt rollerball share a dry cedar-sandalwood spine that layers cleanly in small studio rooms.</p>
+
+<h2>Craft &amp; Aesthetics Reading Notes</h2>
+<p>In <em>In Praise of Shadows</em>, Jun&apos;ichirō Tanizaki writes that true beauty in everyday objects emerges not from sterile shine, but from <strong>the patina of hands and soft ambient light</strong>. The raw Japanese cowhide of Hender Scheme&apos;s Leather River Key Clip starts pale beige and gradually darkens to amber alongside the Lemaire bag&apos;s dark chocolate nappa, turning daily commute friction into a visual record.</p>
+<p>That philosophy echoes Soetsu Yanagi&apos;s <em>The Unknown Craftsman</em>, which celebrates <em>mingei</em>—humble, unpretentious tools made to be used hard. An English Hobonichi Techo A6 with lay-flat thread binding and a pocket Ricola click-box embody the same quiet honesty: zero digital notifications, just reliable daily rituals.</p>
+
 <h2>Slot-by-Slot Brand Breakdown</h2>
 <ul>
-<li><strong>Main Bag &mdash; Lemaire</strong>: Small Croissant Bag in Dark Chocolate supple nappa leather.</li>
-<li><strong>Lip Care &mdash; Tamburins</strong>: The Egg Lip Balm in Rose Woody—sculptural pebble case for instant desk-to-street hydration.</li>
-<li><strong>Hand Care &mdash; Nonfiction</strong>: Santal Cream Hand Cream 50mL blending sandalwood, vetiver, and fig.</li>
-<li><strong>Mint Tin &mdash; Ricola</strong>: Alpin Peppermint Click-Box for clean pocket breath control between meetings.</li>
-<li><strong>Planner &mdash; Hobonichi</strong>: Techo Planner A6 English edition with Tomoe River fountain-pen-friendly paper.</li>
-<li><strong>Power Bank &mdash; Native Union</strong>: Fast GaN Magnetic Power Bank 5000mAh in slate-minimalist finish.</li>
+<li><strong>Main Bag &mdash; Lemaire</strong>: Small Croissant Bag in Dark Chocolate supple nappa leather, cut like a pastry crescent for effortless crossbody weight distribution.</li>
+<li><strong>Lip Care &mdash; Tamburins</strong>: The Egg Lip Balm in Rose Woody—sculptural pebble case that doubles as a tactile desk object for instant street-to-studio hydration.</li>
+<li><strong>Hand Care &mdash; Nonfiction</strong>: Santal Cream Hand Cream 50mL blending sandalwood, vetiver, and fresh fig in a crushable aluminum tube.</li>
+<li><strong>Mint Tin &mdash; Ricola</strong>: Alpin Peppermint Click-Box for clean pocket breath control between client meetings without rattling loose wrappers.</li>
+<li><strong>Planner &mdash; Hobonichi</strong>: Techo Planner A6 English edition with Tomoe River fountain-pen-friendly paper and 180-degree lay-flat binding.</li>
+<li><strong>Power Bank &mdash; Native Union</strong>: Fast GaN Magnetic Power Bank 5000mAh in slate-minimalist finish—thin enough to stay snapped onto a phone while sketching.</li>
 <li><strong>Bag Charm &mdash; Hender Scheme</strong>: Leather River Key Clip &amp; Flower Charm in raw vegetable-tanned cowhide that patinas over time.</li>
-<li><strong>Card Wallet &mdash; Matin Kim</strong>: Accordion Metal Plate Card Wallet in brushed steel and black leather.</li>
-<li><strong>Audio &mdash; Nothing</strong>: Ear (open) White open-ear acoustic hooks for all-day studio awareness.</li>
-<li><strong>Fragrance &mdash; Maison Louis Marie</strong>: No.04 Bois de Balincourt 15mL Perfume Oil rollerball for warm cedar-sandalwood touch-ups.</li>
+<li><strong>Card Wallet &mdash; Matin Kim</strong>: Accordion Metal Plate Card Wallet in brushed steel and black leather for crisp transit-card access.</li>
+<li><strong>Audio &mdash; Nothing</strong>: Ear (open) White open-ear acoustic hooks for all-day studio awareness without ear-canal fatigue.</li>
+<li><strong>Fragrance &mdash; Maison Louis Marie</strong>: No.04 Bois de Balincourt 15mL Perfume Oil rollerball for quiet, skin-close cedar-sandalwood touch-ups.</li>
 </ul>
 
 <h2>Swap Any Slot Live</h2>
@@ -10201,16 +10217,24 @@ Diffr ends with: here is what you get.</p>
     content: `
 <p>Modern winter gorpcore works best when architectural tailoring meets genuine alpine hardware without looking like a walking billboard for one brand. This nine-slot <strong>Technical Commuter &amp; Contemporary Gorpcore Winter Layering OOTD</strong> (preset 223) pairs nine independent specialists from base layer to scent.</p>
 
+<h2>The Curation Logic: Why These 9 Pieces</h2>
+<p>Winter city commuting punishes static insulation: you freeze at the train platform, then overheat inside a crowded car. The solution is a modular <strong>three-layer microclimate</strong> anchored by dark, logo-free silhouettes. An Icebreaker 200g merino base layer regulates sweat vapor; a lofty Goldwin Polartec fleece traps dead air without stiffness; and an Arc&apos;teryx Veilance Monitor Coat seals everything behind taped 3-layer GORE-TEX with architectural fishtail drape.</p>
+<p>Below the waist, olive Gramicci Cordura pants break up the monochrome upper half while resisting abrasion against wet subway turnstiles, anchored by Vibram-soled Roa Hiking Andreas boots and a single-handed magnetic Fidlock V-Buckle belt.</p>
+
+<h2>Alpine &amp; Menswear Reading Notes</h2>
+<p>In <em>Mountaineering: The Freedom of the Hills</em>, alpine instructors emphasize that <strong>moisture management—not sheer coat thickness—is what keeps you warm</strong> in freezing sleet: cotton holds sweat and chills the core, whereas merino wool and high-loft synthetic fleece move vapor outward toward a breathable membrane.</p>
+<p>Meanwhile, W. David Marx&apos;s <em>Ametora</em> documents how Japanese and outdoor specialists obsessively refined American climbing and mountain silhouettes—explaining why labels like Goldwin and Gramicci bridge technical performance and clean urban proportion so effortlessly. Topping the kit with D.S. &amp; Durga&apos;s warm sandalwood-and-copper Radio Bombay prevents an all-technical outfit from feeling sterile.</p>
+
 <h2>Slot-by-Slot Brand Breakdown</h2>
 <ul>
-<li><strong>Outer Shell &mdash; Arc&apos;teryx Veilance</strong>: Monitor Coat in Black—taped 3L GORE-TEX fishtail parka with clean, logo-free seams.</li>
-<li><strong>Mid Layer &mdash; Goldwin</strong>: High Loft Fleece Jacket in Ink Navy for compressible dead-air warmth.</li>
-<li><strong>Base Layer &mdash; Icebreaker</strong>: 200 Oasis Long Sleeve Crewe in Black 100% merino wool for breathable thermoregulation.</li>
-<li><strong>Trousers &mdash; Gramicci</strong>: Cordura Relaxed Pant in Olive—gusseted climbing cut in abrasion-resistant nylon blend.</li>
-<li><strong>Footwear &mdash; Roa Hiking</strong>: Andreas Leather Hybrid Hiking Boots with Vibram Megagrip lugged outsoles.</li>
-<li><strong>Hardware Belt &mdash; Fidlock</strong>: V-Buckle 25mm Webbing Belt in Black with instant magnetic-mechanical release.</li>
-<li><strong>Headwear &mdash; Kl&auml;ttermusen</strong>: Mysse 3.0 Waterproof Cap built for sleet and high wind.</li>
-<li><strong>Wrist Instrument &mdash; Suunto</strong>: Race Titanium Charcoal GPS watch with sapphire crystal and AMOLED display.</li>
+<li><strong>Outer Shell &mdash; Arc&apos;teryx Veilance</strong>: Monitor Coat in Black—taped 3L GORE-TEX fishtail parka with clean, logo-free seams and articulated storm hood.</li>
+<li><strong>Mid Layer &mdash; Goldwin</strong>: High Loft Fleece Jacket in Ink Navy for compressible dead-air warmth under tailored outerwear.</li>
+<li><strong>Base Layer &mdash; Icebreaker</strong>: 200 Oasis Long Sleeve Crewe in Black 100% merino wool for breathable, odor-resistant thermoregulation.</li>
+<li><strong>Trousers &mdash; Gramicci</strong>: Cordura Relaxed Pant in Olive—gusseted climbing cut in abrasion-resistant nylon blend that drapes cleanly over boots.</li>
+<li><strong>Footwear &mdash; Roa Hiking</strong>: Andreas Leather Hybrid Hiking Boots with Vibram Megagrip lugged outsoles for icy sidewalks and wet stone.</li>
+<li><strong>Hardware Belt &mdash; Fidlock</strong>: V-Buckle 25mm Webbing Belt in Black with instant magnetic-mechanical release even in winter gloves.</li>
+<li><strong>Headwear &mdash; Kl&auml;ttermusen</strong>: Mysse 3.0 Waterproof Cap built with wind-resistant trim for sleet and crosswinds.</li>
+<li><strong>Wrist Instrument &mdash; Suunto</strong>: Race Titanium Charcoal GPS watch with sapphire crystal and crisp AMOLED display.</li>
 <li><strong>Scent &mdash; D.S. &amp; Durga</strong>: Radio Bombay Eau de Parfum 50mL—warm radiant sandalwood, cedar, and copper accord.</li>
 </ul>
 

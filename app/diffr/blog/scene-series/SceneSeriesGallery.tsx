@@ -1,7 +1,6 @@
 'use client'
 
 import { useState, useMemo } from 'react'
-import Link from 'next/link'
 
 export type SceneGalleryItem = {
   slug: string
@@ -76,11 +75,17 @@ export function SceneSeriesGallery({ items }: { items: SceneGalleryItem[] }) {
           text-decoration: none;
           border: 1px solid rgba(42,38,32,0.16);
           background: rgba(255,255,255,0.45);
-          transition: transform 0.18s ease, box-shadow 0.18s ease;
+          cursor: pointer;
+          -webkit-tap-highlight-color: rgba(42,38,32,0.12);
+          transition: transform 0.18s ease, box-shadow 0.18s ease, opacity 0.12s ease;
         }
         .scene-gallery-card:hover {
           transform: translateY(-2px);
           box-shadow: 0 8px 24px rgba(42,38,32,0.08);
+        }
+        .scene-gallery-card:active {
+          opacity: 0.78;
+          transform: scale(0.99);
         }
       `}</style>
 
@@ -124,7 +129,7 @@ export function SceneSeriesGallery({ items }: { items: SceneGalleryItem[] }) {
         {pageItems.map((item) => {
           const accent = CAT_ACCENT[item.categoryId] ?? C.orange
           return (
-            <Link
+            <a
               key={item.slug}
               href={`/diffr/blog/${item.slug}`}
               className="scene-gallery-card"
@@ -180,8 +185,20 @@ export function SceneSeriesGallery({ items }: { items: SceneGalleryItem[] }) {
                     {item.excerpt}
                   </p>
                 )}
+                <span style={{
+                  fontFamily: sans,
+                  fontSize: 11,
+                  fontWeight: 700,
+                  letterSpacing: '0.08em',
+                  textTransform: 'uppercase',
+                  color: accent,
+                  marginTop: 'auto',
+                  paddingTop: 14,
+                }}>
+                  Read guide →
+                </span>
               </div>
-            </Link>
+            </a>
           )
         })}
       </div>

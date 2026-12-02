@@ -26,6 +26,8 @@ interface Props {
   params: Promise<{ slug: string }>
 }
 
+export const revalidate = 3600
+
 // Brand-guide blog posts whose live shoppable kit comes from a preset_scenario.
 // The editorial prose stays; the DB block (brands + images + affiliate buy
 // links) renders from v_slot_pool — the same data the App reads.
