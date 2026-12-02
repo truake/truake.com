@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Playfair_Display, IBM_Plex_Mono, Syne } from "next/font/google";
+import { Playfair_Display, IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
 import { DiffrNav } from "./diffr-nav";
 import { AppDownloadDock } from "./components/AppDownloadDock";
 import { appleItunesApp } from "./components/dock-context";
@@ -34,8 +34,11 @@ const ibmMono = IBM_Plex_Mono({
   preload: false,
 });
 
-const syne = Syne({
+// IBM Plex Sans replaces Syne for all UI labels, controls, badges, and subheads
+// (keeping --font-syne variable name so existing components upgrade seamlessly).
+const ibmSans = IBM_Plex_Sans({
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
   variable: "--font-syne",
   display: "swap",
 });
@@ -47,8 +50,8 @@ export default function DiffrLayout({
 }) {
   return (
     <div
-      className={`${playfair.variable} ${ibmMono.variable} ${syne.variable}`}
-      style={{ fontFamily: "var(--font-syne), sans-serif" }}
+      className={`${playfair.variable} ${ibmMono.variable} ${ibmSans.variable}`}
+      style={{ fontFamily: "var(--font-syne), -apple-system, BlinkMacSystemFont, sans-serif" }}
     >
       <DiffrNav />
       {children}

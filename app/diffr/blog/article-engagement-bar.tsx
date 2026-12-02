@@ -366,7 +366,7 @@ export function ArticleAudioAndShare({
           </div>
 
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginTop: '10px' }}>
-            <span style={{ fontSize: '11px', fontVariantNumeric: 'tabular-nums', color: 'rgba(42,38,32,0.55)' }}>
+            <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: '11px', fontVariantNumeric: 'tabular-nums', color: 'rgba(42,38,32,0.55)' }}>
               {formatTime(elapsedSeconds)}
             </span>
             <div style={{ flex: 1, height: '4px', borderRadius: '2px', background: 'rgba(42,38,32,0.12)', overflow: 'hidden' }}>
@@ -379,7 +379,7 @@ export function ArticleAudioAndShare({
                 }}
               />
             </div>
-            <span style={{ fontSize: '11px', fontVariantNumeric: 'tabular-nums', color: 'rgba(42,38,32,0.55)' }}>
+            <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: '11px', fontVariantNumeric: 'tabular-nums', color: 'rgba(42,38,32,0.55)' }}>
               {formatTime(totalSeconds)}
             </span>
           </div>
