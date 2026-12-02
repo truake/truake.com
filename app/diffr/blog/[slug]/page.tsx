@@ -20,6 +20,7 @@ import {
 import { BLOG_SLUG_TO_START } from '../../blog-slug-maps'
 import { appleItunesApp } from '../../components/dock-context'
 import { SCENE_SERIES_CATEGORIES, SCENE_SERIES_HUB_SLUG } from '../scene-series-config'
+import { ArticleAudioAndShare, GooglePreferredSourceButton } from '../article-engagement-bar'
 
 interface Props {
   params: Promise<{ slug: string }>
@@ -471,6 +472,7 @@ export default async function BlogPostPage({ params }: Props) {
           }}>
             {post.description}
           </p>
+          <GooglePreferredSourceButton />
           {shareImage && (
             // WeChat / iMessage often ignore og:image and take the first <img>.
             // Next/Image optimizer URLs (and AVIF) fail those crawlers.
@@ -496,6 +498,13 @@ export default async function BlogPostPage({ params }: Props) {
               />
             </div>
           )}
+          <ArticleAudioAndShare
+            title={post.title}
+            description={post.description}
+            htmlContent={post.content}
+            url={`https://truake.com/diffr/blog/${post.slug}`}
+            imageUrl={shareImage ?? (coverImage ? `https://truake.com${coverImage}` : null)}
+          />
           {/* double hairline rule — the editorial fold between header and body */}
           <div style={{ borderTop: '2px solid rgba(42,38,32,0.55)', borderBottom: '1px solid rgba(42,38,32,0.18)', height: '4px', margin: '34px 0' }} />
         </header>
