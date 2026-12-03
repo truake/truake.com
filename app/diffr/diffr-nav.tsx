@@ -20,6 +20,7 @@ const showBrandOrigin =
   process.env.NEXT_PUBLIC_ENABLE_BRAND_ORIGIN === "true";
 
 const NAV_ITEMS = [
+  { href: "/diffr/curated", label: "Curated" },
   { href: "/diffr/blog/scene-series", label: "Scene Series" },
   { href: "/diffr/blog", label: "Blog" },
   { href: "/diffr/start", label: "Start Guides" },
@@ -102,7 +103,6 @@ export function DiffrNav() {
             height={163}
             priority
             className="h-[38px] sm:h-[34px] w-auto"
-            style={{ filter: "brightness(0) invert(1)" }}
           />
         </Link>
 
