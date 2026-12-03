@@ -85,53 +85,92 @@ function SlotCard({ slot, cardV, imgV, hover }: {
         padding: "16px",
       }}
     >
-      {/* Image or pending placeholder */}
+      {/* Square white-bg product frame + bottom-right circular brand logo */}
       <div
         style={{
+          position: "relative",
           flexShrink: 0,
-          width: "84px",
-          height: "84px",
-          borderRadius: "10px",
-          overflow: "hidden",
-          background: ready || slot.logoUrl ? "#fff" : "rgba(42,38,32,0.045)",
-          border: `1px solid ${C.bd}`,
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
+          width: "132px",
+          height: "132px",
         }}
       >
-        {ready ? (
-          // External R2 image — plain img (domain not in next/image config)
-          // eslint-disable-next-line @next/next/no-img-element
-          <motion.img
-            variants={imgV}
-            src={slot.imageUrl!}
-            alt={`${slot.brandName} — ${slot.productTypeName}`}
-            width={84}
-            height={84}
-            loading="lazy"
-            style={{ width: "100%", height: "100%", objectFit: "contain" }}
-          />
-        ) : slot.logoUrl ? (
-          // No product photo yet → feature the brand logo large in the tile.
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={slot.logoUrl}
-            alt={`${slot.brandName} logo`}
-            loading="lazy"
-            style={{ width: "78%", height: "78%", objectFit: "contain" }}
-          />
-        ) : (
-          <span
+        <div
+          style={{
+            width: "100%",
+            height: "100%",
+            borderRadius: "12px",
+            overflow: "hidden",
+            background: ready || slot.logoUrl ? "#fff" : "rgba(42,38,32,0.045)",
+            border: `1px solid ${C.bd}`,
+            padding: "8px",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+          }}
+        >
+          {ready ? (
+            // External R2 image — plain img (domain not in next/image config)
+            // eslint-disable-next-line @next/next/no-img-element
+            <motion.img
+              variants={imgV}
+              src={slot.imageUrl!}
+              alt={`${slot.brandName} — ${slot.productTypeName}`}
+              width={132}
+              height={132}
+              loading="lazy"
+              style={{ width: "100%", height: "100%", objectFit: "contain" }}
+            />
+          ) : slot.logoUrl ? (
+            // No product photo yet → feature the brand logo large in the tile.
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={slot.logoUrl}
+              alt={`${slot.brandName} logo`}
+              loading="lazy"
+              style={{ width: "78%", height: "78%", objectFit: "contain" }}
+            />
+          ) : (
+            <span
+              style={{
+                fontFamily: "var(--font-display), 'IBM Plex Sans', sans-serif",
+                fontSize: "34px",
+                fontWeight: 700,
+                color: C.t40,
+              }}
+            >
+              {slot.brandName.charAt(0) || "·"}
+            </span>
+          )}
+        </div>
+
+        {/* Circular brand logo badge anchored at bottom-right corner */}
+        {ready && slot.logoUrl && (
+          <div
             style={{
-              fontFamily: "var(--font-display), 'Playfair Display', serif",
-              fontSize: "28px",
-              fontWeight: 700,
-              color: C.t40,
+              position: "absolute",
+              right: "-6px",
+              bottom: "-6px",
+              width: "46px",
+              height: "46px",
+              borderRadius: "50%",
+              background: "#fff",
+              border: `1px solid rgba(42,38,32,0.16)`,
+              boxShadow: "0 2px 8px rgba(42,38,32,0.12)",
+              padding: "6px",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              overflow: "hidden",
             }}
           >
-            {slot.brandName.charAt(0) || "·"}
-          </span>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={slot.logoUrl}
+              alt={`${slot.brandName} logo`}
+              loading="lazy"
+              style={{ width: "100%", height: "100%", objectFit: "contain", display: "block" }}
+            />
+          </div>
         )}
       </div>
 
@@ -139,43 +178,27 @@ function SlotCard({ slot, cardV, imgV, hover }: {
       <div style={{ flex: 1, minWidth: 0 }}>
         <p
           style={{
-            fontSize: "10px",
+            fontSize: "10.5px",
             fontWeight: 700,
             letterSpacing: "0.1em",
             textTransform: "uppercase",
             color: C.blue,
-            margin: "2px 0 5px",
+            margin: "2px 0 6px",
           }}
         >
           {slot.productTypeName}
         </p>
-        {ready && slot.logoUrl ? (
-          // Product photo is in the tile → feature the brand logo here, prominent.
-          <div style={{ margin: "2px 0 4px" }}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={slot.logoUrl}
-              alt={`${slot.brandName} logo`}
-              loading="lazy"
-              style={{ height: "32px", width: "auto", maxWidth: "150px", objectFit: "contain", objectPosition: "left center", display: "block" }}
-            />
-            <p style={{ fontSize: "13px", fontWeight: 600, color: C.t60, margin: "5px 0 0", lineHeight: 1.25 }}>
-              {slot.brandName}
-            </p>
-          </div>
-        ) : (
-          <p
-            style={{
-              fontSize: "16px",
-              fontWeight: 700,
-              color: C.text,
-              margin: "0 0 2px",
-              lineHeight: 1.25,
-            }}
-          >
-            {slot.brandName}
-          </p>
-        )}
+        <p
+          style={{
+            fontSize: "16px",
+            fontWeight: 700,
+            color: C.text,
+            margin: "0 0 4px",
+            lineHeight: 1.25,
+          }}
+        >
+          {slot.brandName}
+        </p>
         {slot.productLine && (
           <p style={{ fontSize: "13px", color: C.t60, margin: "0 0 8px", lineHeight: 1.4 }}>
             {slot.productLine}
@@ -258,8 +281,8 @@ export default function SceneBrandKit({ kit }: { kit: Kit }) {
         viewport={{ once: true, margin: "-40px" }}
         style={{
           display: "grid",
-          gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))",
-          gap: "12px",
+          gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
+          gap: "16px",
         }}
       >
         {kit.slots.map((slot) => (
