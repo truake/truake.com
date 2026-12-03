@@ -27,7 +27,20 @@ const nextConfig: NextConfig = {
     ];
   },
   async headers() {
+    // Feature-flag-dependent Cache-Control & X-Robots-Tag headers on /diffr/brand-origin*
+    // and /diffr/brands/* are enforced dynamically at request time via proxy.ts so runtime
+    // flag changes never inherit stale build-time headers.
     return [
+      {
+        source: "/api/diffr/brand-origin/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "private, no-store, no-cache, max-age=0, must-revalidate",
+          },
+          { key: "X-Robots-Tag", value: "noindex, nofollow" },
+        ],
+      },
       {
         source: "/.well-known/apple-app-site-association",
         headers: [
