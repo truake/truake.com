@@ -160,6 +160,7 @@ export const OG_BASE_SLUGS = new Set<string>([
   'pilot-aviation-edc-brand-guide',
   'wimb-seoul-studio-charms-brand-guide',
   'styling-technical-gorpcore-brand-guide',
+  'high-speed-railway-modeling-1-160-brand-guide',
 ])
 
 export function ogBaseUrl(slug: string): string | null {
