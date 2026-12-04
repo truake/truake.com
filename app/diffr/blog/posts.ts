@@ -10242,6 +10242,48 @@ Diffr ends with: here is what you get.</p>
 <p>Test or swap any layer in <a href="/diffr/start/styling-technical-gorpcore-kit">Diffr&apos;s interactive Technical Gorpcore Kit</a> (preset 223) or open it in <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a>.</p>
 `.trim(),
   },
+  {
+    slug: 'high-speed-railway-modeling-1-160-brand-guide',
+    title: 'High-Speed Railway Modeling · 1:160: Build a Working N-Scale Shinkansen Scene (Preset 224)',
+    description: 'Build a working N-scale high-speed railway with KATO trains, TOMIX infrastructure and specialist brands for a believable miniature world.',
+    date: '2026-12-04',
+    readTime: '7 min read',
+    tags: ['Model & Hobby', 'N scale', '1:160 railway modeling', 'KATO Shinkansen', 'TOMIX Fine Track', 'one brand per slot', 'scene series'],
+    category: 'product',
+    excerpt: 'One high-speed train collection, one coherent railway system, and eight specialist diorama makers—KATO, TOMIX, GREENMAX, TOMYTEC, Preiser, NOCH, Woodland Scenics, FALLER, Deluxe Materials, and Tamiya.',
+    content: `
+<p>There is something uniquely compelling about a high-speed train passing through a miniature city. The long, streamlined body emerges from behind a station, glides along an elevated concrete viaduct and disappears into a landscape that seems much larger than the table on which it stands. Unlike a static model displayed on a shelf, a model railway brings movement, architecture, engineering and everyday life together in a single hobby.</p>
+<p>But getting started can be surprisingly complicated. A beautiful train is only one part of the experience. Tracks, electrical controls, stations, buildings and scenery must work together. Choosing a brand for each individual component without understanding their dependencies can leave a beginner with an impressive collection of boxes and no functioning railway.</p>
+<p>This Diffr Scene (preset 224) takes a different approach: start with <strong>KATO</strong> as the high-speed train specialist, build the operating railway around <strong>TOMIX</strong>, and introduce other specialist brands only where they contribute a distinct function. The result is a coherent miniature world rather than a shopping list of competing products.</p>
+
+<h2>Why 1:160 Is a Compelling Scale for High-Speed Trains</h2>
+<p>High-speed trains are unusually long subjects. A real train approximately 400 meters long would still measure about 2.5 meters at 1:160. That makes even N scale a meaningful spatial challenge when reproducing a full-length formation.</p>
+<p>The advantage is that N gauge uses a compact 9 mm track gauge, allowing a convincing railway to occupy considerably less space than a comparable HO layout. Shorter formations make it possible to begin on a modest tabletop and expand gradually. Scale and gauge are not interchangeable terms: Japanese Shinkansen models are commonly 1:160, while conventional Japanese N-gauge trains and many accessories are 1:150. Both can use 9 mm rails.</p>
+
+<h2>Slot-by-Slot Brand Breakdown</h2>
+<ul>
+<li><strong>01 High-Speed Train &mdash; KATO</strong>: Powered 1:160 Shinkansen basic set (such as the N700S Nozomi 4-Car Basic Set). Start with a powered basic set rather than an unpowered add-on, and match the manufacturer&apos;s formation diagram before extending.</li>
+<li><strong>02 Railway System &mdash; TOMIX</strong>: Fine Track sectional track, compatible DC power unit, feeders, elevated viaducts, station platforms and catenary masts. KATO trains run smoothly on TOMIX 9 mm two-rail DC track, but never mix KATO and TOMIX track pieces mid-loop because their joiners and double-track spacing differ.</li>
+<li><strong>03 Architecture &mdash; GREENMAX</strong>: Modern Japanese railway-adjacent buildings (offices, commercial frontages, station entrances). Many Japanese kits use 1:150 proportions—verify clearances for strict 1:160 builds.</li>
+<li><strong>04 Road Vehicles &mdash; TOMYTEC</strong>: The Bus Collection and Car Collection to anchor bus interchanges and taxi queues outside the station. (TOMIX is a brand of TOMYTEC within the Takara Tomy group.)</li>
+<li><strong>05 Miniature Figures &mdash; Preiser</strong>: Explicitly labeled 1:160 passengers and railway personnel to communicate human scale on platforms and plazas.</li>
+<li><strong>06 Landscape &mdash; NOCH</strong>: N-scale trees, grass and terrain materials to soften embankments without encroaching on the train&apos;s operating envelope.</li>
+<li><strong>07 Environmental Lighting &mdash; Woodland Scenics</strong>: Just Plug lighting ecosystem kept electrically separate from traction power for evening station atmosphere.</li>
+<li><strong>08 Urban Infrastructure &mdash; FALLER</strong>: N-scale road surfaces, pedestrian areas and geographically neutral street furniture.</li>
+<li><strong>09 Modeling Adhesive &mdash; Deluxe Materials</strong>: Specialist scenic and plastic adhesives—always test on scrap and keep glue away from rail joiners and electrical contacts.</li>
+<li><strong>10 Modeling Tools &mdash; Tamiya</strong>: Sharp pointed side cutters, precision tweezers and finishing tools for clean kit assembly.</li>
+</ul>
+
+<h2>A Practical Path from First Train to Complete Scene</h2>
+<p><strong>Stage 1: Make it run.</strong> Begin with a powered train, a closed TOMIX track loop, a compatible controller and feeder. <strong>Stage 2: Establish the main line.</strong> Expand to broader curves (400 mm+ where space permits) and an elevated station. <strong>Stage 3: Create a destination.</strong> Introduce GREENMAX buildings, FALLER roads, TOMYTEC vehicles and Preiser figures. <strong>Stage 4: Refine the atmosphere.</strong> Add NOCH landscape textures and Woodland Scenics Just Plug lighting.</p>
+
+<h2>One Brand Per Function, Not One Brand for Everything</h2>
+<p>The most important decision in this scene is the separation between the train collection and the operating infrastructure. KATO supplies the moving centerpiece; TOMIX supplies the railway on which it travels; the remaining eight specialists build the world around it. <strong>Buy the brand, not the listing.</strong></p>
+
+<h2>Swap Any Slot Live</h2>
+<p>Open preset 224 directly in <a href="/diffr/start/high-speed-railway-modeling-1-160-kit">Diffr&apos;s interactive 1:160 High-Speed Railway Kit</a> or download <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a>.</p>
+`.trim(),
+  },
 ]
 
 export function getPostBySlug(slug: string): BlogPost | undefined {

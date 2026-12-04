@@ -182,6 +182,7 @@ export const BLOG_SLUG_TO_PRESET: Record<string, number> = {
   'pilot-aviation-edc-brand-guide': 221,
   'wimb-seoul-studio-charms-brand-guide': 222,
   'styling-technical-gorpcore-brand-guide': 223,
+  'high-speed-railway-modeling-1-160-brand-guide': 224,
 }
 
 export async function generateStaticParams() {

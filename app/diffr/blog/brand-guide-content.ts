@@ -359,6 +359,8 @@ export const BLOG_TLDR: Record<string, string> = {
     'Bottom line: A 10-slot Seongsu-dong creative director bag carry uniting tactile Korean and Japanese craftsmanship—featuring the Lemaire Small Croissant Bag in Dark Chocolate, Hender Scheme leather charm, Tamburins Egg Lip Balm, Nonfiction Santal Cream, Hobonichi A6, and Nothing Ear (open). Explore preset 222 below.',
   'styling-technical-gorpcore-brand-guide':
     'Bottom line: A 9-slot winter technical commuter system with 9 distinct outdoor and fragrance houses—pairing the Arc\'teryx Veilance Monitor Coat, Goldwin High Loft Fleece, Icebreaker 200 Oasis base layer, Gramicci Cordura pants, and Roa Hiking Andreas boots. Explore preset 223 below.',
+  'high-speed-railway-modeling-1-160-brand-guide':
+    'Bottom line: A 10-slot 1:160 N-scale high-speed railway kit built around a KATO powered Shinkansen centerpiece and a coherent TOMIX Fine Track operating system—supported by GREENMAX architecture, TOMYTEC road vehicles, Preiser 1:160 figures, NOCH scenery, Woodland Scenics Just Plug lighting, FALLER urban accessories, Deluxe Materials adhesives, and Tamiya tools. Explore preset 224 below.',
 }
 
 export interface FaqItem {
@@ -3903,6 +3905,16 @@ export const BLOG_FAQ: Record<string, FaqItem[]> = {
     {
       q: 'Why pair Roa Hiking Andreas boots with Gramicci Cordura pants?',
       a: 'The wide-leg Gramicci Cordura Relaxed Pant drapes cleanly over the Vibram Megagrip lug sole and Kudu-leather upper of the Roa Andreas boot, balancing city proportion with icy-pavement traction.',
+    },
+  ],
+  'high-speed-railway-modeling-1-160-brand-guide': [
+    {
+      q: 'Can KATO N-scale Shinkansen trains run on TOMIX Fine Track?',
+      a: 'Yes. Both use the standard 9 mm N-gauge two-rail DC operating system, so a KATO N700S Shinkansen runs smoothly on TOMIX Fine Track as long as curve radii (ideally 315 mm–400 mm+) and power specs are matched. However, KATO and TOMIX track pieces use different joiners and geometry and should not be mixed mid-loop.',
+    },
+    {
+      q: 'Why are Japanese buildings and buses often 1:150 while Shinkansen models are 1:160?',
+      a: 'N gauge defines the 9 mm rail spacing rather than a single universal scale. Japanese Shinkansen models are typically built to 1:160 so their long cars stay manageable, while conventional Japanese trains, GREENMAX structures, and TOMYTEC vehicles frequently use 1:150.',
     },
   ],
 }
