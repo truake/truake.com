@@ -786,8 +786,8 @@ export const posts: BlogPost[] = [
   },
   {
     slug: 'who-owns-skims-brand-guide',
-    title: 'Who Owns SKIMS in 2026? Skims Body Inc., Founders & Best Lines',
-    description: 'SKIMS is owned by privately held Skims Body, Inc. (co-founded by Kim Kardashian, Jens Grede, and Emma Grede). Full ownership, valuation, Fits Everybody vs Soft Lounge, and what to buy.',
+    title: 'Who Owns SKIMS? Parent Company, Founders & Investors (2026)',
+    description: 'SKIMS is privately owned by Skims Body, Inc. (Kim Kardashian, Jens & Emma Grede)—not a public conglomerate. See equity backers, brand structure & best lines.',
     date: '2026-11-16',
     readTime: '7 min read',
     tags: ['who owns skims', 'skims parent company', 'who founded skims', 'skims fits everybody vs soft lounge', 'shapewear', 'loungewear', 'womens fashion', 'one brand rule'],
@@ -795,7 +795,7 @@ export const posts: BlogPost[] = [
     excerpt: 'SKIMS is operated by privately held Skims Body, Inc., co-founded in 2019 by Kim Kardashian, Jens Grede, and Emma Grede. Here is the ownership map, sister-venture context (Good American), and an honest verdict on which SKIMS pieces actually earn a wardrobe slot.',
     content: `
 <p><strong>Who owns SKIMS?</strong> SKIMS is owned by <strong>Skims Body, Inc.</strong>, a privately held American apparel and shapewear company co-founded in September 2019 by <strong>Kim Kardashian</strong>, CEO <strong>Jens Grede</strong>, and Chief Product Officer <strong>Emma Grede</strong>. Kim Kardashian and Jens Grede remain the largest individual shareholders alongside institutional venture and growth investors including <strong>Thrive Capital</strong>, <strong>Greenoaks</strong>, <strong>Wellington Management</strong>, <strong>Lone Pine Capital</strong>, and <strong>D1 Capital Partners</strong>.</p>
-<p>Unlike legacy mall intimates brands such as Victoria&rsquo;s Secret or <a href="/diffr/blog/who-owns-free-people-brand-guide">Free People (owned by URBN)</a>, SKIMS is not owned by a traditional public retail conglomerate. Nor is it affiliated with <a href="/diffr/blog/who-owns-alo-yoga-brand-guide">Alo Yoga</a>, Lululemon, or <a href="/diffr/blog/aritzia-sub-brands-guide">Aritzia</a>. Its closest corporate cousins are other Grede-co-founded brands &mdash; notably <strong>Good American</strong> (co-founded by Emma Grede and Khlo&eacute; Kardashian) and <strong>Safely</strong> &mdash; though SKIMS operates as a separate legal entity.</p>
+<p>Unlike legacy mall intimates brands such as Victoria&rsquo;s Secret or <a href="/diffr/blog/who-owns-free-people-brand-guide">Free People (owned by URBN)</a>, SKIMS is not owned by a traditional public retail conglomerate. Nor is it affiliated with <a href="/diffr/blog/who-owns-alo-yoga-brand-guide">Alo Yoga</a>, Lululemon, or <a href="/diffr/blog/aritzia-sub-brands-guide">Aritzia</a>. Its closest corporate cousins are other Grede-co-founded brands &mdash; notably <strong>Good American</strong> (co-founded by Emma Grede and Khlo&eacute; Kardashian) and <strong>Safely</strong> &mdash; though SKIMS operates as a separate legal entity. Explore more verified brand ownership dossiers in the <a href="/diffr/brand-origin">Diffr Brand Origin Hub</a>.</p>
 
 <h2>SKIMS Ownership &amp; Corporate Structure</h2>
 <table><thead><tr><th>Stakeholder</th><th>Role in SKIMS</th><th>Notes</th></tr></thead><tbody>
@@ -1112,8 +1112,8 @@ export const posts: BlogPost[] = [
   },
   {
     slug: 'vuori-vs-alo-brand-guide',
-    title: 'Vuori vs Alo Yoga (2026): DreamKnit vs Airlift Quality & Fit',
-    description: 'Vuori vs Alo Yoga compared in 2026: DreamKnit loungewear vs Airlift studio compression, pilling & wash longevity, sizing, and which brand wins each slot.',
+    title: 'Vuori vs Alo Yoga (2026): Which Is Better Quality & Worth It?',
+    description: 'Vuori vs Alo Yoga tested side by side: which lasts longer without pilling, DreamKnit vs Airlift fit, price-to-quality verdict, and which brand wins each slot.',
     date: '2026-11-17',
     readTime: '6 min read',
     tags: ['vuori vs alo', 'alo vs vuori', 'vuori vs alo yoga', 'athleisure', 'one brand rule'],
@@ -9671,8 +9671,8 @@ Diffr ends with: here is what you get.</p>
   },
   {
     slug: 'on-vs-hoka-brand-guide',
-    title: 'On Cloud vs Hoka (2026): Cushioning, Durability & Which Running Shoe Wins',
-    description: 'On Cloud vs Hoka compared side-by-side: CloudTec vs thick EVA meta-rocker, walking vs running, durability, sizing, and when Brooks or ASICS wins instead.',
+    title: 'On vs Hoka (2026): Which Is Better for Walking & Running?',
+    description: 'On Cloud vs Hoka compared for walking, standing all day, and running: CloudTec firmness vs Hoka plush cushion, durability miles, and which shoe wins your foot type.',
     date: '2026-11-22',
     readTime: '6 min read',
     tags: ['on vs hoka', 'on cloud vs hoka', 'hoka clifton 9 vs on cloudmonster', 'best walking shoes', 'running shoes', 'one brand rule'],
