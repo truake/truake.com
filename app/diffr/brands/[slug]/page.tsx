@@ -38,8 +38,13 @@ export async function generateMetadata({
 
   const { brand } = dossier;
   const canonical = `https://truake.com/diffr/brands/${brand.slug}`;
-  const title = `${brand.name} Origin, Founder & Ownership | Diffr`;
-  const description = `Discover the available evidence on ${brand.name}'s origins, history, ownership and manufacturing. See sources and verification status.`;
+  const originCountry = brand.is_origin_published ? formatCountryNameOnly(brand.origin_country_code) : null;
+  const title = originCountry
+    ? `Where Is ${brand.name} From? ${originCountry} Origin & Ownership | Diffr`
+    : `Where Is ${brand.name} From? Origin, Founder & Ownership | Diffr`;
+  const description = originCountry
+    ? `${brand.name} is from ${[brand.founding_city, originCountry].filter(Boolean).join(", ")}${brand.founded_year ? ` (founded ${brand.founded_year})` : ""}. See verified origin country, founders, current parent ownership & manufacturing evidence.`
+    : `Discover what country ${brand.name} is from—verified founding origin, founders, corporate ownership and manufacturing evidence.`;
 
   const allowIndex = isBrandOriginPublicEnabled() && isSubstantiveBrandOriginPage(dossier);
 
@@ -444,6 +449,56 @@ export default async function BrandOriginDetailPage({
             })),
           }
         : {}),
+    });
+  }
+
+  if (overallStatus === "VERIFIED" && brand.is_origin_published && originCountryName) {
+    const faqItems: { "@type": "Question"; name: string; acceptedAnswer: { "@type": "Answer"; text: string } }[] = [
+      {
+        "@type": "Question",
+        name: `What country is ${brand.name} from?`,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: `${brand.name} originated in ${foundedLocationDisplay || originCountryName}${
+            foundedYearDisplay ? ` (founded ${foundedYearDisplay})` : ""
+          }.`,
+        },
+      },
+      {
+        "@type": "Question",
+        name: `Who owns ${brand.name} today?`,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text:
+            currentOwners.length > 0
+              ? `${brand.name} is owned by ${currentOwners
+                  .map((o) =>
+                    o.ultimate_parent_name && o.ultimate_parent_name !== o.legal_entity_name
+                      ? `${o.legal_entity_name} (ultimate parent: ${o.ultimate_parent_name})`
+                      : o.legal_entity_name
+                  )
+                  .join("; ")}.`
+              : `See Diffr's verified ownership and evidence dossier for ${brand.name}.`,
+        },
+      },
+    ];
+    if (comparisonCountryName) {
+      faqItems.push({
+        "@type": "Question",
+        name: `Is ${brand.name} a ${comparisonCountryName} brand?`,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text:
+            primaryControlCountryName && primaryControlCountryName !== originCountryName
+              ? `${brand.name} was founded in ${originCountryName}, while its current ultimate corporate control is linked to ${primaryControlCountryName}.`
+              : `Yes—${brand.name}'s verified founding origin is ${originCountryName}.`,
+        },
+      });
+    }
+    graph.push({
+      "@type": "FAQPage",
+      "@id": `${canonical}#faq`,
+      mainEntity: faqItems,
     });
   }
 
