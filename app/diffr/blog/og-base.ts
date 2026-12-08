@@ -161,6 +161,9 @@ export const OG_BASE_SLUGS = new Set<string>([
   'wimb-seoul-studio-charms-brand-guide',
   'styling-technical-gorpcore-brand-guide',
   'high-speed-railway-modeling-1-160-brand-guide',
+  'community-pocket-dump-edc-brand-guide',
+  'wimb-daikanyama-charms-brand-guide',
+  'styling-balun-streetwear-brand-guide',
 ])
 
 export function ogBaseUrl(slug: string): string | null {
