@@ -361,6 +361,12 @@ export const BLOG_TLDR: Record<string, string> = {
     'Bottom line: A 9-slot winter technical commuter system with 9 distinct outdoor and fragrance houses—pairing the Arc\'teryx Veilance Monitor Coat, Goldwin High Loft Fleece, Icebreaker 200 Oasis base layer, Gramicci Cordura pants, and Roa Hiking Andreas boots. Explore preset 223 below.',
   'high-speed-railway-modeling-1-160-brand-guide':
     'Bottom line: A 10-slot 1:160 N-scale high-speed railway kit built around a KATO powered Shinkansen centerpiece and a coherent TOMIX Fine Track operating system—supported by GREENMAX architecture, TOMYTEC road vehicles, Preiser 1:160 figures, NOCH scenery, Woodland Scenics Just Plug lighting, FALLER urban accessories, Deluxe Materials adhesives, and Tamiya tools. Explore preset 224 below.',
+  'community-pocket-dump-edc-brand-guide':
+    'Bottom line: A 10-slot community-vetted pocket dump EDC with zero cutting-tool redundancy—combining the Tudor Ranger 39mm, Kershaw Bel Air MagnaCut (sole blade), Coast Slayer Pro, Lamy 2000, Lost Dutchman Franklin wallet, KeyBar, Field Notes Expedition, OtterBox 10K, WaterField Shinjuku Sling, and Technics EAH-AZ80. Explore preset 225 below.',
+  'wimb-daikanyama-charms-brand-guide':
+    'Bottom line: A 10-slot Tokyo Daikanyama bookstore and matcha carry combining an Osoi Toni Mini Hobo Bag with authentic Sanrio Cinnamoroll & Stand Oil Heart Pod charms, Rom&nd Glasting Balm, Jurlique Rosewater Hand Cream, Traveler\'s Notebook Passport, Belkin Qi2 5K, Kobo Libra Colour, and BornToStandOut Dirty Rice. Explore preset 226 below.',
+  'styling-balun-streetwear-brand-guide':
+    'Bottom line: A 9-slot sculptural streetwear outfit anchored by the Balun SPD-01 ("Speedy 01") EVA foam slip-on—balanced with a Stüssy Insulated Work Jacket, Entire Studios 510gsm Heavy Hood, Carhartt WIP Pocket Tee, Needles H.D. Pant, Anonymous Ism slub socks, Aimé Leon Dore Unisphere Hat, Casio G-SHOCK GM-2100-1A, and Fugazzi Angel Dust. Explore preset 227 below.',
 }
 
 export interface FaqItem {
@@ -3915,6 +3921,36 @@ export const BLOG_FAQ: Record<string, FaqItem[]> = {
     {
       q: 'Why are Japanese buildings and buses often 1:150 while Shinkansen models are 1:160?',
       a: 'N gauge defines the 9 mm rail spacing rather than a single universal scale. Japanese Shinkansen models are typically built to 1:160 so their long cars stay manageable, while conventional Japanese trains, GREENMAX structures, and TOMYTEC vehicles frequently use 1:150.',
+    },
+  ],
+  'community-pocket-dump-edc-brand-guide': [
+    {
+      q: 'Why carry a single dedicated folder like the Kershaw Bel Air instead of pairing it with a pry bar?',
+      a: 'Community pocket dumps increasingly favor pocket minimalism over redundancy. A robust reverse-tanto blade in CPM-MagnaCut handles 95% of daily slicing tasks cleanly while saving pocket weight and eliminating metallic clanking.',
+    },
+    {
+      q: 'Why choose Yupo synthetic paper in the Field Notes Expedition over standard cotton paper?',
+      a: 'Yupo polypropylene paper is completely waterproof and tear-proof against pocket sweat and rain; paired with a pressurized-feel Lamy 2000 ballpoint, notes stay legible in any weather.',
+    },
+  ],
+  'wimb-daikanyama-charms-brand-guide': [
+    {
+      q: 'How do you layer multiple charms on a structured leather bag like the Osoi Toni Mini without scratching it?',
+      a: 'Clip heavy metal hardware like the Stand Oil Heart Pod carabiner onto the bag\'s existing D-ring or buckle base rather than raw leather edges, and use the soft Sanrio plush mascot as a buffer.',
+    },
+    {
+      q: 'Why pair a Kobo Libra Colour with a paper Traveler\'s Notebook?',
+      a: 'The 7-inch glare-free Kobo handles long-form novels and manga, while the Passport-size Traveler\'s Notebook captures quick analog sketches, bookstore wishlists, and paper ephemera.',
+    },
+  ],
+  'styling-balun-streetwear-brand-guide': [
+    {
+      q: 'How do you style sculpted EVA foam slip-ons like the Balun SPD-01 without looking sloppy?',
+      a: 'Pant volume and sock texture: wide, darted trousers like the Needles H.D. Pant drape naturally over the rounded toe box while thick ribbed Anonymous Ism socks peek through the forefoot ventilation ports.',
+    },
+    {
+      q: 'How should you clean and maintain molded EVA foam footwear like the SPD-01?',
+      a: 'Avoid machine washing or leaving EVA foam in direct high heat. Wipe with mild dish soap, lukewarm water, and a soft cloth, then air-dry in the shade.',
     },
   ],
 }

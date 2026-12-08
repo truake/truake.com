@@ -44,6 +44,7 @@ export const posts: BlogPost[] = [
 <h2 id="edc">EDC Scenes</h2>
 <p>Everyday carry flat lays &mdash; knives, watches, pens, and carry bags with one Japanese or Western specialist per slot.</p>
 <ul>
+<li><a href="/diffr/blog/community-pocket-dump-edc-brand-guide">Community Pocket Dump &amp; Daily Carry Essentials</a> (preset 225)</li>
 <li><a href="/diffr/blog/pilot-aviation-edc-brand-guide">Commercial Pilot &amp; Flight-Deck Transit EDC</a> (preset 221)</li>
 <li><a href="/diffr/blog/maritime-harbor-edc-brand-guide">Maritime Coastal &amp; Harbor Field EDC</a> (preset 214)</li>
 <li><a href="/diffr/blog/urban-architect-edc-brand-guide">Urban Architect &amp; Draftsman EDC</a> (preset 209)</li>
@@ -76,6 +77,7 @@ export const posts: BlogPost[] = [
 <h2 id="wimb">WIMB Scenes</h2>
 <p>What&rsquo;s in my bag spills &mdash; luxury card lanes, compact cameras, beauty tint, and travel pain relief without brand monopolies.</p>
 <ul>
+<li><a href="/diffr/blog/wimb-daikanyama-charms-brand-guide">Tokyo Daikanyama Bookstore &amp; Matcha Carry</a> (preset 226)</li>
 <li><a href="/diffr/blog/wimb-seoul-studio-charms-brand-guide">Seoul Seongsu-dong Studio Carry &amp; Tactile Artisan Charms</a> (preset 222)</li>
 <li><a href="/diffr/blog/wimb-milan-espresso-brand-guide">Milanese Gallery &amp; Espresso Stroll WIMB</a> (preset 215)</li>
 <li><a href="/diffr/blog/wimb-rainy-london-commute-brand-guide">Rainy London Commute WIMB</a> (preset 210)</li>
@@ -100,6 +102,7 @@ export const posts: BlogPost[] = [
 <h2 id="ootd">OOTD Scenes</h2>
 <p>Outfit flat lays &mdash; trousers, layers, footwear, and accessories with one brand per wardrobe slot.</p>
 <ul>
+<li><a href="/diffr/blog/styling-balun-streetwear-brand-guide">Balun SPD-01 Sculptural Streetwear Layering</a> (preset 227)</li>
 <li><a href="/diffr/blog/styling-technical-gorpcore-brand-guide">Technical Commuter &amp; Contemporary Gorpcore Winter Layering</a> (preset 223)</li>
 <li><a href="/diffr/blog/styling-tokyo-sartorial-brand-guide">Downtown Tokyo Sartorial Casual OOTD</a> (preset 216)</li>
 <li><a href="/diffr/blog/styling-ivy-prep-autumn-brand-guide">Ivy-Prep &amp; Heritage Menswear OOTD</a> (preset 211)</li>
@@ -10282,6 +10285,119 @@ Diffr ends with: here is what you get.</p>
 
 <h2>Swap Any Slot Live</h2>
 <p>Open preset 224 directly in <a href="/diffr/start/high-speed-railway-modeling-1-160-kit">Diffr&apos;s interactive 1:160 High-Speed Railway Kit</a> or download <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a>.</p>
+`.trim(),
+  },
+  {
+    slug: 'community-pocket-dump-edc-brand-guide',
+    title: 'Community Pocket Dump EDC: 10 Tactile Daily Carry Essentials (Preset 225)',
+    description: 'One-brand-per-slot community EDC: Tudor Ranger 39mm, Kershaw Bel Air, Coast Slayer Pro, LAMY 2000 Ballpoint Pen, Lost Dutchman Leather The Franklin, KeyBar Aluminum, Field Notes Expedition, OtterBox 10K Power Bank, WaterField Designs Shinjuku Sling, and Technics EAH-AZ80.',
+    date: '2026-12-08',
+    readTime: '6 min read',
+    tags: ['EDC', 'pocket dump', 'Tudor Ranger', 'Kershaw Bel Air', 'LAMY 2000', 'Field Notes', 'WaterField Designs', 'one brand per slot', 'scene series'],
+    category: 'product',
+    excerpt: 'Ten pocket-dump staples across ten distinct heritage makers—field-watch legibility, MagnaCut crossbar action, stitchless saddle leather, waterproof expedition paper, and San Francisco ballistic-nylon carry.',
+    content: `
+<p>A true community pocket dump isn&apos;t a shelf-queen display—it&apos;s the exact rotation that survives subway commutes, coffee-table notes, and late-night errands without rattling or weighing down your pockets. This ten-slot <strong>Community Pocket Dump EDC</strong> (preset 225) assigns one specialist maker to every slot with zero brand overlap.</p>
+
+<h2>The Curation Logic: Why These 10 Pieces</h2>
+<p>Every item earns pocket real estate through <strong>tactile contrast and zero redundancy</strong>. A single Kershaw Bel Air handles cutting tasks with CPM MagnaCut steel and a slim aluminum handle, leaving room for a flat Coast Slayer Pro 1150L inspection light and a black anodized aluminum KeyBar that silences jingling keys. Stitchless folded leather on the Lost Dutchman The Franklin ages into a slim saddle-tan card envelope, while a LAMY 2000 Makrolon ballpoint pairs effortlessly with tear-resistant Field Notes Expedition pages in any weather.</p>
+<p>For transit overflow, WaterField Designs&apos; Shinjuku Sling consolidates the OtterBox 10,000mAh power bank and Technics EAH-AZ80 earbuds into one structured San Francisco ballistic-nylon silhouette.</p>
+
+<h2>Carry &amp; Craft Reading Notes</h2>
+<p>In <em>The Craftsman</em>, Richard Sennett describes how repeated daily use builds an intimate dialogue between hand and material—from the seamless brushed fiberglass Makrolon barrel of a LAMY 2000 to the chamfered edges of an anodized key organizer. Good pocket tools teach your fingers where to rest without looking.</p>
+<p>Similarly, Dieter Rams&apos;s principle of <em>less, but better</em> (<em>Weniger, aber besser</em>) anchors the horology and audio choices here: the Tudor Ranger 39mm strips dial clutter down to matte black and painted numerals, while the Technics EAH-AZ80 pairs understated aluminum housings with effortless multi-point switching.</p>
+
+<h2>Slot-by-Slot Brand Breakdown</h2>
+<ul>
+<li><strong>Horology &mdash; Tudor</strong>: Ranger 39mm (M79950-0001) satin-brushed steel tool watch with 70-hour Manufacture Calibre MT5402 and high-contrast expedition dial.</li>
+<li><strong>Cutting Tool &mdash; Kershaw</strong>: Bel Air Folding Knife MagnaCut Black with slim aluminum scales and crossbar lock.</li>
+<li><strong>Illumination &mdash; Coast</strong>: Slayer Pro 1150L Flat Flashlight with dual-beam flood/spot optics and magnetic tailcap.</li>
+<li><strong>Writing Instrument &mdash; LAMY</strong>: 2000 Ballpoint Pen Black Makrolon with sprung solid-steel clip and seamless Bauhaus taper.</li>
+<li><strong>Wallet &mdash; Lost Dutchman Leather</strong>: The Franklin Minimalist Wallet in Saddle Tan, hand-folded stitchless from full-grain vegetable-tanned leather.</li>
+<li><strong>Key Organizer &mdash; KeyBar</strong>: Black Anodized Aluminum Key Organizer that stacks keys silently into a pocket-clip chassis.</li>
+<li><strong>Notebook &mdash; Field Notes</strong>: Expedition Edition Memo Book printed on waterproof, tear-proof Yupo synthetic paper.</li>
+<li><strong>Power Bank &mdash; OtterBox</strong>: Fast Charge Power Bank 10,000mAh Black with ruggedized grip housing and dual-port USB-C/USB-A delivery.</li>
+<li><strong>Carry Pack &mdash; WaterField Designs</strong>: Shinjuku Sling in Black Ballistic Nylon, sewn in San Francisco for compact daily transit.</li>
+<li><strong>Audio &mdash; Technics</strong>: EAH-AZ80 Reference Wireless Earbuds Black with 10mm free-edge aluminum drivers and three-device multipoint Bluetooth.</li>
+</ul>
+
+<h2>Swap Any Slot Live</h2>
+<p>Open preset 225 directly in <a href="/diffr/start/community-pocket-dump-edc-kit">Diffr&apos;s interactive Community Pocket Dump Kit</a> or download <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to swap the watch, knife, or sling against real brand alternatives.</p>
+`.trim(),
+  },
+  {
+    slug: 'wimb-daikanyama-charms-brand-guide',
+    title: 'Tokyo Daikanyama Bookstore & Matcha Carry WIMB: 10 Picks (Preset 226)',
+    description: 'One-brand-per-slot Daikanyama WIMB: Osoi Toni Mini, rom&nd Glasting Melting Balm 06 Kaya Fig, Jurlique Rosewater Hand Cream, Hint Mint Peppermint Tin, Traveler\'s Company Passport Notebook, Belkin BoostCharge Pro 5K Qi2, Sanrio Cinnamoroll Charm, Stand Oil Heart Pod, Kobo Libra Colour, and BornToStandOut Dirty Rice.',
+    date: '2026-12-08',
+    readTime: '6 min read',
+    tags: ['WIMB', 'Tokyo WIMB', 'Daikanyama', 'Osoi Toni Mini', 'Travelers Company', 'BornToStandOut', 'Sanrio', 'one brand per slot', 'scene series'],
+    category: 'product',
+    excerpt: 'Inside a Tokyo Daikanyama T-Site carry—creamy curved Seoul leather, passport-sized Japanese paper, E-Ink reading, playful Sanrio & Stand Oil charms, and warm basmati-milk scent.',
+    content: `
+<p>An afternoon spent browsing architecture shelves at Daikanyama T-Site before grabbing iced matcha down Kyu-Yamate Dori calls for a bag that feels effortless on the shoulder yet holds every analog and sensory ritual cleanly. This ten-slot <strong>Tokyo Daikanyama Bookstore &amp; Matcha Carry WIMB</strong> (preset 226) pairs ten distinct Korean, Japanese, Australian, and American makers with zero repeats.</p>
+
+<h2>The Curation Logic: Why These 10 Pieces</h2>
+<p>The sculptural arc of an Osoi Toni Mini in Cream sets a soft neutral canvas, so everything clipped outside or tucked inside works in warm ivory, rose, and camel tones. Two playful tactile accents—a Sanrio Cinnamoroll Original Mascot Plush Keychain and a Stand Oil Heart Pod Mini Keyring Charm—add kinetic personality without crowding the strap, while inside, a Traveler&apos;s Company Passport notebook in camel and a 7-inch Kobo Libra Colour cover both analog margin notes and sunlit reading.</p>
+<p>Self-care and scent stay compact and spill-proof: rom&amp;nd&apos;s 06 Kaya Fig balm, Jurlique&apos;s 40mL Rosewater Balancing Hand Cream, a flat Hint Mint pocket tin, and a 15mL travel spray of BornToStandOut Dirty Rice (steamed rice, almond, and sandalwood) that fits comfortably beside a Sand-toned Belkin Qi2 5K magnetic power bank.</p>
+
+<h2>Bookstore &amp; Tactile Carry Reading Notes</h2>
+<p>In <em>The Poetics of Space</em>, Gaston Bachelard reflects on how small enclosures—drawers, tins, and miniature cases—concentrate comfort and memory. Unzipping a curved mini hobo to find a stamped brass-buttoned Traveler&apos;s Notebook beside a curved peppermint tin turns a five-minute cafe pause into a small personal sanctuary.</p>
+<p>That sensibility mirrors Kenya Hara&apos;s <em>Designing Design</em>, which emphasizes <em>haptic</em> awareness—the pleasure of paper grain, soft leather curves, and calm E-Ink contrast over harsh smartphone glare while reading in sunlit bookstore windows.</p>
+
+<h2>Slot-by-Slot Brand Breakdown</h2>
+<ul>
+<li><strong>Main Bag &mdash; Osoi</strong>: Toni Mini in Cream calfskin with signature curved silhouette and adjustable buckle strap.</li>
+<li><strong>Lip Care &mdash; rom&amp;nd</strong>: Glasting Melting Balm (06 Kaya Fig) for sheer fig-rose sheen on dry train rides.</li>
+<li><strong>Hand Care &mdash; Jurlique</strong>: Rosewater Balancing Hand Cream 40mL enriched with South Australian botanical extracts.</li>
+<li><strong>Mint Tin &mdash; Hint Mint</strong>: Classic Peppermint Pocket Tin with curved matte case for crisp post-matcha refreshment.</li>
+<li><strong>Notebook &mdash; Traveler&apos;s Company</strong>: Traveler&apos;s Notebook Passport Size in Camel leather with refillable Midori MD paper inserts.</li>
+<li><strong>Power Bank &mdash; Belkin</strong>: BoostCharge Pro Magnetic Power Bank 5K Qi2 Sand with built-in kickstand for cafe-table top-ups.</li>
+<li><strong>Bag Charm &mdash; Sanrio</strong>: Cinnamoroll Original Mascot Plush Keychain clipped to the strap ring for nostalgic Tokyo charm contrast.</li>
+<li><strong>Mini Pouch &mdash; Stand Oil</strong>: Heart Pod Mini Keyring Charm Black for wireless earbuds, transit coins, or hair clips.</li>
+<li><strong>E-Reader &mdash; Kobo</strong>: Libra Colour 7-inch E-Reader White with ergonomic page-turn buttons and IPX8 cafe-table peace of mind.</li>
+<li><strong>Fragrance &mdash; BornToStandOut</strong>: Dirty Rice Eau de Parfum 15mL blending warm basmati, bergamot, and creamy sandalwood.</li>
+</ul>
+
+<h2>Swap Any Slot Live</h2>
+<p>Explore preset 226 in <a href="/diffr/start/wimb-daikanyama-charms-kit">Diffr&apos;s interactive Daikanyama WIMB Kit</a> or open it in <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to customize the bag, notebook, or fragrance slot.</p>
+`.trim(),
+  },
+  {
+    slug: 'styling-balun-streetwear-brand-guide',
+    title: 'Balun SPD-01 Sculptural Streetwear OOTD: 9 Makers (Preset 227)',
+    description: 'One-brand-per-slot sculptural streetwear OOTD: Stüssy Insulated Work Jacket, Entire Studios Heavy Hood, Carhartt WIP Pocket T-Shirt, Needles H.D. Pant BDU, Balun SPD-01 EVA Slip-On, Anonymous Ism Slub Crew Socks, Aimé Leon Dore Unisphere Hat, Casio G-Shock GM-2100, and Fugazzi Angel Dust.',
+    date: '2026-12-08',
+    readTime: '6 min read',
+    tags: ['OOTD', 'Balun SPD-01', 'Entire Studios', 'Stussy', 'Carhartt WIP', 'Needles', 'Aime Leon Dore', 'one brand per slot', 'scene series'],
+    category: 'product',
+    excerpt: 'Nine distinct labels anchored by the sculptural Balun SPD-01—washed boxy fleece, rugged canvas workwear, balloon BDU trousers, Japanese slub knit socks, metal-bezel G-Shock utility, and crisp mineral cashmere scent.',
+    content: `
+<p>Modern streetwear lives in the tension between architectural footwear and relaxed, sun-faded workwear proportions. This nine-slot <strong>Balun SPD-01 Sculptural Streetwear OOTD</strong> (preset 227) builds an entire head-to-toe silhouette around nine distinct makers—no brand appears twice.</p>
+
+<h2>The Curation Logic: Why These 9 Pieces</h2>
+<p>To let the sculptural Balun SPD-01 EVA Foam Slip-On in Oatmeal anchor the frame without looking costume-y, the upper and lower silhouettes lean into <strong>wide, weighted drape</strong>. Needles&apos; H.D. Pant BDU Fatigue in Charcoal supplies dramatic balloon leg volume over the shoe&apos;s molded sole unit, while Entire Studios&apos; Heavy Hood in Iron and a crisp white Carhartt WIP Pocket T-Shirt layer cleanly beneath St&uuml;ssy&apos;s Washed Black Insulated Work Jacket.</p>
+<p>Texture does the quiet work in the details: Japanese Anonymous Ism Natural Cream slub socks bridge hem to foam collar, a Forest Green Aim&eacute; Leon Dore Unisphere Hat adds color balance up top, a metal-covered GM-2100-1A CasiOak sharpens the wrist, and Fugazzi&apos;s Angel Dust adds a clean cashmere-pepper trail.</p>
+
+<h2>Proportion &amp; Streetwear Reading Notes</h2>
+<p>In <em>Ametora: How Japan Saved American Style</em>, W. David Marx traces how classic American workwear—canvas jackets, heavy jersey tees, and boxy athletic fleece—was reinterpreted through obsessive fabric weight and proportion. Pairing St&uuml;ssy and Carhartt WIP with Needles and Anonymous Ism continues that exact cross-Pacific dialogue.</p>
+<p>Meanwhile, Virgil Abloh&apos;s <em>3% Rule</em>—altering an existing archetype just enough to shift its context—explains why a traditional workwear uniform feels unmistakably contemporary the moment a sculptural silhouette like the Balun SPD-01 replaces a flat vulcanized sole.</p>
+
+<h2>Slot-by-Slot Brand Breakdown</h2>
+<ul>
+<li><strong>Outerwear &mdash; St&uuml;ssy</strong>: Insulated Work Jacket in Washed Black Canvas for crisp boxy layering over heavy fleece.</li>
+<li><strong>Mid-Layer &mdash; Entire Studios</strong>: Heavy Hood Washed Boxy Hoodie in Iron 510gsm organic cotton with drop-shoulder drape.</li>
+<li><strong>Base Tee &mdash; Carhartt WIP</strong>: Pocket T-Shirt White in heavyweight combed cotton jersey as a clean tonal anchor.</li>
+<li><strong>Trousers &mdash; Needles</strong>: H.D. Pant BDU Fatigue Charcoal with signature pleated knee darts and wide balloon silhouette.</li>
+<li><strong>Footwear &mdash; Balun</strong>: SPD-01 EVA Foam Slip-On Oatmeal featuring an organic molded chassis and architectural sole geometry.</li>
+<li><strong>Socks &mdash; Anonymous Ism</strong>: Slub Crew Socks Natural Cream knitted in Japan on vintage low-gauge machines for breathable texture.</li>
+<li><strong>Headwear &mdash; Aim&eacute; Leon Dore</strong>: Unisphere Hat Forest Green in washed cotton twill with low-profile six-panel crown.</li>
+<li><strong>Watch &mdash; Casio G-SHOCK</strong>: GM-2100-1A Metal-Covered CasiOak with brushed stainless-steel octagonal bezel.</li>
+<li><strong>Fragrance &mdash; Fugazzi</strong>: Angel Dust Eau de Parfum 50mL—airy cashmeran, white amber, and Calabrian bergamot.</li>
+</ul>
+
+<h2>Swap Any Slot Live</h2>
+<p>Try preset 227 in <a href="/diffr/start/styling-balun-streetwear-kit">Diffr&apos;s interactive Balun Streetwear OOTD Kit</a> or open <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to swap the outerwear, trousers, or footwear against real brand alternatives.</p>
 `.trim(),
   },
 ]

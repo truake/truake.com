@@ -183,6 +183,9 @@ export const BLOG_SLUG_TO_PRESET: Record<string, number> = {
   'wimb-seoul-studio-charms-brand-guide': 222,
   'styling-technical-gorpcore-brand-guide': 223,
   'high-speed-railway-modeling-1-160-brand-guide': 224,
+  'community-pocket-dump-edc-brand-guide': 225,
+  'wimb-daikanyama-charms-brand-guide': 226,
+  'styling-balun-streetwear-brand-guide': 227,
 }
 
 export async function generateStaticParams() {

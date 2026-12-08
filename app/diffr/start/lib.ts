@@ -261,6 +261,12 @@ export const SLUG_TO_PRESET: Record<string, number> = {
   "styling-technical-gorpcore-kit": 223,
   "high-speed-railway-modeling-1-160-flat-lay": 224,
   "high-speed-railway-modeling-1-160-kit": 224,
+  "community-pocket-dump-edc-flat-lay": 225,
+  "community-pocket-dump-edc-kit": 225,
+  "wimb-daikanyama-charms-flat-lay": 226,
+  "wimb-daikanyama-charms-kit": 226,
+  "styling-balun-streetwear-flat-lay": 227,
+  "styling-balun-streetwear-kit": 227,
 };
 
 // Slugs with no domain_guide editorial shell — rendered lean from preset data.
@@ -433,6 +439,12 @@ export const PRESET_ONLY_SLUGS = new Set<string>([
   "styling-technical-gorpcore-kit",
   "high-speed-railway-modeling-1-160-flat-lay",
   "high-speed-railway-modeling-1-160-kit",
+  "community-pocket-dump-edc-flat-lay",
+  "community-pocket-dump-edc-kit",
+  "wimb-daikanyama-charms-flat-lay",
+  "wimb-daikanyama-charms-kit",
+  "styling-balun-streetwear-flat-lay",
+  "styling-balun-streetwear-kit",
 ]);
 
 export async function getPresetMeta(

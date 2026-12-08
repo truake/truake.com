@@ -23,6 +23,7 @@ export const SCENE_SERIES_CATEGORIES: SceneSeriesCategory[] = [
     label: 'EDC Scenes',
     tagline: 'Everyday carry flat lays — one specialist brand per pocket-dump slot.',
     scenes: [
+      { slug: 'community-pocket-dump-edc-brand-guide', title: 'Community Pocket Dump EDC', preset: 225 },
       { slug: 'pilot-aviation-edc-brand-guide', title: 'Commercial Pilot & Flight-Deck Transit EDC', preset: 221 },
       { slug: 'maritime-harbor-edc-brand-guide', title: 'Maritime Coastal & Harbor Field EDC', preset: 214 },
       { slug: 'urban-architect-edc-brand-guide', title: 'Urban Architect & Draftsman EDC', preset: 209 },
@@ -58,6 +59,7 @@ export const SCENE_SERIES_CATEGORIES: SceneSeriesCategory[] = [
     label: 'WIMB Scenes',
     tagline: 'What\'s in my bag spills — ten travel-ready picks, zero brand repeats.',
     scenes: [
+      { slug: 'wimb-daikanyama-charms-brand-guide', title: 'Tokyo Daikanyama Bookstore & Matcha Carry WIMB', preset: 226 },
       { slug: 'wimb-seoul-studio-charms-brand-guide', title: 'Seoul Seongsu-dong Studio Carry & Tactile Artisan Charms', preset: 222 },
       { slug: 'wimb-milan-espresso-brand-guide', title: 'Milanese Gallery & Espresso Stroll WIMB', preset: 215 },
       { slug: 'wimb-rainy-london-commute-brand-guide', title: 'Rainy London Commute WIMB', preset: 210 },
@@ -85,6 +87,7 @@ export const SCENE_SERIES_CATEGORIES: SceneSeriesCategory[] = [
     label: 'OOTD Scenes',
     tagline: 'Outfit flat lays — wardrobe slots with one brand per layer.',
     scenes: [
+      { slug: 'styling-balun-streetwear-brand-guide', title: 'Balun SPD-01 Sculptural Streetwear OOTD', preset: 227 },
       { slug: 'styling-technical-gorpcore-brand-guide', title: 'Technical Commuter & Contemporary Gorpcore Winter Layering', preset: 223 },
       { slug: 'styling-tokyo-sartorial-brand-guide', title: 'Downtown Tokyo Sartorial Casual OOTD', preset: 216 },
       { slug: 'styling-ivy-prep-autumn-brand-guide', title: 'Ivy-Prep & Heritage Menswear OOTD', preset: 211 },
