@@ -186,6 +186,8 @@ export const BLOG_SLUG_TO_PRESET: Record<string, number> = {
   'community-pocket-dump-edc-brand-guide': 225,
   'wimb-daikanyama-charms-brand-guide': 226,
   'styling-balun-streetwear-brand-guide': 227,
+  'restocking-family-pantry-snacks-brand-guide': 228,
+  'empties-december-skincare-brand-guide': 229,
 }
 
 export async function generateStaticParams() {

@@ -164,6 +164,8 @@ export const OG_BASE_SLUGS = new Set<string>([
   'community-pocket-dump-edc-brand-guide',
   'wimb-daikanyama-charms-brand-guide',
   'styling-balun-streetwear-brand-guide',
+  'restocking-family-pantry-snacks-brand-guide',
+  'empties-december-skincare-brand-guide',
 ])
 
 export function ogBaseUrl(slug: string): string | null {

@@ -6,7 +6,7 @@ export type SceneGalleryItem = {
   slug: string
   title: string
   preset?: number
-  categoryId: 'edc' | 'wimb' | 'ootd'
+  categoryId: 'edc' | 'wimb' | 'ootd' | 'restocking' | 'empties'
   categoryLabel: string
   coverSrc: string
   excerpt?: string
@@ -23,6 +23,8 @@ const CAT_ACCENT: Record<string, string> = {
   edc: '#1B8BF5',
   wimb: '#F0522C',
   ootd: '#1A8F4C',
+  restocking: '#D97706',
+  empties: '#7C3AED',
 }
 
 const play = "var(--font-display), 'Playfair Display', Georgia, serif"
@@ -31,7 +33,7 @@ const sans = "var(--font-syne), -apple-system, sans-serif"
 const PAGE_SIZE = 12
 
 export function SceneSeriesGallery({ items }: { items: SceneGalleryItem[] }) {
-  const [filter, setFilter] = useState<'all' | 'edc' | 'wimb' | 'ootd'>('all')
+  const [filter, setFilter] = useState<'all' | 'edc' | 'wimb' | 'ootd' | 'restocking' | 'empties'>('all')
   const [page, setPage] = useState(1)
 
   const filtered = useMemo(() => {
@@ -48,9 +50,11 @@ export function SceneSeriesGallery({ items }: { items: SceneGalleryItem[] }) {
     edc: items.filter((i) => i.categoryId === 'edc').length,
     wimb: items.filter((i) => i.categoryId === 'wimb').length,
     ootd: items.filter((i) => i.categoryId === 'ootd').length,
+    restocking: items.filter((i) => i.categoryId === 'restocking').length,
+    empties: items.filter((i) => i.categoryId === 'empties').length,
   }), [items])
 
-  const handleFilter = (next: 'all' | 'edc' | 'wimb' | 'ootd') => {
+  const handleFilter = (next: 'all' | 'edc' | 'wimb' | 'ootd' | 'restocking' | 'empties') => {
     setFilter(next)
     setPage(1)
   }
@@ -97,6 +101,8 @@ export function SceneSeriesGallery({ items }: { items: SceneGalleryItem[] }) {
             { id: 'edc', label: `EDC (${counts.edc})` },
             { id: 'wimb', label: `WIMB (${counts.wimb})` },
             { id: 'ootd', label: `OOTD (${counts.ootd})` },
+            { id: 'restocking', label: `Restocking (${counts.restocking})` },
+            { id: 'empties', label: `Empties (${counts.empties})` },
           ] as const
         ).map((tab) => {
           const active = filter === tab.id

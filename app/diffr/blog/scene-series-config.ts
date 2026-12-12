@@ -7,7 +7,7 @@ export type SceneSeriesEntry = {
 }
 
 export type SceneSeriesCategory = {
-  id: 'edc' | 'wimb' | 'ootd'
+  id: 'edc' | 'wimb' | 'ootd' | 'restocking' | 'empties'
   label: string
   tagline: string
   scenes: SceneSeriesEntry[]
@@ -106,6 +106,22 @@ export const SCENE_SERIES_CATEGORIES: SceneSeriesCategory[] = [
       { slug: 'styling-day-date-brand-guide', title: 'Day Date OOTD', preset: 151 },
       { slug: 'styling-navy-trousers-brand-guide', title: 'Styling Navy Trousers', preset: 148 },
       { slug: 'styling-summer-linen-brand-guide', title: 'Styling Summer Linen', preset: 145 },
+    ],
+  },
+  {
+    id: 'restocking',
+    label: 'Restocking Scenes',
+    tagline: 'Home snack & beverage pantry restocks — distinct textures and drinks with zero brand overlap.',
+    scenes: [
+      { slug: 'restocking-family-pantry-snacks-brand-guide', title: 'Home Snack & Pantry Restocking', preset: 228 },
+    ],
+  },
+  {
+    id: 'empties',
+    label: 'Skincare Empties',
+    tagline: 'Monthly 10-step skincare pan reviews — one specialist house per dermatological step.',
+    scenes: [
+      { slug: 'empties-december-skincare-brand-guide', title: 'December Skincare Empties', preset: 229 },
     ],
   },
 ]

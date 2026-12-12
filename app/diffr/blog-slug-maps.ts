@@ -118,6 +118,8 @@ export const BLOG_SLUG_TO_START: Record<string, string> = {
   'community-pocket-dump-edc-brand-guide': 'community-pocket-dump-edc-kit',
   'wimb-daikanyama-charms-brand-guide': 'wimb-daikanyama-charms-kit',
   'styling-balun-streetwear-brand-guide': 'styling-balun-streetwear-kit',
+  'restocking-family-pantry-snacks-brand-guide': 'restocking-family-pantry-snacks-kit',
+  'empties-december-skincare-brand-guide': 'empties-december-skincare-kit',
 }
 
 /** Inverse map: start funnel slug → SEO-canonical blog post slug. */

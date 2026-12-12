@@ -122,6 +122,16 @@ export const posts: BlogPost[] = [
 <li><a href="/diffr/blog/styling-summer-linen-brand-guide">Styling Summer Linen</a> (preset 145)</li>
 </ul>
 
+<h2 id="restocking">Restocking Scenes (Pantry &amp; Snacks)</h2>
+<ul>
+<li><a href="/diffr/blog/restocking-family-pantry-snacks-brand-guide">Home Snack &amp; Pantry Restocking: 10 Distinct Picks</a> (preset 228)</li>
+</ul>
+
+<h2 id="empties">Skincare Empties (Monthly Pan Reviews)</h2>
+<ul>
+<li><a href="/diffr/blog/empties-december-skincare-brand-guide">December Skincare Empties: 10-Step Audit</a> (preset 229)</li>
+</ul>
+
 <h2>How Scene Series differs from starter kits</h2>
 <p><a href="/diffr/blog/starter-kits">Starter kits</a> are beginner buying guides for hobbies and scenes (camping, home gym, skincare). Scene Series posts decode <em>editorial flat-lay reference images</em> &mdash; pocket dumps, bag spills, and GRWM outfit grids &mdash; into the same one-brand-per-slot rule with live catalog images. Browse starter kits for &ldquo;what do I need to start?&rdquo;; browse Scene Series for &ldquo;what brands are in this flat lay?&rdquo;</p>
 
@@ -10398,6 +10408,82 @@ Diffr ends with: here is what you get.</p>
 
 <h2>Swap Any Slot Live</h2>
 <p>Try preset 227 in <a href="/diffr/start/styling-balun-streetwear-kit">Diffr&apos;s interactive Balun Streetwear OOTD Kit</a> or open <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to swap the outerwear, trousers, or footwear against real brand alternatives.</p>
+`.trim(),
+  },
+  {
+    slug: 'restocking-family-pantry-snacks-brand-guide',
+    title: 'Home Snack & Pantry Restocking: 10 Distinct Snacks & Drinks (Preset 228)',
+    description: 'One-brand-per-slot pantry restock: Okashigoten Beni-imo Chips, Angie\'s Boomchickapop Kettle Corn, Wheat Thins Sundried Tomato & Basil, Pepperidge Farm Milano Lemon, Guittard Soie Blanche 35% Cacao, Perfect Bar Peanut Butter, Spindrift Nojito, Welch\'s White Grape Juice, Activia Mango Yogurt Drink, and Suntory Iyemon Tokucha.',
+    date: '2026-12-12',
+    readTime: '6 min read',
+    tags: ['restocking', 'pantry restock', 'snacks', 'Okashigoten', 'Boomchickapop', 'Spindrift', 'Suntory Iyemon', 'one brand per slot', 'scene series'],
+    category: 'product',
+    excerpt: 'Ten distinct pantry snacks and beverages across ten specialist makers—kettle crisps, airy kettle corn, savory crackers, lemon cookies, 35% white cacao, refrigerated protein, and four distinct drinks.',
+    content: `
+<p>A satisfying kitchen pantry restock isn&apos;t about buying ten flavors of the same chip bag—it&apos;s about stocking clear bins with genuine <strong>texture, flavor, and beverage variety</strong> so morning breakfasts, afternoon work breaks, and late-night cravings each have a natural match. This ten-slot <strong>Home Snack &amp; Pantry Restocking</strong> kit (preset 228) assigns one specialist maker to every food and drink category with zero brand overlap.</p>
+
+<h2>The Curation Logic: 6 Snack Textures + 4 Distinct Drinks</h2>
+<p>Every solid slot hits a different textural register: thick-cut Okinawan purple sweet potato crunch (Okashigoten), light sweet-and-salty popped corn (Angie&apos;s Boomchickapop), herb-savory baked whole-grain crackers (Wheat Thins Sundried Tomato &amp; Basil), crisp citrus-white-chocolate tea biscuits (Pepperidge Farm Milano), smooth 35% cacao couverture wafers (Guittard Soie Blanche), and chilled peanut-butter protein density (Perfect Bar).</p>
+<p>Instead of repeating carbonated sodas across beverage slots, the four drink slots cover four distinct daily rituals: crisp lime-mint fizz (Spindrift Nojito), classic fruit-table juice (Welch&apos;s 100% White Grape), probiotic morning dairy (Activia Mango Yogurt Drink), and unsweetened roasted Japanese green tea (Suntory Iyemon Tokucha) to cut cleanly through rich chocolate and pastries.</p>
+
+<h2>Kitchen &amp; Pantry Reading Notes</h2>
+<p>In <em>The Omnivore&apos;s Dilemma</em>, Michael Pollan notes how modern pantries quietly flatten into corn-and-soy variations unless you curate deliberately across whole ingredients and regional craft. Mixing Okinawan <em>beni-imo</em> crisps, French probiotic dairy, and Kyoto Fukuju-en tea traditions alongside American snack staples restores real culinary contrast to everyday snacking.</p>
+<p>Similarly, Marie Kondo&apos;s storage discipline in <em>The Life-Changing Magic of Tidying Up</em> emphasizes <strong>visibility at a glance</strong>: sorting dry pouches into clear open acrylic bins while lining upright bottles by height turns restocking into a calm five-minute weekly ritual.</p>
+
+<h2>Slot-by-Slot Brand Breakdown</h2>
+<ul>
+<li><strong>Kettle Crisps &mdash; Okashigoten</strong>: Thick-Cut Beni-imo Purple Sweet Potato Chips made in Okinawa for crisp earthy sweetness.</li>
+<li><strong>Popcorn &mdash; Boomchickapop</strong>: Angie&apos;s Sweet &amp; Salty Kettle Corn (7 oz) popped light for effortless handful snacking.</li>
+<li><strong>Savory Crackers &mdash; Wheat Thins</strong>: Sundried Tomato &amp; Basil whole-grain baked crackers (8.5 oz) with savory herb depth.</li>
+<li><strong>Cookies &mdash; Pepperidge Farm</strong>: Milano White Chocolate Lemon Cookies (7 oz) pairing crisp butter cookies with bright citrus ganache.</li>
+<li><strong>Chocolate &mdash; Guittard Chocolate</strong>: Soie Blanche 35% Cacao baking &amp; snacking wafers crafted in California with smooth cocoa butter.</li>
+<li><strong>Protein Bar &mdash; Perfect Bar</strong>: Dark Chocolate Chip Peanut Butter refrigerated bar (2.3 oz) packed with 15g whole-food protein.</li>
+<li><strong>Sparkling Water &mdash; Spindrift</strong>: Nojito Lime &amp; Mint sparkling water brewed with real squeezed lime juice and zero artificial sweeteners.</li>
+<li><strong>Fruit Juice &mdash; Welch&apos;s</strong>: 100% White Grape Juice (64 fl oz) pressed cleanly with crisp orchard acidity and zero added sugar.</li>
+<li><strong>Dairy Drink &mdash; Activia</strong>: Mango Low Fat Probiotic Yogurt Drink (7 fl oz) for smooth chilled morning gut support.</li>
+<li><strong>Japanese Tea &mdash; Suntory</strong>: Iyemon Tokucha Green Tea (500mL) steeped with Kyoto Fukuju-en leaves for clean, unsweetened refreshment.</li>
+</ul>
+
+<h2>Swap Any Slot Live</h2>
+<p>Open preset 228 directly in <a href="/diffr/start/restocking-family-pantry-snacks-kit">Diffr&apos;s interactive Pantry Restocking Kit</a> or download <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to customize any snack or beverage slot.</p>
+`.trim(),
+  },
+  {
+    slug: 'empties-december-skincare-brand-guide',
+    title: 'December Skincare Empties: 10-Step Monthly Pan Audit (Preset 229)',
+    description: 'One-brand-per-slot monthly skincare empties: Clinique Take the Day Off Cleansing Oil, Paula\'s Choice Skin Balancing Cleanser, Caudalie Grape Water Mist, Tatcha The Rice Polish Gentle, Westman Atelier Supreme C Serum, SkinCeuticals Retinol 0.5, Murad Retinal Eye Lift, Drunk Elephant Protini Cream, Origins Charcoal Mask, and Supergoop! Unseen Stick.',
+    date: '2026-12-12',
+    readTime: '6 min read',
+    tags: ['empties', 'skincare empties', 'Clinique', 'SkinCeuticals', 'Drunk Elephant', 'Tatcha', 'Supergoop', 'one brand per slot', 'scene series'],
+    category: 'product',
+    excerpt: 'Ten empty bottles, tubes, and jars finished across an entire month—one specialist dermatological house per regimen step, with zero redundant actives.',
+    content: `
+<p>Anyone can unbox ten shiny skincare PR bottles, but finishing ten distinct steps down to the last drop reveals which formulas actually earn shelf space on a cold-weather bathroom counter. This ten-slot <strong>December Skincare Empties Audit</strong> (preset 229) maps one specialist house to each dermatological step with zero brand overlap.</p>
+
+<h2>The Curation Logic: One Specialist Per Step</h2>
+<p>Single-brand sets rarely deliver top-tier performance across every texture from oil cleanser to SPF stick. Splitting the regimen lets Clinique&apos;s silky Take the Day Off Oil dissolve sunscreen without eye sting, Paula&apos;s Choice Skin Balancing Gel clear pores without stripping, and Tatcha&apos;s rice-bran enzyme powder polish gently twice a week.</p>
+<p>Actives stay sharply separated by time of day to protect the barrier: Westman Atelier&apos;s stabilized Vitamin C serum anchors morning glow beneath a Supergoop! Unseen Sunscreen Stick, while SkinCeuticals&apos; 0.5% Retinol Night Cream and Murad&apos;s Retinal Eye Lift handle evening cellular turnover under Drunk Elephant&apos;s peptide-rich Protini Cream.</p>
+
+<h2>Skin Barrier &amp; Habit Reading Notes</h2>
+<p>In <em>Beyond Soap</em>, dermatologist Dr. Sandy Skotnicki argues that over-cleansing and stacked, redundant acids—not under-exfoliating—are the primary triggers of seasonal barrier sensitivity. Separating cleansing oil, pH-balanced gel, and soothing Caudalie Grape Water mist prevents conflicting surfactants from compromising lipid hydration.</p>
+<p>Likewise, James Clear&apos;s <em>Atomic Habits</em> highlights how frictionless placement sustains consistency: keeping a spill-proof Supergoop! stick beside the sink and a pre-dosed Protini press-top jar makes morning and night routines effortless until the final pump.</p>
+
+<h2>Slot-by-Slot Regimen Breakdown</h2>
+<ul>
+<li><strong>1st Cleanse (Oil) &mdash; Clinique</strong>: Take the Day Off Cleansing Oil (200mL) emulsifies waterproof SPF cleanly with zero oily film. <em>Verdict: Immediate Repurchase.</em></li>
+<li><strong>2nd Cleanse (Gel) &mdash; Paula&apos;s Choice</strong>: Skin Balancing Oil-Reducing Cleanser balances T-zone oil while keeping cheeks comfortable. <em>Verdict: Repurchase.</em></li>
+<li><strong>Prep &amp; Mist &mdash; Caudalie</strong>: Grape Water Face Mist calms post-rinse redness with 100% organic Bordeaux grape water. <em>Verdict: Year-Round Staple.</em></li>
+<li><strong>Resurfacing &mdash; Tatcha</strong>: The Rice Polish Gentle (2.1 oz) activates with water into creamy rice-enzyme foam for smooth texture. <em>Verdict: Repurchase.</em></li>
+<li><strong>AM Antioxidant &mdash; Westman Atelier</strong>: Supreme C Vitamin C Concentrate Serum pairs THD ascorbate with velvety oil-free absorption. <em>Verdict: Seasonal Rotation.</em></li>
+<li><strong>PM Retinoid &mdash; SkinCeuticals</strong>: Retinol 0.5 Refining Night Cream delivers encapsulated pure retinol in a protective aluminum tube. <em>Verdict: Holy Grail Repurchase.</em></li>
+<li><strong>Orbital Care &mdash; Murad</strong>: Retinal Resculpt Eye Lift Treatment firms delicate under-eye contours without migration irritation. <em>Verdict: Repurchase.</em></li>
+<li><strong>Barrier Seal &mdash; Drunk Elephant</strong>: Protini Polypeptide Cream (1.69 oz) delivers 9 signal peptides in a hygienic airless press-top jar. <em>Verdict: Immediate Repurchase.</em></li>
+<li><strong>Weekly Reset &mdash; Origins</strong>: Clear Improvement Active Charcoal Mask draws out mid-month congestion cleanly. <em>Verdict: Keep in Rotation.</em></li>
+<li><strong>UV Shield &mdash; Supergoop!</strong>: Unseen Sunscreen Stick SPF 40 glides clear over morning skincare with zero white cast. <em>Verdict: Immediate Repurchase.</em></li>
+</ul>
+
+<h2>Swap Any Slot Live</h2>
+<p>Explore preset 229 in <a href="/diffr/start/empties-december-skincare-kit">Diffr&apos;s interactive Skincare Empties Kit</a> or open <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to swap any cleanser, serum, or moisturizer slot.</p>
 `.trim(),
   },
 ]

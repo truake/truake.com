@@ -367,6 +367,10 @@ export const BLOG_TLDR: Record<string, string> = {
     'Bottom line: A 10-slot Tokyo Daikanyama bookstore and matcha carry combining an Osoi Toni Mini Hobo Bag with authentic Sanrio Cinnamoroll & Stand Oil Heart Pod charms, Rom&nd Glasting Balm, Jurlique Rosewater Hand Cream, Traveler\'s Notebook Passport, Belkin Qi2 5K, Kobo Libra Colour, and BornToStandOut Dirty Rice. Explore preset 226 below.',
   'styling-balun-streetwear-brand-guide':
     'Bottom line: A 9-slot sculptural streetwear outfit anchored by the Balun SPD-01 ("Speedy 01") EVA foam slip-on—balanced with a Stüssy Insulated Work Jacket, Entire Studios 510gsm Heavy Hood, Carhartt WIP Pocket Tee, Needles H.D. Pant, Anonymous Ism slub socks, Aimé Leon Dore Unisphere Hat, Casio G-SHOCK GM-2100-1A, and Fugazzi Angel Dust. Explore preset 227 below.',
+  'restocking-family-pantry-snacks-brand-guide':
+    'Bottom line: A 10-slot home pantry restock with zero brand overlap—pairing Okashigoten Beni-imo Chips, Angie\'s Boomchickapop Kettle Corn, Wheat Thins Sundried Tomato & Basil, Pepperidge Farm Milano Lemon, Guittard Soie Blanche 35% Cacao, Perfect Bar Peanut Butter, Spindrift Nojito, Welch\'s White Grape Juice, Activia Mango Probiotic Yogurt Drink, and Suntory Iyemon Tokucha Green Tea. Explore preset 228 below.',
+  'empties-december-skincare-brand-guide':
+    'Bottom line: A 10-slot monthly skincare empties pan review with one specialist house per dermatological step—Clinique Cleansing Oil, Paula\'s Choice Skin Balancing Cleanser, Caudalie Grape Water Mist, Tatcha Rice Polish, Westman Atelier Supreme C, SkinCeuticals Retinol 0.5, Murad Retinal Eye Lift, Drunk Elephant Protini Cream, Origins Charcoal Mask, and Supergoop! Unseen Sunscreen Stick. Explore preset 229 below.',
 }
 
 export interface FaqItem {
@@ -3951,6 +3955,26 @@ export const BLOG_FAQ: Record<string, FaqItem[]> = {
     {
       q: 'How should you clean and maintain molded EVA foam footwear like the SPD-01?',
       a: 'Avoid machine washing or leaving EVA foam in direct high heat. Wipe with mild dish soap, lukewarm water, and a soft cloth, then air-dry in the shade.',
+    },
+  ],
+  'restocking-family-pantry-snacks-brand-guide': [
+    {
+      q: 'How should you organize a 10-item snack and beverage restock in clear pantry bins?',
+      a: 'Group by texture and temperature stability: keep dry baked bags (Okashigoten, Boomchickapop, Wheat Thins, Milano) in front-facing clear acrylic bins, chill Activia and Perfect Bar in the fridge, and line up shelf-stable drinks (Spindrift, Welch\'s, Suntory Iyemon) on a dedicated beverage tier.',
+    },
+    {
+      q: 'Why mix four distinct beverage categories—sparkling water, fruit juice, yogurt drink, and Japanese tea?',
+      a: 'Each beverage serves a different time of day: Spindrift Nojito for crisp afternoon fizz, Activia Mango for morning probiotics, Welch\'s White Grape for family table pours, and unsweetened Suntory Iyemon Tokucha to cut through rich sweets.',
+    },
+  ],
+  'empties-december-skincare-brand-guide': [
+    {
+      q: 'Why review skincare empties across ten separate dermatological steps instead of one brand set?',
+      a: 'A single-brand routine rarely excels at every step. Using Clinique for first-cleanse emulsification, SkinCeuticals for clinical 0.5% retinol, and Supergoop! for portable SPF 40 reapplication lets each specialist formulation earn its spot independently.',
+    },
+    {
+      q: 'Which items from this 10-piece monthly empties lineup are immediate repurchases vs. seasonal rotations?',
+      a: 'Clinique Take the Day Off Cleansing Oil, Drunk Elephant Protini Polypeptide Cream, and Supergoop! Unseen Stick are year-round staples, while SkinCeuticals Retinol 0.5 and Origins Clear Improvement Charcoal Mask adjust seasonally with humidity.',
     },
   ],
 }
