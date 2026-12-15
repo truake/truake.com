@@ -40,10 +40,10 @@ export async function generateMetadata({
   const canonical = `https://truake.com/diffr/brands/${brand.slug}`;
   const originCountry = brand.is_origin_published ? formatCountryNameOnly(brand.origin_country_code) : null;
   const title = originCountry
-    ? `Where Is ${brand.name} From? ${originCountry} Origin & Ownership | Diffr`
+    ? `Where Is ${brand.name} Really From? Origin, Parent Company & Facts | Diffr`
     : `Where Is ${brand.name} From? Origin, Founder & Ownership | Diffr`;
   const description = originCountry
-    ? `${brand.name} is from ${[brand.founding_city, originCountry].filter(Boolean).join(", ")}${brand.founded_year ? ` (founded ${brand.founded_year})` : ""}. See verified origin country, founders, current parent ownership & manufacturing evidence.`
+    ? `${brand.name}${brand.founded_year ? ` (est. ${brand.founded_year})` : ""} — verify its real founding country, corporate parent, HQ vs. manufacturing split & primary-source evidence.`
     : `Discover what country ${brand.name} is from—verified founding origin, founders, corporate ownership and manufacturing evidence.`;
 
   const allowIndex = isBrandOriginPublicEnabled() && isSubstantiveBrandOriginPage(dossier);
