@@ -23,6 +23,118 @@ export const posts: BlogPost[] = [
   ...behindTheBuildPosts,
   ...behindTheContractPilotPosts,
   {
+    slug: 'on-running-lines-explained',
+    title: 'On Running Shoes Explained (2026): Cloud 6 vs Cloudtilt vs Cloudmonster vs Cloudsurfer',
+    description: 'On Running lines decoded for 2026: Cloud 6 (daily slip-on), Cloudtilt (all-day walking), Cloudsurfer (plush road), Cloudmonster 2 (max cushion), and Cloudnova (streetwear).',
+    date: '2026-12-15',
+    readTime: '6 min read',
+    tags: ['on running lines explained', 'on cloud models explained', 'on cloud vs cloudtilt', 'on cloudmonster vs cloudsurfer', 'best walking shoes', 'one brand rule'],
+    category: 'product',
+    excerpt: 'On shoes look nearly identical from a distance, yet Cloud 6, Cloudtilt, Cloudsurfer, and Cloudmonster feel completely different underfoot. Here is the clean 2026 line-by-line map.',
+    content: `
+<p><strong>On Running</strong> (Swiss-engineered On Holding) now sells over a dozen visually similar silhouettes built around hollow CloudTec&reg; pods. Buying a lifestyle slip-on like the <strong>Cloud 6</strong> for marathon training &mdash; or a stiff Speedboard racer for 12-hour airport days &mdash; is the most common mistake shoppers make. (An independent guide; we are not affiliated with On.)</p>
+<p>Cross-shopping plush EVA rockers? See our head-to-head <a href="/diffr/blog/on-vs-hoka-brand-guide">On Cloud vs Hoka comparison</a> and <a href="/diffr/blog/on-your-feet-all-day-work-brand-guide">standing all-day work shoe kit</a>.</p>
+
+<h2>On Running Lines at a Glance (2026)</h2>
+<table><thead><tr><th>Line / Model</th><th>Primary Use</th><th>Underfoot Feel &amp; Tech</th><th>Best For</th></tr></thead><tbody>
+<tr><td><strong>Cloud 6 / Cloud 5</strong></td><td>Everyday errands &amp; casual travel</td><td>Firm, low-stack Speedboard + speed laces</td><td>Quick slip-on convenience (not long runs)</td></tr>
+<tr><td><strong>Cloudtilt</strong></td><td>All-day city walking &amp; standing</td><td>CloudTec Phase&reg; (zero Speedboard, ultra-smooth heel-to-toe)</td><td>15,000+ step travel days &amp; wide-appeal comfort</td></tr>
+<tr><td><strong>Cloudsurfer 2 / Max</strong></td><td>Daily road running &amp; recovery</td><td>Soft computer-optimized CloudTec Phase&reg;</td><td>Smooth, cushioned 5K&ndash;half-marathon miles</td></tr>
+<tr><td><strong>Cloudmonster 2</strong></td><td>Max-cushion running &amp; long miles</td><td>Dual-density Helion&trade; + snappy nylon Speedboard</td><td>Energy return &amp; high-mileage road training</td></tr>
+<tr><td><strong>Cloudnova / Cloudnova X</strong></td><td>Streetwear &amp; gym crossover</td><td>Lifestyle upper + stable heel</td><td>Clean outfits &amp; light studio lifting</td></tr>
+<tr><td><strong>Cloudrunner 2</strong></td><td>Mild stability / overpronation</td><td>Wider base + supportive heel clip</td><td>Flat arches &amp; beginner road runners</td></tr>
+</tbody></table>
+
+<h2>1. Cloud 6 vs. Cloudtilt: Which Walking Shoe Should You Buy?</h2>
+<p>Most non-runners default to the classic <strong>On Cloud 6</strong> because of its elastic speed-lacing, but the <strong>Cloudtilt</strong> is noticeably more comfortable for actual 8-hour walking days. Cloudtilt drops the rigid Speedboard plate and uses <em>CloudTec Phase&reg;</em> pods that collapse sequentially like dominoes, eliminating the firm &ldquo;plank&rdquo; sensation on concrete.</p>
+
+<h2>2. Cloudsurfer vs. Cloudmonster 2: Which Daily Runner Wins?</h2>
+<p>Both use Helion&trade; superfoam, but they target different paces. <strong>Cloudsurfer</strong> has no Speedboard, giving a softer, quieter, more natural roll for easy recovery miles. <strong>Cloudmonster 2</strong> keeps a propulsive nylon Speedboard and a rocker forefoot &mdash; firmer and bouncier when you pick up the pace, competing directly with the <a href="/diffr/blog/on-vs-hoka-brand-guide">Hoka Clifton 9</a>.</p>
+
+<h2>The Diffr Take: One Brand Per Slot</h2>
+<ul>
+<li><strong>All-Day Travel &amp; City Walking:</strong> <strong>On Cloudtilt</strong> (or Hoka Clifton 9 if you prefer thick EVA).</li>
+<li><strong>Max-Cushion Road Running:</strong> <strong>On Cloudmonster 2</strong>.</li>
+<li><strong>Technical Mud &amp; Trail:</strong> Switch to <a href="/diffr/blog/salomon-lines-explained">Salomon Trail Running</a> rather than forcing road CloudTec pods onto wet rock (pebbles get stuck in the center channel).</li>
+</ul>
+<p>Lock your non-redundant footwear rotation in <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a>.</p>
+`.trim(),
+  },
+  {
+    slug: 'hoka-lines-explained',
+    title: 'Hoka Shoes Explained (2026): Clifton 9 vs Bondi 8 vs Arahi vs Speedgoat',
+    description: 'Hoka running and walking shoe lines decoded for 2026: Clifton 9 (daily all-rounder), Bondi 8 (max cushion standing), Arahi 7 (stability), and Speedgoat 6 (trail).',
+    date: '2026-12-15',
+    readTime: '6 min read',
+    tags: ['hoka lines explained', 'hoka models compared', 'hoka clifton vs bondi', 'hoka arahi vs clifton', 'hoka speedgoat', 'one brand rule'],
+    category: 'product',
+    excerpt: 'Hoka builds oversized EVA rockers for everything from hospital shifts to 100-mile mountain ultras. Here is how Clifton, Bondi, Arahi, Mach, and Speedgoat actually differ.',
+    content: `
+<p><strong>Hoka</strong> (owned by Deckers Brands) pioneered the maximalist rocker sneaker. Every model shares the signature thick midsole and curved Meta-Rocker geometry, yet choosing between <strong>Clifton</strong>, <strong>Bondi</strong>, <strong>Arahi</strong>, and <strong>Speedgoat</strong> comes down to cushion density, arch support, and outsole lug depth. (An independent guide; we are not affiliated with Hoka.)</p>
+<p>Comparing Hoka against Swiss pods? See our <a href="/diffr/blog/on-vs-hoka-brand-guide">On Cloud vs Hoka breakdown</a> and <a href="/diffr/blog/running-gear-brand-guide">complete running starter kit</a>.</p>
+
+<h2>Hoka Core Lines at a Glance (2026)</h2>
+<table><thead><tr><th>Line / Model</th><th>Cushion &amp; Support</th><th>Weight &amp; Drop</th><th>Best For</th></tr></thead><tbody>
+<tr><td><strong>Clifton 9 (Neutral)</strong></td><td>Balanced plush EVA</td><td>Lighter daily trainer (5mm drop)</td><td>All-around walking, travel &amp; daily road runs</td></tr>
+<tr><td><strong>Bondi 8 / Bondi 9 (Neutral)</strong></td><td>Maximum plush stack</td><td>Heaviest road shoe (4&ndash;5mm drop)</td><td>8&ndash;12 hour concrete shifts, nurses &amp; joint recovery</td></tr>
+<tr><td><strong>Arahi 7 (Stability)</strong></td><td>J-Frame&trade; medial support</td><td>Medium weight (5mm drop)</td><td>Flat feet &amp; overpronators needing arch guidance</td></tr>
+<tr><td><strong>Mach 6 (Tempo)</strong></td><td>Supercritical EVA, no plate</td><td>Snappy &amp; lightweight (5mm drop)</td><td>Fast road workouts &amp; 5K&ndash;10K speed days</td></tr>
+<tr><td><strong>Speedgoat 6 (Trail)</strong></td><td>Vibram&reg; Megagrip 5mm lugs</td><td>Protective trail chassis (5mm drop)</td><td>Mountain trails, gravel &amp; wet technical terrain</td></tr>
+</tbody></table>
+
+<h2>1. Clifton 9 vs. Bondi 8: Daily All-Rounder vs. Maximum Concrete Protection</h2>
+<p>If you only buy one pair of Hokas for mixed walking, gym errands, and 3&ndash;5 mile jogs, pick the <strong>Clifton 9</strong>. It is noticeably lighter and less bulbous than the <strong>Bondi 8</strong>. Choose the Bondi only when pure shock absorption on hard hospital, retail, or airport floors matters more than agility or weight.</p>
+
+<h2>2. Clifton vs. Arahi: Neutral vs. J-Frame Stability</h2>
+<p>If your ankles roll inward when you walk or run, Clifton&rsquo;s soft neutral foam can feel wobbly by mile four. The <strong>Arahi 7</strong> wraps a firmer J-Frame&trade; around the heel and inner arch without using a harsh plastic post &mdash; making it Hoka&rsquo;s cleanest fix for overpronation.</p>
+
+<h2>The Diffr Take: One Brand Per Slot</h2>
+<ul>
+<li><strong>All-Day Concrete Standing Slot:</strong> <strong>Hoka Bondi 8</strong>.</li>
+<li><strong>Daily Travel &amp; Neutral Road Slot:</strong> <strong>Hoka Clifton 9</strong> (or <a href="/diffr/blog/on-running-lines-explained">On Cloudtilt</a> for sleeker outfits).</li>
+<li><strong>Technical Trail Slot:</strong> <strong>Hoka Speedgoat 6</strong> (or <a href="/diffr/blog/salomon-lines-explained">Salomon Speedcross / Genesis</a> for narrow alpine precision).</li>
+</ul>
+<p>Keep one specialist per slot in <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a>.</p>
+`.trim(),
+  },
+  {
+    slug: 'the-north-face-lines-explained',
+    title: 'The North Face Lines Explained (2026): Summit Series vs Nuptse vs Thermoball vs Purple Label',
+    description: 'The North Face product lines decoded for 2026: Summit Series (alpine), 1996 Retro Nuptse (streetwear down), Thermoball (wet packable), and Japan Purple Label.',
+    date: '2026-12-15',
+    readTime: '7 min read',
+    tags: ['the north face lines explained', 'north face summit series vs regular', 'north face nuptse vs thermoball', 'north face purple label', 'one brand rule'],
+    category: 'product',
+    excerpt: 'The North Face spans everything from $120 outlet fleece to $900 expedition GORE-TEX shells and Japanese Nanamica tailoring. Here is how its core tiers actually separate.',
+    content: `
+<p><strong>The North Face</strong> (owned by VF Corporation) is one of the most confusingly tiered outdoor brands on the market. Two jackets with the same half-dome logo on the chest can differ by $600 and three tiers of waterproof membrane engineering. Knowing the difference between <strong>Summit Series</strong>, <strong>1996 Retro Nuptse</strong>, <strong>ThermoBall Eco</strong>, and <strong>Purple Label</strong> prevents buying mall fashion for a mountain storm &mdash; or paying alpine expedition prices for a coffee walk. (An independent guide; we are not affiliated with The North Face.)</p>
+<p>Cross-shopping alpine specialists? Compare with <a href="/diffr/blog/arcteryx-lines-explained">Arc&rsquo;teryx lines explained</a>, <a href="/diffr/blog/patagonia-lines-explained">Patagonia lines explained</a>, and <a href="/diffr/blog/arcteryx-vs-patagonia-brand-guide">Arc&rsquo;teryx vs Patagonia</a>.</p>
+
+<h2>The North Face Tiers at a Glance (2026)</h2>
+<table><thead><tr><th>Line / Collection</th><th>Positioning</th><th>Key Materials</th><th>Best For</th></tr></thead><tbody>
+<tr><td><strong>Summit Series&trade;</strong></td><td>Pro alpine &amp; expedition</td><td>GORE-TEX Pro, Futurelight&trade;, 800-fill ProDown</td><td>Serious mountaineering, backcountry ski &amp; storm protection</td></tr>
+<tr><td><strong>1996 Retro Nuptse / Himalayan</strong></td><td>Heritage streetwear &amp; cold city</td><td>700-fill recycled down + boxy ripstop</td><td>Dry cold winters &amp; iconic 90s silhouette (not waterproof)</td></tr>
+<tr><td><strong>ThermoBall&trade; Eco</strong></td><td>Packable synthetic mid-layer</td><td>100% recycled synthetic clusters</td><td>Damp climates, travel packing &amp; light rain</td></tr>
+<tr><td><strong>Denali / Gordon Lyons</strong></td><td>Everyday heritage fleece</td><td>Heavy recycled Polartec&reg; / sweater fleece</td><td>Casual warmth &amp; layering under a shell</td></tr>
+<tr><td><strong>Purple Label (Japan)</strong></td><td>Nanamica urban tailoring</td><td>65/35 Bayhead Cloth, Japanese cuts</td><td>Elevated quiet-luxury &amp; Tokyo workwear styling</td></tr>
+</tbody></table>
+
+<h2>1. Summit Series vs. Standard Line: Is the Upgrade Worth It?</h2>
+<p>Standard TNF shells (like the Venture or Antora) use basic 2L/2.5L DryVent&trade; coatings that trap sweat during steep climbs. <strong>Summit Series</strong> sits in a completely different league: articulated patterning, helmet-compatible storm hoods, higher-denier face fabrics, and breathable 3-layer GORE-TEX or Futurelight&trade; membranes that compete directly with <a href="/diffr/blog/arcteryx-lines-explained">Arc&rsquo;teryx Alpha and Beta shells</a>.</p>
+
+<h2>2. 1996 Retro Nuptse vs. ThermoBall Eco: Dry Cold vs. Wet Travel</h2>
+<p>The <strong>1996 Retro Nuptse</strong> packs 700-fill down in oversized baffles for immediate loft in freezing dry air, but it is bulky to pack and loses insulation if soaked. <strong>ThermoBall Eco</strong> mimics down clusters in synthetic fiber &mdash; thinner and less lofty in sub-zero wind, yet it keeps insulating when damp and stuffs into its own pocket for flights.</p>
+
+<h2>The Diffr Take: One Brand Per Slot</h2>
+<ul>
+<li><strong>Iconic City Puffer Slot:</strong> <strong>The North Face 1996 Retro Nuptse</strong> (or <a href="/diffr/blog/canada-goose-vs-moncler-brand-guide">Canada Goose / Moncler</a> for sub-zero luxury parkas).</li>
+<li><strong>Technical Alpine Hardshell Slot:</strong> <a href="/diffr/blog/arcteryx-lines-explained"><strong>Arc&rsquo;teryx Beta AR / LT</strong></a> (beats standard TNF DryVent on cut and durability).</li>
+<li><strong>Everyday Fleece &amp; Packable Down Slot:</strong> <a href="/diffr/blog/patagonia-r1-vs-r2-brand-guide"><strong>Patagonia R1 / Nano Puff</strong></a> (better repair warranty).</li>
+</ul>
+<p>Build a zero-overlap outerwear rotation in <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a>.</p>
+`.trim(),
+  },
+  {
     slug: 'scene-series',
     title: 'Scene Series: EDC, WIMB & OOTD Brand Guides',
     description: 'Every Diffr Scene Series flat-lay brand guide — EDC pocket dumps, WIMB bag spills, and OOTD outfit kits. One brand per slot, live catalog tiles, matching presets in the Diffr iPhone app.',

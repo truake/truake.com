@@ -371,6 +371,12 @@ export const BLOG_TLDR: Record<string, string> = {
     'Bottom line: A 10-slot home pantry restock with zero brand overlap—pairing Okashigoten Beni-imo Chips, Angie\'s Boomchickapop Kettle Corn, Wheat Thins Sundried Tomato & Basil, Pepperidge Farm Milano Lemon, Guittard Soie Blanche 35% Cacao, Perfect Bar Peanut Butter, Spindrift Nojito, Welch\'s White Grape Juice, Activia Mango Probiotic Yogurt Drink, and Suntory Iyemon Tokucha Green Tea. Explore preset 228 below.',
   'empties-december-skincare-brand-guide':
     'Bottom line: A 10-slot monthly skincare empties pan review with one specialist house per dermatological step—Clinique Cleansing Oil, Paula\'s Choice Skin Balancing Cleanser, Caudalie Grape Water Mist, Tatcha Rice Polish, Westman Atelier Supreme C, SkinCeuticals Retinol 0.5, Murad Retinal Eye Lift, Drunk Elephant Protini Cream, Origins Charcoal Mask, and Supergoop! Unseen Sunscreen Stick. Explore preset 229 below.',
+  'on-running-lines-explained':
+    'Bottom line: On Running splits cleanly by plate and pod geometry — Cloud 6 (quick slip-on travel), Cloudtilt (best 15k-step city walking via plateless CloudTec Phase), Cloudsurfer (soft daily road miles), Cloudmonster 2 (snappy max-cushion training), and Cloudrunner 2 (mild stability).',
+  'hoka-lines-explained':
+    'Bottom line: Hoka divides into five clear lanes — Clifton 9 (lightest all-around daily shoe), Bondi 8 (maximum plush EVA for 8–12 hour concrete shifts), Arahi 7 (J-Frame stability for overpronation), Mach 6 (tempo speed), and Speedgoat 6 (Vibram Megagrip mountain trails).',
+  'the-north-face-lines-explained':
+    'Bottom line: The North Face tiers range from Summit Series (pro alpine GORE-TEX/Futurelight), 1996 Retro Nuptse (boxy 700-fill city down), ThermoBall Eco (wet-weather packable synthetic), Denali (heritage fleece), to Japan-exclusive Purple Label (Nanamica 65/35 Bayhead tailoring).',
 }
 
 export interface FaqItem {
@@ -3975,6 +3981,48 @@ export const BLOG_FAQ: Record<string, FaqItem[]> = {
     {
       q: 'Which items from this 10-piece monthly empties lineup are immediate repurchases vs. seasonal rotations?',
       a: 'Clinique Take the Day Off Cleansing Oil, Drunk Elephant Protini Polypeptide Cream, and Supergoop! Unseen Stick are year-round staples, while SkinCeuticals Retinol 0.5 and Origins Clear Improvement Charcoal Mask adjust seasonally with humidity.',
+    },
+  ],
+  'on-running-lines-explained': [
+    {
+      q: 'What is the difference between On Cloud 6 and On Cloudtilt?',
+      a: 'Cloud 6 is a firmer everyday slip-on with a rigid Speedboard and elastic laces. Cloudtilt removes the Speedboard and uses CloudTec Phase pods that compress sequentially, making it noticeably softer and smoother for 10,000+ step walking and travel days.',
+    },
+    {
+      q: 'Which On Running shoe is best for standing all day on concrete?',
+      a: 'The On Cloudtilt is On’s best shoe for standing and walking all day because its plateless Helion foam absorbs heel impact without the firm snap of a racing Speedboard.',
+    },
+    {
+      q: 'Is Cloudmonster 2 better than Cloudsurfer?',
+      a: 'Cloudmonster 2 is firmer, bouncier, and better for long or faster road runs thanks to its nylon Speedboard. Cloudsurfer has no Speedboard and feels softer and more relaxed for easy daily miles.',
+    },
+  ],
+  'hoka-lines-explained': [
+    {
+      q: 'Should I buy the Hoka Clifton 9 or Bondi 8?',
+      a: 'Buy the Clifton 9 for mixed walking, gym errands, and daily running because it is lighter and more agile. Buy the Bondi 8 only if maximum shock absorption for 8–12 hour standing shifts on concrete is your top priority.',
+    },
+    {
+      q: 'What is the difference between Hoka Clifton and Hoka Arahi?',
+      a: 'Clifton is a neutral shoe, whereas the Arahi adds Hoka’s firmer J-Frame support around the heel and inner arch to prevent inward ankle rolling (overpronation).',
+    },
+    {
+      q: 'Can you wear Hoka Speedgoat on pavement?',
+      a: 'You can, but its 5mm Vibram Megagrip lugs will wear down quickly on asphalt and feel slightly knobby compared to a road Clifton or Bondi.',
+    },
+  ],
+  'the-north-face-lines-explained': [
+    {
+      q: 'What is the difference between The North Face Summit Series and regular North Face?',
+      a: 'Summit Series is The North Face’s pro alpine line using breathable 3-layer GORE-TEX Pro or Futurelight, helmet-compatible hoods, and articulated mountain cuts, whereas regular TNF jackets use entry DryVent coatings for casual rain.',
+    },
+    {
+      q: 'Is the North Face 1996 Retro Nuptse waterproof?',
+      a: 'No. The 1996 Retro Nuptse has a DWR water-repellent coating for light snow flurries, but its stitched down baffles are not seam-taped or waterproof in heavy rain.',
+    },
+    {
+      q: 'What is The North Face Purple Label?',
+      a: 'The North Face Purple Label is a Japan-exclusive lifestyle line produced with Nanamica, featuring tailored silhouettes and 65/35 Bayhead water-resistant cotton-poly fabrics rather than technical expedition gear.',
     },
   ],
 }
