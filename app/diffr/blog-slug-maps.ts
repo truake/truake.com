@@ -120,6 +120,9 @@ export const BLOG_SLUG_TO_START: Record<string, string> = {
   'styling-balun-streetwear-brand-guide': 'styling-balun-streetwear-kit',
   'restocking-family-pantry-snacks-brand-guide': 'restocking-family-pantry-snacks-kit',
   'empties-december-skincare-brand-guide': 'empties-december-skincare-kit',
+  'alpine-heritage-field-edc-brand-guide': 'alpine-heritage-field-edc-kit',
+  'wimb-morning-cafe-analog-brand-guide': 'wimb-morning-cafe-analog-kit',
+  'styling-corduroy-merino-winter-brand-guide': 'styling-corduroy-merino-winter-kit',
 }
 
 /** Inverse map: start funnel slug → SEO-canonical blog post slug. */

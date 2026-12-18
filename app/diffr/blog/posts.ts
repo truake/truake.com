@@ -156,6 +156,7 @@ export const posts: BlogPost[] = [
 <h2 id="edc">EDC Scenes</h2>
 <p>Everyday carry flat lays &mdash; knives, watches, pens, and carry bags with one Japanese or Western specialist per slot.</p>
 <ul>
+<li><a href="/diffr/blog/alpine-heritage-field-edc-brand-guide">Alpine Heritage &amp; Analog Field EDC</a> (preset 230)</li>
 <li><a href="/diffr/blog/community-pocket-dump-edc-brand-guide">Community Pocket Dump &amp; Daily Carry Essentials</a> (preset 225)</li>
 <li><a href="/diffr/blog/pilot-aviation-edc-brand-guide">Commercial Pilot &amp; Flight-Deck Transit EDC</a> (preset 221)</li>
 <li><a href="/diffr/blog/maritime-harbor-edc-brand-guide">Maritime Coastal &amp; Harbor Field EDC</a> (preset 214)</li>
@@ -189,6 +190,7 @@ export const posts: BlogPost[] = [
 <h2 id="wimb">WIMB Scenes</h2>
 <p>What&rsquo;s in my bag spills &mdash; luxury card lanes, compact cameras, beauty tint, and travel pain relief without brand monopolies.</p>
 <ul>
+<li><a href="/diffr/blog/wimb-morning-cafe-analog-brand-guide">Morning Caf&eacute; &amp; Analog Walk WIMB</a> (preset 231)</li>
 <li><a href="/diffr/blog/wimb-daikanyama-charms-brand-guide">Tokyo Daikanyama Bookstore &amp; Matcha Carry</a> (preset 226)</li>
 <li><a href="/diffr/blog/wimb-seoul-studio-charms-brand-guide">Seoul Seongsu-dong Studio Carry &amp; Tactile Artisan Charms</a> (preset 222)</li>
 <li><a href="/diffr/blog/wimb-milan-espresso-brand-guide">Milanese Gallery &amp; Espresso Stroll WIMB</a> (preset 215)</li>
@@ -214,6 +216,7 @@ export const posts: BlogPost[] = [
 <h2 id="ootd">OOTD Scenes</h2>
 <p>Outfit flat lays &mdash; trousers, layers, footwear, and accessories with one brand per wardrobe slot.</p>
 <ul>
+<li><a href="/diffr/blog/styling-corduroy-merino-winter-brand-guide">Dark Corduroy &amp; Merino Winter Caf&eacute; OOTD</a> (preset 232)</li>
 <li><a href="/diffr/blog/styling-balun-streetwear-brand-guide">Balun SPD-01 Sculptural Streetwear Layering</a> (preset 227)</li>
 <li><a href="/diffr/blog/styling-technical-gorpcore-brand-guide">Technical Commuter &amp; Contemporary Gorpcore Winter Layering</a> (preset 223)</li>
 <li><a href="/diffr/blog/styling-tokyo-sartorial-brand-guide">Downtown Tokyo Sartorial Casual OOTD</a> (preset 216)</li>
@@ -10596,6 +10599,107 @@ Diffr ends with: here is what you get.</p>
 
 <h2>Swap Any Slot Live</h2>
 <p>Explore preset 229 in <a href="/diffr/start/empties-december-skincare-kit">Diffr&apos;s interactive Skincare Empties Kit</a> or open <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to swap any cleanser, serum, or moisturizer slot.</p>
+`.trim(),
+  },
+  {
+    slug: 'alpine-heritage-field-edc-brand-guide',
+    title: 'Alpine Heritage & Analog Field EDC: 10 Tactile Makers (Preset 230)',
+    description: 'One-brand-per-slot field EDC: Seiko Presage SPB405J1, Benchmade 940 Osborne, Ledlenser ML4 Lantern, Tactile Turn Titanium Pen, Midori A5, Secrid Miniwallet, Orbitkey, Rolling Square inCharge XS, GORUCK GR1 26L, and Sony WF-1000XM5.',
+    date: '2026-12-17',
+    readTime: '6 min read',
+    tags: ['edc', 'everyday carry', 'Seiko', 'Benchmade', 'Tactile Turn', 'GORUCK', 'Secrid', 'one brand per slot', 'scene series'],
+    category: 'product',
+    excerpt: 'Ten tactile everyday carry instruments across ten independent makers—mechanical horology, a single S30V folder, machined titanium pen, Dutch card protection, and 1000D Cordura carry.',
+    content: `
+<p>A disciplined field EDC balances mechanical longevity with zero pocket overlap. This ten-slot <strong>Alpine Heritage &amp; Analog Field EDC</strong> (preset 230) pairs Japanese watchmaking and stationery with American-made steel, German camp illumination, and Swiss emergency charging&mdash;assigning one specialist house to every pocket-dump slot.</p>
+
+<h2>The Curation Logic: Single-Blade Discipline &amp; Tactile Contrast</h2>
+<p>Following Diffr&rsquo;s <strong>Single Cutting-Tool Rule</strong>, the <strong>Benchmade 940 Osborne</strong> serves as the sole bladed instrument in the kit, leaving key management to a bladeless <strong>Orbitkey Crazy Horse Leather Key Organizer</strong> so you never carry redundant blades.</p>
+<p>On the analog desk side, a stonewashed <strong>Tactile Turn Titanium Bolt Action Pen</strong> (retractable, capless mechanism) pairs with fountain-pen-friendly <strong>Midori MD A5</strong> off-white paper, while a <strong>Secrid Miniwallet</strong> shields cards in an aluminum Cardprotector wrapped in matte black leather.</p>
+
+<h2>Slot-by-Slot Brand Breakdown</h2>
+<ul>
+<li><strong>Horology &mdash; Seiko</strong>: Presage SPB405J1 automatic wristwatch on a brushed steel bracelet.</li>
+<li><strong>Sole Cutting Tool &mdash; Benchmade</strong>: 940 Osborne Folding Knife with slim reverse-tanto profile and AXIS lock.</li>
+<li><strong>Illumination &mdash; Ledlenser</strong>: ML4 Warm Light Rechargeable Lantern (300 lumens, IP66 weatherproof) for camp and blackout utility.</li>
+<li><strong>Writing Instrument &mdash; Tactile Turn</strong>: Standard Titanium Bolt Action Pen in stonewashed finish (no removable cap).</li>
+<li><strong>Notebook &mdash; Midori</strong>: A5 Off White Notebook engineered with lay-flat thread binding.</li>
+<li><strong>Wallet &mdash; Secrid</strong>: Miniwallet Matte Black with instant pop-up aluminum card ejector.</li>
+<li><strong>Key Organizer &mdash; Orbitkey</strong>: Crazy Horse Leather Key Organizer in Oak Brown (bladeless silent carry).</li>
+<li><strong>Power &amp; Cable &mdash; Rolling Square</strong>: inCharge&reg; XS 240W 4-in-1 keyring charging cable.</li>
+<li><strong>Carry Pack &mdash; GORUCK</strong>: GR1 USA 26L in Black 1000D Cordura with bombproof flat-opening clamshell layout.</li>
+<li><strong>Audio &mdash; Sony</strong>: WF-1000XM5 Truly Wireless Earbuds for quiet transit focus.</li>
+</ul>
+
+<h2>Swap Any Slot Live</h2>
+<p>Explore preset 230 in <a href="/diffr/start/alpine-heritage-field-edc-kit">Diffr&apos;s interactive Field EDC Kit</a> or open <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to customize any pocket slot.</p>
+`.trim(),
+  },
+  {
+    slug: 'wimb-morning-cafe-analog-brand-guide',
+    title: 'Morning Café & Analog Walk WIMB: 10 Creative Carry Picks (Preset 231)',
+    description: 'One-brand-per-slot bag spill: Cuyana Double Loop Bag, Summer Fridays Lip Butter Balm, L\'Occitane Shea Hand Cream, Hint Mint, Leuchtturm1917 Sage, Satechi Trio Wireless Pad, Jellycat Bunny Charm, Smythson Cardholder, Leica SOFORT 2, and Le Labo Thé Matcha 26.',
+    date: '2026-12-17',
+    readTime: '6 min read',
+    tags: ['wimb', 'whats in my bag', 'Cuyana', 'Leica', 'Le Labo', 'Summer Fridays', 'Jellycat', 'one brand per slot', 'scene series'],
+    category: 'product',
+    excerpt: 'Ten tactile bag-spill essentials for a slow morning café walk—supple Italian leather, instant film, sage dot-grid pages, and soft fig-and-matcha scent.',
+    content: `
+<p>A great weekend bag spill balances practical daily care with tactile analog joy. This ten-slot <strong>Morning Caf&eacute; &amp; Analog Walk WIMB</strong> (preset 231) anchors around the sculptural <strong>Cuyana Double Loop Bag</strong> and assigns nine distinct specialist makers across lip care, hand repair, mints, journaling, charging, charms, SLG, instant photography, and fragrance.</p>
+
+<h2>The Curation Logic: Six Core Rituals + Four Analog Accents</h2>
+<p>The six everyday essentials stay strictly separated by house: <strong>Summer Fridays</strong> Vanilla Beige Lip Butter Balm for cushioned hydration, <strong>L&rsquo;Occitane</strong> 20% Shea Butter Hand Cream for dry winter air, <strong>Hint Mint</strong> Peppermint in a sleek pocket tin, a sage <strong>Leuchtturm1917</strong> A5 dot-grid notebook, and a <strong>Satechi</strong> Trio Wireless Charging Pad.</p>
+<p>Around them sit four personality-driven accents: a plush <strong>Jellycat</strong> Blossom Blush Bunny bag charm, a Nile Blue <strong>Smythson</strong> Panama 773 cardholder, a matte black <strong>Leica SOFORT 2</strong> hybrid instant camera, and <strong>Le Labo TH&Eacute; MATCHA 26</strong> Eau de Parfum.</p>
+
+<h2>Slot-by-Slot Bag Breakdown</h2>
+<ul>
+<li><strong>Prime Bag &mdash; Cuyana</strong>: Double Loop Bag in supple Italian leather with dual crossbody/shoulder styling.</li>
+<li><strong>Lip Care &mdash; Summer Fridays</strong>: Lip Butter Balm in Vanilla Beige (15g) for sheer glossy moisture.</li>
+<li><strong>Hand Care &mdash; L&rsquo;Occitane</strong>: Shea Butter Hand Cream (150mL) enriched with 20% organic shea butter.</li>
+<li><strong>Refreshment &mdash; Hint Mint</strong>: Classic Peppermint Pocket Tin in slim curved metal packaging.</li>
+<li><strong>Journal &mdash; Leuchtturm1917</strong>: Hardcover Medium A5 Dot Grid Notebook in Sage (251 numbered pages).</li>
+<li><strong>Power &amp; Charge &mdash; Satechi</strong>: Trio Wireless Charging Pad for iPhone, Watch, and earbuds.</li>
+<li><strong>Tactile Bag Charm &mdash; Jellycat</strong>: Blossom Blush Bunny plush charm adding soft contrast to structured leather.</li>
+<li><strong>SLG Cardholder &mdash; Smythson</strong>: Panama 773 Cardholder in signature crossgrain Nile Blue calfskin.</li>
+<li><strong>Instant Camera &mdash; Leica</strong>: Leica SOFORT 2 in Black for tactile physical prints on morning walks.</li>
+<li><strong>Fragrance &mdash; Le Labo</strong>: TH&Eacute; MATCHA 26 Eau de Parfum blending matcha tea, creamy fig, and cedarwood.</li>
+</ul>
+
+<h2>Swap Any Slot Live</h2>
+<p>Explore preset 231 in <a href="/diffr/start/wimb-morning-cafe-analog-kit">Diffr&apos;s interactive Morning Café WIMB Kit</a> or open <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to customize any bag slot.</p>
+`.trim(),
+  },
+  {
+    slug: 'styling-corduroy-merino-winter-brand-guide',
+    title: 'Dark Corduroy & Merino Winter Café OOTD: 9 Architectural Layers (Preset 232)',
+    description: 'One-brand-per-slot winter outfit: Our Legacy Bank Jacket Dark Brown Cord, Stone Island Wool Knit, Sunspel White Tee, Studio Nicholson Bill Denim, Paraboot Michael Marche II, Falke TK5 Socks, Oliver Peoples OP-505, Junghans Max Bill, and Byredo Bal d\'Afrique.',
+    date: '2026-12-17',
+    readTime: '6 min read',
+    tags: ['ootd', 'menswear', 'Our Legacy', 'Paraboot', 'Stone Island', 'Studio Nicholson', 'Junghans', 'Byredo', 'one brand per slot', 'scene series'],
+    category: 'product',
+    excerpt: 'Nine architectural winter layers uniting Swedish dark brown corduroy, Italian thick-gauge wool, English combed cotton, French Norwegian-welted leather, and Bauhaus horology.',
+    content: `
+<p>Cold-weather dressing looks sharpest when texture carries the outfit instead of loud logos. This nine-slot <strong>Dark Corduroy &amp; Merino Winter Caf&eacute; OOTD</strong> (preset 232) pairs a dark brown twill-cord <strong>Our Legacy Bank Jacket</strong> with thick forest-green wool, wide navy denim, and French Tyrolean leather shoes&mdash;with zero brand overlap from collar to sock.</p>
+
+<h2>The Curation Logic: Texture Contrast &amp; Architectural Drape</h2>
+<p>Wide-wale corduroy and heavy-gauge knitwear naturally play off one another: the structured <strong>Our Legacy</strong> Bank Jacket frames a thick <strong>Stone Island</strong> wool sweater over a crisp white <strong>Sunspel</strong> Classic T-shirt. Below, <strong>Studio Nicholson</strong> Bill Denim Pants drop cleanly onto Norwegian-welted <strong>Paraboot Michael Marche II</strong> shoes cushioned by <strong>Falke TK5</strong> merino-blend socks.</p>
+<p>Finishing details stay quiet and tactile: vintage-inspired <strong>Oliver Peoples OP-505</strong> frames, a Bauhaus <strong>Junghans Max Bill Automatic</strong> watch on the wrist, and <strong>Byredo Bal d&rsquo;Afrique</strong> Eau de Parfum.</p>
+
+<h2>Slot-by-Slot Outfit Breakdown</h2>
+<ul>
+<li><strong>Outerwear &mdash; Our Legacy</strong>: Bank Jacket in Dark Brown Twill Corduroy with relaxed boxy drape.</li>
+<li><strong>Mid-Layer Knit &mdash; Stone Island</strong>: Thick-gauge Wool Knit Sweater in deep forest green.</li>
+<li><strong>Base Layer &mdash; Sunspel</strong>: Men&rsquo;s Classic T-shirt in crisp White long-staple combed cotton.</li>
+<li><strong>Bottoms &mdash; Studio Nicholson</strong>: Bill Denim Pant in deep Navy with architectural wide-leg volume.</li>
+<li><strong>Footwear &mdash; Paraboot</strong>: Michael Marche II in Caf&eacute; with signature Norwegian welt and lugged rubber sole.</li>
+<li><strong>Socks &mdash; Falke</strong>: TK5 Merino Blend Socks bridging wide denim hems and heavy leather shoes.</li>
+<li><strong>Eyewear &mdash; Oliver Peoples</strong>: OP-505 iconic keyhole-bridge acetate and metal-filigree frames.</li>
+<li><strong>Horology &mdash; Junghans</strong>: Max Bill Automatic White Dial with minimalist Bauhaus typography.</li>
+<li><strong>Fragrance &mdash; Byredo</strong>: Bal d&rsquo;Afrique Eau de Parfum (50mL) with warm vetiver, neroli, and cedar.</li>
+</ul>
+
+<h2>Swap Any Slot Live</h2>
+<p>Explore preset 232 in <a href="/diffr/start/styling-corduroy-merino-winter-kit">Diffr&apos;s interactive Winter Café OOTD Kit</a> or open <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to swap any garment or accessory slot.</p>
 `.trim(),
   },
 ]

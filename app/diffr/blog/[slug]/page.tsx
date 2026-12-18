@@ -188,6 +188,9 @@ export const BLOG_SLUG_TO_PRESET: Record<string, number> = {
   'styling-balun-streetwear-brand-guide': 227,
   'restocking-family-pantry-snacks-brand-guide': 228,
   'empties-december-skincare-brand-guide': 229,
+  'alpine-heritage-field-edc-brand-guide': 230,
+  'wimb-morning-cafe-analog-brand-guide': 231,
+  'styling-corduroy-merino-winter-brand-guide': 232,
 }
 
 export async function generateStaticParams() {

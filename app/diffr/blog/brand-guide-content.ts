@@ -377,6 +377,12 @@ export const BLOG_TLDR: Record<string, string> = {
     'Bottom line: Hoka divides into five clear lanes — Clifton 9 (lightest all-around daily shoe), Bondi 8 (maximum plush EVA for 8–12 hour concrete shifts), Arahi 7 (J-Frame stability for overpronation), Mach 6 (tempo speed), and Speedgoat 6 (Vibram Megagrip mountain trails).',
   'the-north-face-lines-explained':
     'Bottom line: The North Face tiers range from Summit Series (pro alpine GORE-TEX/Futurelight), 1996 Retro Nuptse (boxy 700-fill city down), ThermoBall Eco (wet-weather packable synthetic), Denali (heritage fleece), to Japan-exclusive Purple Label (Nanamica 65/35 Bayhead tailoring).',
+  'alpine-heritage-field-edc-brand-guide':
+    'Bottom line: A 10-slot tactile field EDC with zero cutting-tool redundancy—combining the Seiko Presage SPB405J1, Benchmade 940 Osborne (sole blade), Ledlenser ML4 Lantern, Tactile Turn Titanium Bolt Action Pen, Midori A5 Off White Notebook, Secrid Miniwallet, Orbitkey Crazy Horse Key Organizer, Rolling Square inCharge XS, GORUCK GR1 26L, and Sony WF-1000XM5. Explore preset 230 below.',
+  'wimb-morning-cafe-analog-brand-guide':
+    'Bottom line: A 10-slot creative morning carry pairing the Cuyana Double Loop Bag with Summer Fridays Lip Butter Balm, L\'Occitane Shea Butter Hand Cream, Hint Mint Peppermint Tin, Leuchtturm1917 A5 Sage, Satechi Trio Wireless Pad, Jellycat Blossom Bunny Charm, Smythson Panama Cardholder, Leica SOFORT 2, and Le Labo Thé Matcha 26. Explore preset 231 below.',
+  'styling-corduroy-merino-winter-brand-guide':
+    'Bottom line: A 9-slot architectural winter outfit anchored by the Our Legacy Bank Jacket in Dark Brown Twill Cord—layered over a Stone Island Wool Knit Sweater, Sunspel White Tee, Studio Nicholson Bill Denim Pant, Paraboot Michael Marche II, Falke TK5 Merino Socks, Oliver Peoples OP-505, Junghans Max Bill Automatic, and Byredo Bal d\'Afrique. Explore preset 232 below.',
 }
 
 export interface FaqItem {
@@ -4023,6 +4029,48 @@ export const BLOG_FAQ: Record<string, FaqItem[]> = {
     {
       q: 'What is The North Face Purple Label?',
       a: 'The North Face Purple Label is a Japan-exclusive lifestyle line produced with Nanamica, featuring tailored silhouettes and 65/35 Bayhead water-resistant cotton-poly fabrics rather than technical expedition gear.',
+    },
+  ],
+  'alpine-heritage-field-edc-brand-guide': [
+    {
+      q: 'Why does this EDC carry a Benchmade 940 Osborne without a secondary multitool?',
+      a: 'Diffr enforces a Single Cutting-Tool Rule: pairing a folding knife with a bladed multitool creates redundant pocket bulk. Here, the Benchmade 940 Osborne handles all cutting tasks while an Orbitkey Crazy Horse Leather Key Organizer handles silent key carry.',
+    },
+    {
+      q: 'How does the Tactile Turn Bolt Action Pen differ from capped pens?',
+      a: 'The Tactile Turn Standard Titanium Bolt Action Pen uses a machined C-shaped bolt channel with no removable cap to lose in the field, pairing cleanly with Midori MD A5 off-white paper.',
+    },
+    {
+      q: 'Can I swap individual slots in preset 230?',
+      a: 'Yes—open preset 230 in the Diffr web kit or iOS app to swap any watch, knife, flashlight, or bag slot while keeping one specialist brand per slot.',
+    },
+  ],
+  'wimb-morning-cafe-analog-brand-guide': [
+    {
+      q: 'What fits inside the Cuyana Double Loop Bag for a morning café walk?',
+      a: 'Its structured Italian leather silhouette comfortably holds a Leica SOFORT 2 instant camera, Leuchtturm1917 A5 dot-grid notebook, Smythson Panama cardholder, and daily care staples without losing shape.',
+    },
+    {
+      q: 'Why separate Summer Fridays, L\'Occitane, and Le Labo across three different houses?',
+      a: 'Each brand owns its specialty: Summer Fridays for cushiony peptide lip care, L\'Occitane for 20% shea butter hand repair, and Le Labo Thé Matcha 26 for fig-and-vetiver skin longevity.',
+    },
+    {
+      q: 'Where can I explore the interactive catalog tiles for preset 231?',
+      a: 'Scroll to the live catalog tiles below or open preset 231 directly in the Diffr iOS app.',
+    },
+  ],
+  'styling-corduroy-merino-winter-brand-guide': [
+    {
+      q: 'How do you balance a boxy dark brown corduroy jacket with winter knitwear?',
+      a: 'Layering a cropped-to-standard Our Legacy Bank Jacket in dark brown twill cord over a textured green Stone Island wool knit and crisp white Sunspel tee creates clean tonal depth without bulk.',
+    },
+    {
+      q: 'Why pair Paraboot Michael Marche II with Falke TK5 merino socks?',
+      a: 'Paraboot’s Norwegian-welted leather upper requires structured cushioning at the heel and ankle; Falke TK5 merino-blend socks prevent break-in friction and bridge wide-leg Studio Nicholson denim cleanly.',
+    },
+    {
+      q: 'Can I customize this 9-slot winter outfit in Diffr?',
+      a: 'Yes—open preset 232 in Diffr’s interactive kit or on iOS to swap any layer while preserving the one-brand-per-slot rule.',
     },
   ],
 }
