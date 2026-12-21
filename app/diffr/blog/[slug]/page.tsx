@@ -347,22 +347,24 @@ export default async function BlogPostPage({ params }: Props) {
       : []
 
   const shareImage = bakedOgUrl(slug)
+  const hasKit = slug in BLOG_SLUG_TO_PRESET || hasDynamicOgCard(slug) || slug.endsWith('-brand-guide')
+  const fallbackOgImage = hasKit
+    ? `https://truake.com/diffr/blog/${slug}/og`
+    : 'https://truake.com/diffr-og.png'
+  const ldImage = shareImage ?? (coverImage ? `https://truake.com${coverImage}` : fallbackOgImage)
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
     headline: post.title,
     description: post.description,
     datePublished: post.date,
+    dateModified: post.date,
     author: { '@type': 'Person', name: 'Rock Lam', url: 'https://truake.com' },
     publisher: { '@type': 'Organization', name: 'Truake', url: 'https://truake.com' },
     url: `https://truake.com/diffr/blog/${post.slug}`,
     keywords: post.tags.join(', '),
     ...(tldr ? { abstract: tldr } : {}),
-    ...(shareImage
-      ? { image: [shareImage] }
-      : coverImage
-        ? { image: [`https://truake.com${coverImage}`] }
-        : {}),
+    image: [ldImage],
   }
 
   // ItemList of the DB-driven brand picks — a flat "summary list" of names (+image),

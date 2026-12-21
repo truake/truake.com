@@ -40,10 +40,10 @@ export async function generateMetadata({
   const canonical = `https://truake.com/diffr/brands/${brand.slug}`;
   const originCountry = brand.is_origin_published ? formatCountryNameOnly(brand.origin_country_code) : null;
   const title = originCountry
-    ? `Where Is ${brand.name} Really From? Origin, Parent Company & Facts | Diffr`
+    ? `Where Is ${brand.name} From? (${originCountry}) Origin & Parent | Diffr`
     : `Where Is ${brand.name} From? Origin, Founder & Ownership | Diffr`;
   const description = originCountry
-    ? `${brand.name}${brand.founded_year ? ` (est. ${brand.founded_year})` : ""} — verify its real founding country, corporate parent, HQ vs. manufacturing split & primary-source evidence.`
+    ? `${brand.name}${brand.founded_year ? ` (est. ${brand.founded_year})` : ""} — founded in ${originCountry}. Verify its corporate parent, HQ vs. manufacturing split & primary-source evidence.`
     : `Discover what country ${brand.name} is from—verified founding origin, founders, corporate ownership and manufacturing evidence.`;
 
   const allowIndex = isBrandOriginPublicEnabled() && isSubstantiveBrandOriginPage(dossier);
@@ -52,7 +52,17 @@ export async function generateMetadata({
     title,
     description,
     alternates: { canonical },
-    robots: { index: allowIndex, follow: true },
+    robots: {
+      index: allowIndex,
+      follow: true,
+      googleBot: {
+        index: allowIndex,
+        follow: true,
+        "max-video-preview": -1,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+      },
+    },
     openGraph: {
       title,
       description,

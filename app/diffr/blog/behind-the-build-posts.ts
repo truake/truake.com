@@ -15,8 +15,8 @@ export const behindTheBuildPosts: BlogPost[] = [
   },
   {
     slug: "behind-the-build-burj-khalifa",
-    title: "Behind the Build: Which Company Built Burj Khalifa?",
-    description: "Which company built Burj Khalifa? South Korea's Samsung C&T was the primary construction contractor leading a joint venture with BESIX and Arabtec. Developer Emaar owns and operates it with 6 verified system specialists.",
+    title: "Who Built Burj Khalifa? Samsung C&T, BESIX & 6 Specialists",
+    description: "South Korea's Samsung C&T led the Burj Khalifa construction JV with BESIX and Arabtec for Emaar Properties—plus Otis, Voltas & 4 more verified system suppliers.",
     date: '2026-07-08',
     readTime: '6 min read',
     tags: ["behind the build", "burj khalifa", "B2B suppliers", "verified sources", "one brand per slot"],
