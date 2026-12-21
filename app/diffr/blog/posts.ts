@@ -10706,7 +10706,7 @@ Diffr ends with: here is what you get.</p>
   },
   {
     slug: 'restocking-pantry-hydration-brand-guide',
-    title: 'Sunday Pantry & Hydration Restocking: 11 Snacks & Drinks (Preset 233)',
+    title: '11-Slot Pantry & Fridge Restock: Why Still Drinking Water Gets Its Own Brand',
     description: 'An 11-slot sunlit pantry and fridge restock with zero brand overlap—adding dedicated still drinking water (Fiji Water) alongside Utz, SkinnyPop, Annie’s, Lindt, Perrier, and Mott’s.',
     date: '2026-12-21',
     readTime: '6 min read',
@@ -10738,7 +10738,7 @@ Diffr ends with: here is what you get.</p>
   },
   {
     slug: 'empties-year-end-skincare-brand-guide',
-    title: 'Year-End Skincare Empties: 10-Step Pan Audit (Preset 234)',
+    title: '10 Year-End Skincare Empties—One Brand Per Dermatological Step',
     description: 'A 10-step year-end skincare empties audit with zero brand overlap—featuring Eve Lom, Hada Labo, Kjaer Weis, Glow Recipe, Sulwhasoo, Missha, Ilia, Vanicream, Comfort Zone, and EltaMD.',
     date: '2026-12-21',
     readTime: '6 min read',
