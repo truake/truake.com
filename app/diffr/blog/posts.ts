@@ -239,11 +239,13 @@ export const posts: BlogPost[] = [
 
 <h2 id="restocking">Restocking Scenes (Pantry &amp; Snacks)</h2>
 <ul>
+<li><a href="/diffr/blog/restocking-pantry-hydration-brand-guide">Sunday Pantry &amp; Hydration Restocking: 11 Distinct Picks</a> (preset 233)</li>
 <li><a href="/diffr/blog/restocking-family-pantry-snacks-brand-guide">Home Snack &amp; Pantry Restocking: 10 Distinct Picks</a> (preset 228)</li>
 </ul>
 
 <h2 id="empties">Skincare Empties (Monthly Pan Reviews)</h2>
 <ul>
+<li><a href="/diffr/blog/empties-year-end-skincare-brand-guide">Year-End Skincare Empties: 10-Step Audit</a> (preset 234)</li>
 <li><a href="/diffr/blog/empties-december-skincare-brand-guide">December Skincare Empties: 10-Step Audit</a> (preset 229)</li>
 </ul>
 
@@ -10700,6 +10702,68 @@ Diffr ends with: here is what you get.</p>
 
 <h2>Swap Any Slot Live</h2>
 <p>Explore preset 232 in <a href="/diffr/start/styling-corduroy-merino-winter-kit">Diffr&apos;s interactive Winter Café OOTD Kit</a> or open <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to swap any garment or accessory slot.</p>
+`.trim(),
+  },
+  {
+    slug: 'restocking-pantry-hydration-brand-guide',
+    title: 'Sunday Pantry & Hydration Restocking: 11 Snacks & Drinks (Preset 233)',
+    description: 'An 11-slot sunlit pantry and fridge restock with zero brand overlap—adding dedicated still drinking water (Fiji Water) alongside Utz, SkinnyPop, Annie’s, Lindt, Perrier, and Mott’s.',
+    date: '2026-12-21',
+    readTime: '6 min read',
+    tags: ['pantry restocking', 'restocking', 'fridge restock', 'drinking water', 'snacks', 'one brand rule', 'scene series'],
+    category: 'product',
+    excerpt: 'Eleven distinct pantry and hydration slots—savory kettle chips, air-popped corn, cheddar crackers, butter biscuits, truffles, gummies, protein bar, jerky, sparkling water, juice, and still artesian drinking water.',
+    content: `
+<p><strong>Sunday Pantry &amp; Hydration Restocking</strong> expands Diffr&rsquo;s pantry framework to <strong>11 zero-overlap slots</strong> by adding a dedicated <strong>Drinking Water</strong> lane alongside savory crunch, baked biscuits, artisan chocolate, clean protein, and fridge beverages.</p>
+<p>Instead of buying bulk multi-packs from one conglomerate, each pantry bin and fridge shelf earns one specialist house.</p>
+
+<h2>Slot-by-Slot Pantry &amp; Hydration Breakdown</h2>
+<ul>
+<li><strong>Kettle Crisps &mdash; Utz</strong>: Kettle Classics Potato Chips Dark Russets in rich small-batch crunch.</li>
+<li><strong>Popcorn &mdash; SkinnyPop</strong>: Sweet &amp; Salty Kettle Popcorn (5.3 oz) for light airy snacking.</li>
+<li><strong>Baked Crackers &mdash; Annie&rsquo;s</strong>: Organic Cheddar Squares (7.5 oz) baked with real cheddar.</li>
+<li><strong>Butter Biscuits &mdash; Jules Destrooper</strong>: Crisp Belgian Butter Crisp waffle biscuits.</li>
+<li><strong>Artisan Chocolate &mdash; Lindt</strong>: Gourmet Truffles Assorted Chocolate Candy (6.8 oz gift box).</li>
+<li><strong>Fruit Gummies &mdash; Life Savers</strong>: Wild Berries Gummies in chewy shareable pouches.</li>
+<li><strong>Protein Bar &mdash; Grenade</strong>: Peanut Nutter Protein Bar for high-protein desk recovery.</li>
+<li><strong>Savory Jerky &mdash; Oberto</strong>: Classics Thin Style Original Beef Jerky (7 oz resealable bag).</li>
+<li><strong>Sparkling Water &mdash; Perrier</strong>: Lime Sparkling Natural Mineral Water (8.45 oz can).</li>
+<li><strong>Fruit Juice &mdash; Mott&rsquo;s</strong>: Zero Sugar Apple Juice Drink (64 fl oz family bottle).</li>
+<li><strong>Drinking Water &mdash; Fiji Water</strong>: Natural Artesian Water (330 mL) for crisp still daily hydration.</li>
+</ul>
+
+<h2>Swap Any Slot Live</h2>
+<p>Open preset 233 directly in <a href="/diffr/start/restocking-pantry-hydration-kit">Diffr&apos;s interactive Pantry &amp; Hydration Kit</a> or download <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to customize any snack or beverage slot.</p>
+`.trim(),
+  },
+  {
+    slug: 'empties-year-end-skincare-brand-guide',
+    title: 'Year-End Skincare Empties: 10-Step Pan Audit (Preset 234)',
+    description: 'A 10-step year-end skincare empties audit with zero brand overlap—featuring Eve Lom, Hada Labo, Kjaer Weis, Glow Recipe, Sulwhasoo, Missha, Ilia, Vanicream, Comfort Zone, and EltaMD.',
+    date: '2026-12-21',
+    readTime: '6 min read',
+    tags: ['skincare empties', 'empties', 'pan project', 'skincare routine', 'one brand rule', 'scene series'],
+    category: 'product',
+    excerpt: 'Ten empty bottles, jars, and tubes across ten distinct dermatological steps—from Eve Lom balm and Hada Labo wash to Sulwhasoo serum, Missha ampoule, Vanicream, and EltaMD SPF 41.',
+    content: `
+<p><strong>Year-End Skincare Empties</strong> audits ten finished bottles, jars, and tubes across ten distinct dermatological steps&mdash;ensuring no brand repeats across first cleanse, second cleanse, toning, exfoliation, AM/PM actives, eye care, barrier moisture, masking, and daily mineral SPF.</p>
+
+<h2>Slot-by-Slot 10-Step Empties Breakdown</h2>
+<ul>
+<li><strong>First Cleanse &mdash; Eve Lom</strong>: Cleanser (1.6 oz) aromatic balm that melts sunscreen and makeup cleanly.</li>
+<li><strong>Second Cleanse &mdash; Hada Labo</strong>: Tokyo Gentle Hydrating Facial Wash (5 oz) with hyaluronic acid.</li>
+<li><strong>Prep &amp; Balance &mdash; Kjaer Weis</strong>: The Toner (100 mL) for calm botanical hydration.</li>
+<li><strong>Resurfacing &mdash; Glow Recipe</strong>: Watermelon Glow Hyaluronic Clay Pore Facial to refine texture.</li>
+<li><strong>AM Active &mdash; Sulwhasoo</strong>: First Care Activating Serum 90 to boost morning radiance.</li>
+<li><strong>PM Active &mdash; Missha</strong>: Time Revolution Night Repair Ampoule 5X (70 mL) for overnight renewal.</li>
+<li><strong>Orbital Care &mdash; Ilia</strong>: Bright Start Retinol Alternative Eye Cream with ceramic cooling tip.</li>
+<li><strong>Barrier Seal &mdash; Vanicream</strong>: Daily Facial Moisturizer (3 oz) with ceramides and squalane.</li>
+<li><strong>Weekly Reset &mdash; Comfort Zone</strong>: Sublime Skin Lift Mask for firming Sunday recovery.</li>
+<li><strong>UV Shield &mdash; EltaMD</strong>: UV Physical Tinted Mineral Sunscreen SPF 41 (3.0 oz tube).</li>
+</ul>
+
+<h2>Swap Any Slot Live</h2>
+<p>Explore preset 234 in <a href="/diffr/start/empties-year-end-skincare-kit">Diffr&apos;s interactive Skincare Empties Kit</a> or open <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to swap any cleanser, serum, or moisturizer slot.</p>
 `.trim(),
   },
 ]

@@ -116,6 +116,7 @@ export const SCENE_SERIES_CATEGORIES: SceneSeriesCategory[] = [
     label: 'Restocking Scenes',
     tagline: 'Home snack & beverage pantry restocks — distinct textures and drinks with zero brand overlap.',
     scenes: [
+      { slug: 'restocking-pantry-hydration-brand-guide', title: 'Sunday Pantry & Hydration Restocking', preset: 233 },
       { slug: 'restocking-family-pantry-snacks-brand-guide', title: 'Home Snack & Pantry Restocking', preset: 228 },
     ],
   },
@@ -124,6 +125,7 @@ export const SCENE_SERIES_CATEGORIES: SceneSeriesCategory[] = [
     label: 'Skincare Empties',
     tagline: 'Monthly 10-step skincare pan reviews — one specialist house per dermatological step.',
     scenes: [
+      { slug: 'empties-year-end-skincare-brand-guide', title: 'Year-End Skincare Empties', preset: 234 },
       { slug: 'empties-december-skincare-brand-guide', title: 'December Skincare Empties', preset: 229 },
     ],
   },

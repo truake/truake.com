@@ -169,6 +169,8 @@ export const OG_BASE_SLUGS = new Set<string>([
   'alpine-heritage-field-edc-brand-guide',
   'wimb-morning-cafe-analog-brand-guide',
   'styling-corduroy-merino-winter-brand-guide',
+  'restocking-pantry-hydration-brand-guide',
+  'empties-year-end-skincare-brand-guide',
 ])
 
 export function ogBaseUrl(slug: string): string | null {

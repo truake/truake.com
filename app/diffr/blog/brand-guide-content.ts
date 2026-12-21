@@ -371,6 +371,10 @@ export const BLOG_TLDR: Record<string, string> = {
     'Bottom line: A 10-slot home pantry restock with zero brand overlap—pairing Okashigoten Beni-imo Chips, Angie\'s Boomchickapop Kettle Corn, Wheat Thins Sundried Tomato & Basil, Pepperidge Farm Milano Lemon, Guittard Soie Blanche 35% Cacao, Perfect Bar Peanut Butter, Spindrift Nojito, Welch\'s White Grape Juice, Activia Mango Probiotic Yogurt Drink, and Suntory Iyemon Tokucha Green Tea. Explore preset 228 below.',
   'empties-december-skincare-brand-guide':
     'Bottom line: A 10-slot monthly skincare empties pan review with one specialist house per dermatological step—Clinique Cleansing Oil, Paula\'s Choice Skin Balancing Cleanser, Caudalie Grape Water Mist, Tatcha Rice Polish, Westman Atelier Supreme C, SkinCeuticals Retinol 0.5, Murad Retinal Eye Lift, Drunk Elephant Protini Cream, Origins Charcoal Mask, and Supergoop! Unseen Sunscreen Stick. Explore preset 229 below.',
+  'restocking-pantry-hydration-brand-guide':
+    'Bottom line: An 11-slot sunlit pantry and hydration restock adding dedicated drinking water—pairing Utz Dark Russets, SkinnyPop Kettle Corn, Annie\'s Cheddar Squares, Jules Destrooper Butter Crisp, Lindt Truffles, Life Savers Gummies, Grenade Peanut Nutter Bar, Oberto Beef Jerky, Perrier Lime Sparkling Water, Mott\'s Zero Sugar Apple Juice, and Fiji Water 330mL. Explore preset 233 below.',
+  'empties-year-end-skincare-brand-guide':
+    'Bottom line: A 10-step year-end skincare empties audit with zero brand overlap—Eve Lom Cleanser, Hada Labo Gentle Wash, Kjaer Weis The Toner, Glow Recipe Watermelon Clay, Sulwhasoo First Care Serum, Missha Time Revolution Ampoule, Ilia Bright Start Eye Cream, Vanicream Daily Moisturizer, Comfort Zone Sublime Skin Mask, and EltaMD UV Physical SPF 41. Explore preset 234 below.',
   'on-running-lines-explained':
     'Bottom line: On Running splits cleanly by plate and pod geometry — Cloud 6 (quick slip-on travel), Cloudtilt (best 15k-step city walking via plateless CloudTec Phase), Cloudsurfer (soft daily road miles), Cloudmonster 2 (snappy max-cushion training), and Cloudrunner 2 (mild stability).',
   'hoka-lines-explained':
@@ -3987,6 +3991,26 @@ export const BLOG_FAQ: Record<string, FaqItem[]> = {
     {
       q: 'Which items from this 10-piece monthly empties lineup are immediate repurchases vs. seasonal rotations?',
       a: 'Clinique Take the Day Off Cleansing Oil, Drunk Elephant Protini Polypeptide Cream, and Supergoop! Unseen Stick are year-round staples, while SkinCeuticals Retinol 0.5 and Origins Clear Improvement Charcoal Mask adjust seasonally with humidity.',
+    },
+  ],
+  'restocking-pantry-hydration-brand-guide': [
+    {
+      q: 'Why add a dedicated drinking water slot alongside sparkling water and juice in an 11-item pantry restock?',
+      a: 'Separating still artesian water (Fiji Water 330mL) from carbonated citrus water (Perrier Lime) and table juice (Mott\'s Zero Sugar Apple) matches how households actually stock fridge door racks—grab-and-go hydration without forcing sparkling fizz all day.',
+    },
+    {
+      q: 'How should you organize an 11-item snack and beverage restock in clear pantry bins?',
+      a: 'Group dry bagged snacks (Utz, SkinnyPop, Annie\'s) and boxed treats (Jules Destrooper, Lindt, Life Savers) in front-facing clear acrylic bins, keep Grenade and Oberto in a protein grab tray, and chill Fiji Water, Perrier, and Mott\'s in the fridge beverage rack.',
+    },
+  ],
+  'empties-year-end-skincare-brand-guide': [
+    {
+      q: 'How does this 10-step year-end empties lineup avoid brand overlap while covering AM and PM care?',
+      a: 'Each dermatological step goes to a single specialist house—Eve Lom for balm emulsification, Hada Labo for hyaluronic second cleanse, Sulwhasoo for AM ginseng prep, Missha for PM fermented repair, Vanicream for barrier sealing, and EltaMD for mineral SPF 41.',
+    },
+    {
+      q: 'Which items from this year-end skincare audit earn an automatic repurchase?',
+      a: 'Hada Labo Gentle Hydrating Facial Wash, Vanicream Daily Facial Moisturizer, and EltaMD UV Physical SPF 41 are daily non-negotiable staples, while Glow Recipe Watermelon Clay and Comfort Zone Sublime Skin Mask rotate weekly.',
     },
   ],
   'on-running-lines-explained': [

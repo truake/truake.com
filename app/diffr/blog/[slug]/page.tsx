@@ -191,6 +191,8 @@ export const BLOG_SLUG_TO_PRESET: Record<string, number> = {
   'alpine-heritage-field-edc-brand-guide': 230,
   'wimb-morning-cafe-analog-brand-guide': 231,
   'styling-corduroy-merino-winter-brand-guide': 232,
+  'restocking-pantry-hydration-brand-guide': 233,
+  'empties-year-end-skincare-brand-guide': 234,
 }
 
 export async function generateStaticParams() {
