@@ -23,6 +23,7 @@ export const SCENE_SERIES_CATEGORIES: SceneSeriesCategory[] = [
     label: 'EDC Scenes',
     tagline: 'Everyday carry flat lays — one specialist brand per pocket-dump slot.',
     scenes: [
+      { slug: 'mechanical-field-aluminum-edc-brand-guide', title: 'Mechanical Field & Raw Aluminum EDC', preset: 235 },
       { slug: 'alpine-heritage-field-edc-brand-guide', title: 'Alpine Heritage & Analog Field EDC', preset: 230 },
       { slug: 'community-pocket-dump-edc-brand-guide', title: 'Community Pocket Dump EDC', preset: 225 },
       { slug: 'pilot-aviation-edc-brand-guide', title: 'Commercial Pilot & Flight-Deck Transit EDC', preset: 221 },
@@ -60,6 +61,7 @@ export const SCENE_SERIES_CATEGORIES: SceneSeriesCategory[] = [
     label: 'WIMB Scenes',
     tagline: 'What\'s in my bag spills — ten travel-ready picks, zero brand repeats.',
     scenes: [
+      { slug: 'wimb-camel-tote-street-photo-brand-guide', title: 'Camel Tote & Street Photography WIMB', preset: 236 },
       { slug: 'wimb-morning-cafe-analog-brand-guide', title: 'Morning Café & Analog Walk WIMB', preset: 231 },
       { slug: 'wimb-daikanyama-charms-brand-guide', title: 'Tokyo Daikanyama Bookstore & Matcha Carry WIMB', preset: 226 },
       { slug: 'wimb-seoul-studio-charms-brand-guide', title: 'Seoul Seongsu-dong Studio Carry & Tactile Artisan Charms', preset: 222 },
@@ -89,6 +91,7 @@ export const SCENE_SERIES_CATEGORIES: SceneSeriesCategory[] = [
     label: 'OOTD Scenes',
     tagline: 'Outfit flat lays — wardrobe slots with one brand per layer.',
     scenes: [
+      { slug: 'styling-waxed-olive-cordovan-ootd-brand-guide', title: 'Waxed Olive & Cordovan Heritage OOTD', preset: 237 },
       { slug: 'styling-corduroy-merino-winter-brand-guide', title: 'Dark Corduroy & Merino Winter Café OOTD', preset: 232 },
       { slug: 'styling-balun-streetwear-brand-guide', title: 'Balun SPD-01 Sculptural Streetwear OOTD', preset: 227 },
       { slug: 'styling-technical-gorpcore-brand-guide', title: 'Technical Commuter & Contemporary Gorpcore Winter Layering', preset: 223 },

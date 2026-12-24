@@ -375,6 +375,12 @@ export const BLOG_TLDR: Record<string, string> = {
     'Bottom line: An 11-slot sunlit pantry and hydration restock adding dedicated drinking water—pairing Utz Dark Russets, SkinnyPop Kettle Corn, Annie\'s Cheddar Squares, Jules Destrooper Butter Crisp, Lindt Truffles, Life Savers Gummies, Grenade Peanut Nutter Bar, Oberto Beef Jerky, Perrier Lime Sparkling Water, Mott\'s Zero Sugar Apple Juice, and Fiji Water 330mL. Explore preset 233 below.',
   'empties-year-end-skincare-brand-guide':
     'Bottom line: A 10-step year-end skincare empties audit with zero brand overlap—Eve Lom Cleanser, Hada Labo Gentle Wash, Kjaer Weis The Toner, Glow Recipe Watermelon Clay, Sulwhasoo First Care Serum, Missha Time Revolution Ampoule, Ilia Bright Start Eye Cream, Vanicream Daily Moisturizer, Comfort Zone Sublime Skin Mask, and EltaMD UV Physical SPF 41. Explore preset 234 below.',
+  'mechanical-field-aluminum-edc-brand-guide':
+    'Bottom line: A 10-slot mechanical field EDC built with zero brand or cutting-tool overlap—Hamilton Khaki Field Mechanical 38mm, Spyderco Delica 4 Lightweight, SureFire Stiletto Pro, Kaweco AL Sport Raw Aluminum, Rhodia Goalbook A5, Ridge Stonewashed Titanium MagSafe Kit, KeyBar Black Anodized Aluminum, Mophie Powerstation Plus 10K, Peak Design Everyday Sling 3L, and Sennheiser Momentum True Wireless 4. Explore preset 235 below.',
+  'wimb-camel-tote-street-photo-brand-guide':
+    'Bottom line: A 10-slot street-photography WIMB anchored by a Polène Cyme Mini Tote Camel and Loewe Leather Mouse Bag Charm—with cross-slot Aesop Tacit EDP, Fujifilm X100VI Silver, Glossier Beauty Bag Mini, Belkin BoostCharge 5K Qi2, Moleskine Weekly Planner, Ricola Click-Box, Eucerin UreaRepair 5%, and Burt\'s Bees Kokum Balm. Explore preset 236 below.',
+  'styling-waxed-olive-cordovan-ootd-brand-guide':
+    'Bottom line: A 9-slot British-Japanese heritage winter outfit pairing Barbour Beaufort Wax Jacket Olive with Alden 986 Color 8 Shell Cordovan Penny Loafers—layered over Reigning Champ Midweight Terry Rugby, Lady White Co. Municipal Tee, A.P.C. Martin Corduroy Trousers, Pantherella Wool Socks, Ray-Ban Justin Havana, Grand Seiko SLGA009, and Tom Ford Ombre Leather. Explore preset 237 below.',
   'on-running-lines-explained':
     'Bottom line: On Running splits cleanly by plate and pod geometry — Cloud 6 (quick slip-on travel), Cloudtilt (best 15k-step city walking via plateless CloudTec Phase), Cloudsurfer (soft daily road miles), Cloudmonster 2 (snappy max-cushion training), and Cloudrunner 2 (mild stability).',
   'hoka-lines-explained':
@@ -4011,6 +4017,36 @@ export const BLOG_FAQ: Record<string, FaqItem[]> = {
     {
       q: 'Which items from this year-end skincare audit earn an automatic repurchase?',
       a: 'Hada Labo Gentle Hydrating Facial Wash, Vanicream Daily Facial Moisturizer, and EltaMD UV Physical SPF 41 are daily non-negotiable staples, while Glow Recipe Watermelon Clay and Comfort Zone Sublime Skin Mask rotate weekly.',
+    },
+  ],
+  'mechanical-field-aluminum-edc-brand-guide': [
+    {
+      q: 'Why choose a hand-wound Hamilton Khaki Field Mechanical 38mm and raw-aluminum Kaweco AL Sport for daily carry?',
+      a: 'Both prioritize tactile longevity over disposable electronics: the 80-hour H-50 hand-wound movement requires zero batteries, and raw machined aluminum develops an honest pocket patina alongside stonewashed titanium.',
+    },
+    {
+      q: 'How does this 10-slot EDC avoid cutting-tool redundancy?',
+      a: 'The Spyderco Delica 4 Lightweight owns the sole blade slot, while keys stay silent and bladeless inside an anodized aluminum KeyBar—eliminating overlapping multitool blades.',
+    },
+  ],
+  'wimb-camel-tote-street-photo-brand-guide': [
+    {
+      q: 'Why rotate Aesop into the fragrance slot instead of hand care in this WIMB kit?',
+      a: 'Diffr’s One Brand Per Slot rule never locks a house to a single category forever: Eucerin 5% Urea handles dry-winter hand barrier repair better, freeing Aesop (Tacit EDP) to anchor the fresh yuzu-basil scent slot.',
+    },
+    {
+      q: 'Why pair a Polène Cyme Mini Tote with the Fujifilm X100VI for street walks?',
+      a: 'The Cyme Mini’s wide structured base holds an APS-C fixed-lens camera upright beside a Moleskine planner and Glossier corduroy pouch without collapsing into a shapeless sack.',
+    },
+  ],
+  'styling-waxed-olive-cordovan-ootd-brand-guide': [
+    {
+      q: 'Why layer Reigning Champ French terry under a Barbour Beaufort waxed jacket?',
+      a: 'Waxed cotton blocks wind and drizzle but offers little insulation on its own; a collared 400gsm-class Reigning Champ rugby sweatshirt adds structured warmth and collar framing without bulk.',
+    },
+    {
+      q: 'Why pair A.P.C. brown corduroy trousers with Alden 986 Color 8 Shell Cordovan loafers?',
+      a: 'Wide-wale brown corduroy softens the formality of burgundy shell cordovan, while Pantherella merino chevron socks bridge the trouser hem and unlined vamp cleanly.',
     },
   ],
   'on-running-lines-explained': [

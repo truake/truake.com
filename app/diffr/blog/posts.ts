@@ -156,6 +156,7 @@ export const posts: BlogPost[] = [
 <h2 id="edc">EDC Scenes</h2>
 <p>Everyday carry flat lays &mdash; knives, watches, pens, and carry bags with one Japanese or Western specialist per slot.</p>
 <ul>
+<li><a href="/diffr/blog/mechanical-field-aluminum-edc-brand-guide">10 Mechanical &amp; Raw-Aluminum EDC Essentials</a> (preset 235)</li>
 <li><a href="/diffr/blog/alpine-heritage-field-edc-brand-guide">Alpine Heritage &amp; Analog Field EDC</a> (preset 230)</li>
 <li><a href="/diffr/blog/community-pocket-dump-edc-brand-guide">Community Pocket Dump &amp; Daily Carry Essentials</a> (preset 225)</li>
 <li><a href="/diffr/blog/pilot-aviation-edc-brand-guide">Commercial Pilot &amp; Flight-Deck Transit EDC</a> (preset 221)</li>
@@ -190,6 +191,7 @@ export const posts: BlogPost[] = [
 <h2 id="wimb">WIMB Scenes</h2>
 <p>What&rsquo;s in my bag spills &mdash; luxury card lanes, compact cameras, beauty tint, and travel pain relief without brand monopolies.</p>
 <ul>
+<li><a href="/diffr/blog/wimb-camel-tote-street-photo-brand-guide">Inside a Camel Tote: 10 Street-Photography Carry Picks</a> (preset 236)</li>
 <li><a href="/diffr/blog/wimb-morning-cafe-analog-brand-guide">Morning Caf&eacute; &amp; Analog Walk WIMB</a> (preset 231)</li>
 <li><a href="/diffr/blog/wimb-daikanyama-charms-brand-guide">Tokyo Daikanyama Bookstore &amp; Matcha Carry</a> (preset 226)</li>
 <li><a href="/diffr/blog/wimb-seoul-studio-charms-brand-guide">Seoul Seongsu-dong Studio Carry &amp; Tactile Artisan Charms</a> (preset 222)</li>
@@ -216,6 +218,7 @@ export const posts: BlogPost[] = [
 <h2 id="ootd">OOTD Scenes</h2>
 <p>Outfit flat lays &mdash; trousers, layers, footwear, and accessories with one brand per wardrobe slot.</p>
 <ul>
+<li><a href="/diffr/blog/styling-waxed-olive-cordovan-ootd-brand-guide">9 Heritage Winter Layers: Waxed Olive &amp; Color 8 Cordovan</a> (preset 237)</li>
 <li><a href="/diffr/blog/styling-corduroy-merino-winter-brand-guide">Dark Corduroy &amp; Merino Winter Caf&eacute; OOTD</a> (preset 232)</li>
 <li><a href="/diffr/blog/styling-balun-streetwear-brand-guide">Balun SPD-01 Sculptural Streetwear Layering</a> (preset 227)</li>
 <li><a href="/diffr/blog/styling-technical-gorpcore-brand-guide">Technical Commuter &amp; Contemporary Gorpcore Winter Layering</a> (preset 223)</li>
@@ -10764,6 +10767,95 @@ Diffr ends with: here is what you get.</p>
 
 <h2>Swap Any Slot Live</h2>
 <p>Explore preset 234 in <a href="/diffr/start/empties-year-end-skincare-kit">Diffr&apos;s interactive Skincare Empties Kit</a> or open <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to swap any cleanser, serum, or moisturizer slot.</p>
+`.trim(),
+  },
+  {
+    slug: 'mechanical-field-aluminum-edc-brand-guide',
+    title: '10 Mechanical & Raw-Aluminum EDC Essentials—Why Each Maker Earns Its Pocket',
+    description: 'A 10-slot mechanical field EDC with zero brand or blade overlap—explaining why Hamilton, Spyderco, SureFire, Kaweco, Rhodia, Ridge, KeyBar, Mophie, Peak Design, and Sennheiser each win their slot.',
+    date: '2026-12-24',
+    readTime: '6 min read',
+    tags: ['edc', 'everyday carry', 'mechanical watch', 'fountain pen', 'one brand rule', 'scene series'],
+    category: 'product',
+    excerpt: 'Ten tactile EDC picks—and the exact mechanical, material, and zero-redundancy reason each specialist house earns its pocket slot.',
+    content: `
+<p><strong>Mechanical Field &amp; Raw Aluminum EDC</strong> is built around tactile longevity: hand-wound mechanics, machined metals that patina honestly, and strict <strong>one-brand-per-slot</strong> discipline with zero cutting-tool overlap.</p>
+
+<h2>Why Each Brand Was Chosen (Slot-by-Slot)</h2>
+<ul>
+<li><strong>Horology &mdash; Hamilton Khaki Field Mechanical 38mm (H69439931)</strong>: Chosen for its 80-hour hand-wound H-50 movement and slim bead-blasted 38mm case that slips cleanly under cuffs without battery anxiety.</li>
+<li><strong>Primary Blade &mdash; Spyderco Delica 4 Lightweight</strong>: Chosen as the kit&rsquo;s sole cutting tool for its featherweight FRN grip, flat-ground VG-10 blade geometry, and one-handed thumb-hole deployment.</li>
+<li><strong>Illumination &mdash; SureFire Stiletto Pro PLR-B</strong>: Chosen over round barrel lights because its flat, milled-aluminum body carries like a pocket knife while delivering 1,000-lumen tactical output.</li>
+<li><strong>Writing Instrument &mdash; Kaweco AL Sport Fountain Pen (Raw Aluminum)</strong>: Chosen for its capped pocket-sized octagonal barrel in untreated aluminum that develops a unique micro-scratched patina alongside titanium gear.</li>
+<li><strong>Notebook &mdash; Rhodia Goalbook A5 (Black, Dotted)</strong>: Chosen for fountain-pen-friendly 90g Clairefontaine ivory paper that prevents ink bleed and feathering from the Kaweco nib.</li>
+<li><strong>Wallet &mdash; Ridge Daily Driver Kit for MagSafe (Stonewashed Titanium)</strong>: Chosen to keep RFID cards slim and magnetically docked without leather bulk.</li>
+<li><strong>Key Organizer &mdash; KeyBar Black Anodized Aluminum</strong>: Chosen as a strictly bladeless pocket organizer that silences key jingle without duplicating the Delica&rsquo;s blade.</li>
+<li><strong>Power &mdash; Mophie Powerstation Plus 10K</strong>: Chosen for its built-in integrated charging cables, eliminating the extra loose cord clutter in a small sling.</li>
+<li><strong>Carry &mdash; Peak Design Everyday Sling 3L (Black)</strong>: Chosen for its weatherproof shell and origami-style FlexFold divider that keeps camera-grade gear or daily essentials separated.</li>
+<li><strong>Audio &mdash; Sennheiser Momentum True Wireless 4</strong>: Chosen for reference-grade aptX Lossless tuning and compact matte-metallic earbuds that complement the aluminum-and-titanium kit.</li>
+</ul>
+
+<h2>Swap Any Slot Live</h2>
+<p>Open preset 235 in <a href="/diffr/start/mechanical-field-aluminum-edc-kit">Diffr&apos;s interactive Mechanical Field EDC Kit</a> or launch <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to swap any slot without repeating a brand.</p>
+`.trim(),
+  },
+  {
+    slug: 'wimb-camel-tote-street-photo-brand-guide',
+    title: 'Inside a Camel Tote: 10 Street-Photography Carry Picks With Zero Brand Overlap',
+    description: 'A 10-slot street-photography WIMB anchored by Polène, Loewe, and Fujifilm X100VI—with clear reasons for every choice and cross-slot rotation for Aesop fragrance.',
+    date: '2026-12-24',
+    readTime: '6 min read',
+    tags: ['whats in my bag', 'wimb', 'street photography', 'fujifilm x100vi', 'one brand rule', 'scene series'],
+    category: 'product',
+    excerpt: 'Ten tactile bag essentials for a city photo walk—and why each brand was chosen for its specific slot, including rotating Aesop into fragrance.',
+    content: `
+<p><strong>Camel Tote &amp; Street Photography WIMB</strong> proves that Diffr&rsquo;s <strong>One Brand Per Slot</strong> rule does not lock a brand to one fixed category forever&mdash;here, <strong>Aesop</strong> rotates into the fragrance slot while clinical barrier specialist <strong>Eucerin</strong> takes hand care.</p>
+
+<h2>Why Each Brand Was Chosen (Slot-by-Slot)</h2>
+<ul>
+<li><strong>Prime Bag &mdash; Pol&egrave;ne Cyme Mini Tote (Camel)</strong>: Chosen for its sculpted full-grain calfskin gusset that stays upright on caf&eacute; tables while cradling a compact camera without looking like a padded camera bag.</li>
+<li><strong>Bag Charm &mdash; Loewe Leather Mouse Bag Charm</strong>: Chosen to add playful Spanish marquetry leather craft to the camel strap without plastic bulk.</li>
+<li><strong>Compact Camera &mdash; Fujifilm X100VI (Silver)</strong>: Chosen for its 40MP APS-C sensor, built-in film simulations, and jacket-pocketable 23mm f/2 fixed lens ideal for candid street walks.</li>
+<li><strong>Cosmetic Pouch &mdash; Glossier Beauty Bag Mini (Corduroy Edition)</strong>: Chosen for its wipeable interior and structured wide mouth that keeps small tubes and spare SD cards corralled.</li>
+<li><strong>Lip Care &mdash; Burt&rsquo;s Bees Ultra Conditioning Lip Balm (Kokum Butter)</strong>: Chosen for its matte, non-sticky kokum-and-shea formula that survives cold wind without gloss transfer.</li>
+<li><strong>Hand Care &mdash; Eucerin UreaRepair PLUS 5% Urea</strong>: Chosen over perfumed hand creams because 5% urea repairs cracked winter knuckles fast without leaving oily prints on camera dials.</li>
+<li><strong>Refreshment &mdash; Ricola Alpin Peppermint Click-Box</strong>: Chosen for its slim pocket tin and Swiss herbal cooling before indoor meetings.</li>
+<li><strong>Planner &mdash; Moleskine Horizontal Weekly Planner (Large, Black)</strong>: Chosen for its lay-flat thread binding and horizontal weekly spread for shoot schedules and shot notes.</li>
+<li><strong>Power &mdash; Belkin BoostCharge Pro Magnetic 5K Qi2 (Sand)</strong>: Chosen for its integrated kickstand and Qi2 magnetic alignment that tops up an iPhone while reviewing street photos.</li>
+<li><strong>Fragrance &mdash; Aesop Tacit Eau de Parfum (50mL)</strong>: Chosen in a cross-slot rotation into fragrance for its crisp yuzu, basil grand vert, and vetiver dry-down.</li>
+</ul>
+
+<h2>Swap Any Slot Live</h2>
+<p>Open preset 236 in <a href="/diffr/start/wimb-camel-tote-street-photo-kit">Diffr&apos;s interactive Camel Tote WIMB Kit</a> or launch <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to customize any bag or camera slot.</p>
+`.trim(),
+  },
+  {
+    slug: 'styling-waxed-olive-cordovan-ootd-brand-guide',
+    title: '9 Heritage Winter Layers: Pairing Waxed Olive Canvas With Color 8 Cordovan',
+    description: 'A 9-slot British-Japanese winter OOTD built around Barbour Beaufort, Reigning Champ, A.P.C. corduroy, and Alden 986 Shell Cordovan—explaining why each layer earns its place.',
+    date: '2026-12-24',
+    readTime: '6 min read',
+    tags: ['ootd', 'menswear', 'barbour', 'alden', 'heritage style', 'one brand rule', 'scene series'],
+    category: 'product',
+    excerpt: 'Nine independent menswear houses layered for crisp winter walks—and the texture, weather, and proportion reason behind every single slot.',
+    content: `
+<p><strong>Waxed Olive &amp; Cordovan Heritage OOTD</strong> balances weatherproof British outerwear, Canadian heavyweight fleece, French corduroy, and American Goodyear-welted footwear&mdash;giving nine specialist houses one exact layer each.</p>
+
+<h2>Why Each Brand Was Chosen (Slot-by-Slot)</h2>
+<ul>
+<li><strong>Outerwear &mdash; Barbour Beaufort Classic Wax Jacket (Olive)</strong>: Chosen for its weatherproof 6oz Sylkoil waxed cotton, dark brown corduroy collar, and raglan sleeves that layer effortlessly over thick knits.</li>
+<li><strong>Mid-Layer &mdash; Reigning Champ Midweight Terry Rugby Sweatshirt</strong>: Chosen because a waxed shell blocks wind without insulating; heavyweight Canadian French terry with a rugby collar adds warmth and clean neck framing.</li>
+<li><strong>Base Layer &mdash; Lady White Co. Municipal Pocket Tee (Pigment Chalk)</strong>: Chosen for its dry-hand California jersey weight that holds a crisp crewneck collar beneath fleece without sagging.</li>
+<li><strong>Trousers &mdash; A.P.C. Martin Pleated Corduroy Trousers (Brown)</strong>: Chosen to pair rich wide-wale texture against the matte olive wax jacket while giving relaxed room through the thigh.</li>
+<li><strong>Footwear &mdash; Alden 986 Penny Loafer (Color 8 Shell Cordovan)</strong>: Chosen for Horween&rsquo;s deep burgundy shell cordovan that shrugs off winter mist and develops rolling creases rather than micro-cracks.</li>
+<li><strong>Socks &mdash; Pantherella Chalton Wool Socks (Blue &amp; Gray Chevron)</strong>: Chosen for fine English merino warmth and hand-linked seamless toes that prevent friction inside unlined cordovan loafers.</li>
+<li><strong>Eyewear &mdash; Ray-Ban RB 4165 Justin (Rubber Havana)</strong>: Chosen for its lightweight matte tortoise frame that echoes the jacket&rsquo;s brown collar without competing with metal watch hardware.</li>
+<li><strong>Horology &mdash; Grand Seiko SLGA009 (40mm)</strong>: Chosen for its birch-textured dial and 5-day Spring Drive glide that bridges rugged waxed canvas and dressy shell cordovan.</li>
+<li><strong>Fragrance &mdash; Tom Ford Ombre Leather EDP (3.4 oz)</strong>: Chosen to tie together waxed cotton, cordovan leather, and crisp winter air with smoky cardamom and black leather notes.</li>
+</ul>
+
+<h2>Swap Any Slot Live</h2>
+<p>Explore preset 237 in <a href="/diffr/start/styling-waxed-olive-cordovan-ootd-kit">Diffr&apos;s interactive Heritage OOTD Kit</a> or open <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to swap any garment or footwear slot.</p>
 `.trim(),
   },
 ]

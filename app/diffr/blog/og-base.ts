@@ -171,6 +171,9 @@ export const OG_BASE_SLUGS = new Set<string>([
   'styling-corduroy-merino-winter-brand-guide',
   'restocking-pantry-hydration-brand-guide',
   'empties-year-end-skincare-brand-guide',
+  'mechanical-field-aluminum-edc-brand-guide',
+  'wimb-camel-tote-street-photo-brand-guide',
+  'styling-waxed-olive-cordovan-ootd-brand-guide',
 ])
 
 export function ogBaseUrl(slug: string): string | null {
