@@ -394,7 +394,7 @@ export const BLOG_TLDR: Record<string, string> = {
   'styling-corduroy-merino-winter-brand-guide':
     'Bottom line: A 9-slot architectural winter outfit anchored by the Our Legacy Bank Jacket in Dark Brown Twill Cord—layered over a Stone Island Wool Knit Sweater, Sunspel White Tee, Studio Nicholson Bill Denim Pant, Paraboot Michael Marche II, Falke TK5 Merino Socks, Oliver Peoples OP-505, Junghans Max Bill Automatic, and Byredo Bal d\'Afrique. Explore preset 232 below.',
   'adult-desk-fidget-toys-model-kits-brand-guide':
-    'Bottom line: A 10-slot adult desk toy & hobby collector box with zero brand overlap—pairing LEGO 40528 Brand Store, Tamiya 1/24 Toyota Supra GT, GT Spirit 1:18 Porsche 911 GT3 Touring, Asmodee Catan On the Road, 1000toys Etherow 1/12 Figure, Hanayama Level 4 Cast Metal Puzzle, GUND Snuffles Bear, Shashibo 3D Magnetic Cube, Flesh and Blood TCG The Hunted, and Analogue Pocket White. Explore preset 238 below.',
+    'Bottom line: A 10-slot adult desk toy & hobby collector box with zero brand overlap—pairing LEGO 40528 Brand Store, Tamiya 1/72 F-14D Tomcat Fighter Jet, GT Spirit 1:18 Porsche 911 GT3 Touring, Asmodee Catan On the Road, 1000toys Etherow 1/12 Figure, Hanayama Level 4 Cast Metal Puzzle, GUND Snuffles Bear, Shashibo 3D Magnetic Cube, Flesh and Blood TCG The Hunted, and Analogue Pocket White. Explore preset 238 below.',
 }
 
 export interface FaqItem {
@@ -4138,7 +4138,7 @@ export const BLOG_FAQ: Record<string, FaqItem[]> = {
   'adult-desk-fidget-toys-model-kits-brand-guide': [
     {
       q: 'Why combine model kits, fidgets, trading cards, and a retro handheld in one desk box?',
-      a: 'Each slot targets a different tactile mood—LEGO 40528 and Tamiya Supra GT for weekend building, Hanayama and Shashibo for silent call-time focus, Flesh and Blood TCG for pack-opening ritual, and Analogue Pocket for screen-free cartridge play.',
+      a: 'Each slot targets a different tactile mood—LEGO 40528 and Tamiya F-14D Tomcat for weekend building, Hanayama and Shashibo for silent call-time focus, Flesh and Blood TCG for pack-opening ritual, and Analogue Pocket for screen-free cartridge play.',
     },
     {
       q: 'Are the 10 brands in preset 238 all non-overlapping?',

@@ -10866,7 +10866,7 @@ Diffr ends with: here is what you get.</p>
   {
     slug: 'adult-desk-fidget-toys-model-kits-brand-guide',
     title: '10 Fidget Toys & Model Kits for Adults That Beat Doomscrolling',
-    description: 'A 10-slot adult desk toy and hobby gift box built with zero brand overlap: LEGO 40528, Tamiya 1/24 Toyota Supra GT, GT Spirit 1:18 Porsche 911 GT3, Asmodee Catan On the Road, 1000toys Etherow, Hanayama Level 4 Cast Puzzle, GUND Snuffles, Shashibo Cube, Flesh and Blood TCG, and Analogue Pocket.',
+    description: 'A 10-slot adult desk toy and hobby gift box built with zero brand overlap: LEGO 40528, Tamiya 1/72 F-14D Tomcat, GT Spirit 1:18 Porsche 911 GT3, Asmodee Catan On the Road, 1000toys Etherow, Hanayama Level 4 Cast Puzzle, GUND Snuffles, Shashibo Cube, Flesh and Blood TCG, and Analogue Pocket.',
     date: '2026-12-26',
     readTime: '6 min read',
     tags: ['fidget toys for adults', 'model kits for adults', 'hobby kits for adults', 'desk toys for adults', 'toy gift box', 'one brand rule', 'scene series'],
@@ -10878,7 +10878,7 @@ Diffr ends with: here is what you get.</p>
 <h2>Why Each Brand Was Chosen (Slot-by-Slot)</h2>
 <ul>
 <li><strong>Building Set &mdash; LEGO 40528 Brand Retail Store Set (401 pcs)</strong>: Chosen as the compact architectural centerpiece&mdash;a yellow-and-white modular micro-build that fits cleanly on a walnut desk shelf without demanding an entire coffee table.</li>
-<li><strong>Scale Model Kit &mdash; Tamiya 24163 Castrol Toyota Tom&rsquo;s Supra GT (1/24 Scale)</strong>: Chosen for Tamiya&rsquo;s crisp molding tolerances and iconic 1995 JGTC Castrol racing decals that reward slow weekend assembly and painting.</li>
+<li><strong>Scale Model Kit &mdash; Tamiya 1/72 Grumman F-14D Tomcat Fighter Jet</strong>: Chosen instead of a second car kit to keep the desk silhouette varied&mdash;bringing Tamiya&rsquo;s crisp recessed panel lines and iconic variable-sweep naval fighter geometry without overlapping the GT Spirit Porsche.</li>
 <li><strong>Die-Cast Collector Car &mdash; GT Spirit 1:18 Porsche 911 GT3 Touring (992.2, Slate Grey)</strong>: Chosen for French resin-cast body lines, flush window trim, and satin gold wheels that elevate a desk display beyond toy-aisle die-cast.</li>
 <li><strong>Board Game &mdash; Asmodee Catan: On the Road</strong>: Chosen because standard Catan takes 90 minutes and half a dining table; this portable 15-minute tile-and-card edition lives in a desk drawer for quick lunch breaks.</li>
 <li><strong>Action Figure &mdash; 1000toys APOSIMZ Etherow (1/12 Scale PVC)</strong>: Chosen for Tsutomu Nihei&rsquo;s biomechanical silhouette and Japanese joint engineering that holds dynamic poses effortlessly beside monitors.</li>
