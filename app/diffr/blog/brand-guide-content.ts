@@ -393,6 +393,8 @@ export const BLOG_TLDR: Record<string, string> = {
     'Bottom line: A 10-slot creative morning carry pairing the Cuyana Double Loop Bag with Summer Fridays Lip Butter Balm, L\'Occitane Shea Butter Hand Cream, Hint Mint Peppermint Tin, Leuchtturm1917 A5 Sage, Satechi Trio Wireless Pad, Jellycat Blossom Bunny Charm, Smythson Panama Cardholder, Leica SOFORT 2, and Le Labo Thé Matcha 26. Explore preset 231 below.',
   'styling-corduroy-merino-winter-brand-guide':
     'Bottom line: A 9-slot architectural winter outfit anchored by the Our Legacy Bank Jacket in Dark Brown Twill Cord—layered over a Stone Island Wool Knit Sweater, Sunspel White Tee, Studio Nicholson Bill Denim Pant, Paraboot Michael Marche II, Falke TK5 Merino Socks, Oliver Peoples OP-505, Junghans Max Bill Automatic, and Byredo Bal d\'Afrique. Explore preset 232 below.',
+  'adult-desk-fidget-toys-model-kits-brand-guide':
+    'Bottom line: A 10-slot adult desk toy & hobby collector box with zero brand overlap—pairing LEGO 40528 Brand Store, Tamiya 1/24 Toyota Supra GT, GT Spirit 1:18 Porsche 911 GT3 Touring, Asmodee Catan On the Road, 1000toys Etherow 1/12 Figure, Hanayama Level 4 Cast Metal Puzzle, GUND Snuffles Bear, Shashibo 3D Magnetic Cube, Flesh and Blood TCG The Hunted, and Analogue Pocket White. Explore preset 238 below.',
 }
 
 export interface FaqItem {
@@ -4131,6 +4133,20 @@ export const BLOG_FAQ: Record<string, FaqItem[]> = {
     {
       q: 'Can I customize this 9-slot winter outfit in Diffr?',
       a: 'Yes—open preset 232 in Diffr’s interactive kit or on iOS to swap any layer while preserving the one-brand-per-slot rule.',
+    },
+  ],
+  'adult-desk-fidget-toys-model-kits-brand-guide': [
+    {
+      q: 'Why combine model kits, fidgets, trading cards, and a retro handheld in one desk box?',
+      a: 'Each slot targets a different tactile mood—LEGO 40528 and Tamiya Supra GT for weekend building, Hanayama and Shashibo for silent call-time focus, Flesh and Blood TCG for pack-opening ritual, and Analogue Pocket for screen-free cartridge play.',
+    },
+    {
+      q: 'Are the 10 brands in preset 238 all non-overlapping?',
+      a: 'Yes. Diffr’s One Brand Per Slot rule assigns LEGO (building), Tamiya (scale model), GT Spirit (die-cast/resin car), Asmodee (board game), 1000toys (action figure), Hanayama (brain teaser), GUND (plush), Shashibo (fidget), Flesh and Blood (TCG), and Analogue (handheld) one distinct slot each.',
+    },
+    {
+      q: 'Can I swap individual toy or hobby slots in the Diffr app?',
+      a: 'Yes—open preset 238 in Diffr’s interactive web kit or iOS app to swap any model kit, die-cast car, plush, or TCG slot while keeping one brand per slot.',
     },
   ],
 }

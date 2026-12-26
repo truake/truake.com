@@ -128,6 +128,7 @@ export const BLOG_SLUG_TO_START: Record<string, string> = {
   'mechanical-field-aluminum-edc-brand-guide': 'mechanical-field-aluminum-edc-kit',
   'wimb-camel-tote-street-photo-brand-guide': 'wimb-camel-tote-street-photo-kit',
   'styling-waxed-olive-cordovan-ootd-brand-guide': 'styling-waxed-olive-cordovan-ootd-kit',
+  'adult-desk-fidget-toys-model-kits-brand-guide': 'adult-desk-fidget-toys-model-kits-kit',
 }
 
 /** Inverse map: start funnel slug → SEO-canonical blog post slug. */

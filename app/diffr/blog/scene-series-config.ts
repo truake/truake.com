@@ -7,7 +7,7 @@ export type SceneSeriesEntry = {
 }
 
 export type SceneSeriesCategory = {
-  id: 'edc' | 'wimb' | 'ootd' | 'restocking' | 'empties'
+  id: 'edc' | 'wimb' | 'ootd' | 'restocking' | 'empties' | 'toys'
   label: string
   tagline: string
   scenes: SceneSeriesEntry[]
@@ -130,6 +130,14 @@ export const SCENE_SERIES_CATEGORIES: SceneSeriesCategory[] = [
     scenes: [
       { slug: 'empties-year-end-skincare-brand-guide', title: 'Year-End Skincare Empties', preset: 234 },
       { slug: 'empties-december-skincare-brand-guide', title: 'December Skincare Empties', preset: 229 },
+    ],
+  },
+  {
+    id: 'toys',
+    label: 'Toy & Hobby Kits',
+    tagline: 'Curated toy & collector gift bundles — building sets, model kits, die-cast, games, figures, plush, fidgets & TCG with zero brand overlap.',
+    scenes: [
+      { slug: 'adult-desk-fidget-toys-model-kits-brand-guide', title: '10 Fidget Toys & Model Kits for Adults', preset: 238 },
     ],
   },
 ]

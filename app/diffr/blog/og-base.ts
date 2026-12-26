@@ -174,6 +174,7 @@ export const OG_BASE_SLUGS = new Set<string>([
   'mechanical-field-aluminum-edc-brand-guide',
   'wimb-camel-tote-street-photo-brand-guide',
   'styling-waxed-olive-cordovan-ootd-brand-guide',
+  'adult-desk-fidget-toys-model-kits-brand-guide',
 ])
 
 export function ogBaseUrl(slug: string): string | null {

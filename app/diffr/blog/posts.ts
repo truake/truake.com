@@ -252,6 +252,11 @@ export const posts: BlogPost[] = [
 <li><a href="/diffr/blog/empties-december-skincare-brand-guide">December Skincare Empties: 10-Step Audit</a> (preset 229)</li>
 </ul>
 
+<h2 id="toys">Toy &amp; Hobby Kits (One-Brand-Per-Slot Gift Bundles)</h2>
+<ul>
+<li><a href="/diffr/blog/adult-desk-fidget-toys-model-kits-brand-guide">10 Fidget Toys &amp; Model Kits for Adults: The Desk Hobby Box</a> (preset 238)</li>
+</ul>
+
 <h2>How Scene Series differs from starter kits</h2>
 <p><a href="/diffr/blog/starter-kits">Starter kits</a> are beginner buying guides for hobbies and scenes (camping, home gym, skincare). Scene Series posts decode <em>editorial flat-lay reference images</em> &mdash; pocket dumps, bag spills, and GRWM outfit grids &mdash; into the same one-brand-per-slot rule with live catalog images. Browse starter kits for &ldquo;what do I need to start?&rdquo;; browse Scene Series for &ldquo;what brands are in this flat lay?&rdquo;</p>
 
@@ -10856,6 +10861,36 @@ Diffr ends with: here is what you get.</p>
 
 <h2>Swap Any Slot Live</h2>
 <p>Explore preset 237 in <a href="/diffr/start/styling-waxed-olive-cordovan-ootd-kit">Diffr&apos;s interactive Heritage OOTD Kit</a> or open <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to swap any garment or footwear slot.</p>
+`.trim(),
+  },
+  {
+    slug: 'adult-desk-fidget-toys-model-kits-brand-guide',
+    title: '10 Fidget Toys & Model Kits for Adults That Beat Doomscrolling',
+    description: 'A 10-slot adult desk toy and hobby gift box built with zero brand overlap: LEGO 40528, Tamiya 1/24 Toyota Supra GT, GT Spirit 1:18 Porsche 911 GT3, Asmodee Catan On the Road, 1000toys Etherow, Hanayama Level 4 Cast Puzzle, GUND Snuffles, Shashibo Cube, Flesh and Blood TCG, and Analogue Pocket.',
+    date: '2026-12-26',
+    readTime: '6 min read',
+    tags: ['fidget toys for adults', 'model kits for adults', 'hobby kits for adults', 'desk toys for adults', 'toy gift box', 'one brand rule', 'scene series'],
+    category: 'product',
+    excerpt: 'Ten tactile desk toys, scale model kits, brain teasers, trading card packs, and a retro handheld—curated as one screen-free collector box with one specialist brand per slot.',
+    content: `
+<p><strong>Adult Desk Fidget Toys &amp; Model Kits Hobby Box</strong> replaces mindless phone scrolling with ten hands-on tactile rituals&mdash;pairing architectural bricks, Japanese scale modeling, European board gaming, cast-metal brain teasers, and trading cards with zero brand repetition.</p>
+
+<h2>Why Each Brand Was Chosen (Slot-by-Slot)</h2>
+<ul>
+<li><strong>Building Set &mdash; LEGO 40528 Brand Retail Store Set (401 pcs)</strong>: Chosen as the compact architectural centerpiece&mdash;a yellow-and-white modular micro-build that fits cleanly on a walnut desk shelf without demanding an entire coffee table.</li>
+<li><strong>Scale Model Kit &mdash; Tamiya 24163 Castrol Toyota Tom&rsquo;s Supra GT (1/24 Scale)</strong>: Chosen for Tamiya&rsquo;s crisp molding tolerances and iconic 1995 JGTC Castrol racing decals that reward slow weekend assembly and painting.</li>
+<li><strong>Die-Cast Collector Car &mdash; GT Spirit 1:18 Porsche 911 GT3 Touring (992.2, Slate Grey)</strong>: Chosen for French resin-cast body lines, flush window trim, and satin gold wheels that elevate a desk display beyond toy-aisle die-cast.</li>
+<li><strong>Board Game &mdash; Asmodee Catan: On the Road</strong>: Chosen because standard Catan takes 90 minutes and half a dining table; this portable 15-minute tile-and-card edition lives in a desk drawer for quick lunch breaks.</li>
+<li><strong>Action Figure &mdash; 1000toys APOSIMZ Etherow (1/12 Scale PVC)</strong>: Chosen for Tsutomu Nihei&rsquo;s biomechanical silhouette and Japanese joint engineering that holds dynamic poses effortlessly beside monitors.</li>
+<li><strong>Brain Teaser Puzzle &mdash; Hanayama Level 4 Cast Metal Labyrinth (Alice)</strong>: Chosen for cold, weighty die-cast zinc tolerances that satisfy mechanical problem-solving during voice calls without clicking loudly.</li>
+<li><strong>Designer Plush &mdash; GUND Snuffles Two-Tone Bear (Gray-Brown, 13 in)</strong>: Chosen for its crescent-shaped seated posture and ultra-plush tactile fur that softens a metal-and-plastic desk setup.</li>
+<li><strong>Fidget &amp; Sensory Toy &mdash; Shashibo 3D Magnetic Transforming Cube</strong>: Chosen for 36 rare-earth magnets that snap silently through 70+ geometric shapes, keeping restless hands busy between deep-work sprints.</li>
+<li><strong>Trading Card Game &mdash; Flesh and Blood TCG: The Hunted Booster Box</strong>: Chosen for classic hero-vs-hero tactical depth and crisp foil pack-opening ritual rather than generic mass-market starter decks.</li>
+<li><strong>Retro Handheld &mdash; Analogue Pocket (Matte White)</strong>: Chosen for hardware FPGA accuracy (not software emulation) and a razor-sharp 1600&times;1440 screen that plays original Game Boy cartridges natively.</li>
+</ul>
+
+<h2>Swap Any Slot Live</h2>
+<p>Open preset 238 in <a href="/diffr/start/adult-desk-fidget-toys-model-kits-kit">Diffr&apos;s interactive Desk Hobby Box Kit</a> or download <a href="https://apps.apple.com/us/app/diffr/id6772870733" target="_blank" rel="noopener noreferrer">Diffr on iOS</a> to swap any model kit, fidget, or TCG slot.</p>
 `.trim(),
   },
 ]

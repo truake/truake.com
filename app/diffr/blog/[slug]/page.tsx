@@ -196,6 +196,7 @@ export const BLOG_SLUG_TO_PRESET: Record<string, number> = {
   'mechanical-field-aluminum-edc-brand-guide': 235,
   'wimb-camel-tote-street-photo-brand-guide': 236,
   'styling-waxed-olive-cordovan-ootd-brand-guide': 237,
+  'adult-desk-fidget-toys-model-kits-brand-guide': 238,
 }
 
 export async function generateStaticParams() {

@@ -287,6 +287,8 @@ export const SLUG_TO_PRESET: Record<string, number> = {
   "wimb-camel-tote-street-photo-kit": 236,
   "styling-waxed-olive-cordovan-ootd-flat-lay": 237,
   "styling-waxed-olive-cordovan-ootd-kit": 237,
+  "adult-desk-fidget-toys-model-kits-flat-lay": 238,
+  "adult-desk-fidget-toys-model-kits-kit": 238,
 };
 
 // Slugs with no domain_guide editorial shell — rendered lean from preset data.
@@ -485,6 +487,8 @@ export const PRESET_ONLY_SLUGS = new Set<string>([
   "wimb-camel-tote-street-photo-kit",
   "styling-waxed-olive-cordovan-ootd-flat-lay",
   "styling-waxed-olive-cordovan-ootd-kit",
+  "adult-desk-fidget-toys-model-kits-flat-lay",
+  "adult-desk-fidget-toys-model-kits-kit",
 ]);
 
 export async function getPresetMeta(
