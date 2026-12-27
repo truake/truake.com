@@ -889,7 +889,7 @@ export const posts: BlogPost[] = [
     excerpt: 'Alo Yoga is owned by Color Image Apparel, Inc., a privately held Los Angeles company founded by Danny Harris and Marco DeGeorge — the same founders behind Bella+Canvas. Here is the ownership breakdown and how Alo stacks up against Lululemon and Vuori.',
     content: `
 <p><strong>Who owns Alo Yoga?</strong> Alo Yoga is owned by <strong>Color Image Apparel, Inc.</strong>, a privately held apparel company headquartered in Los Angeles, California. It was co-founded in 2007 by childhood friends <strong>Danny Harris</strong> and <strong>Marco DeGeorge</strong>, who still own and run the business today.</p>
-<p>Unlike <a href="/diffr/blog/who-owns-free-people-brand-guide">Free People (owned by URBN)</a> or <a href="/diffr/blog/athleta-vs-lululemon-brand-guide">Athleta (owned by Gap Inc.)</a>, Alo Yoga is not part of a public retail conglomerate, and it has no ownership ties to Lululemon or Nike. Its actual sister company inside Color Image Apparel is <strong>Bella+Canvas</strong> &mdash; one of the largest wholesale blank t-shirt and fleece manufacturers in the United States, which Harris and DeGeorge founded in 1992 before launching Alo.</p>
+<p>Unlike <a href="/diffr/blog/who-owns-free-people-brand-guide">Free People (owned by URBN)</a> or <a href="/diffr/blog/athleta-vs-lululemon-brand-guide">Athleta (owned by Gap Inc.)</a>, Alo Yoga is not part of a public retail conglomerate, and it has no ownership ties to <a href="/diffr/brands/lululemon">Lululemon</a> or Nike. Its actual sister company inside Color Image Apparel is <strong>Bella+Canvas</strong> &mdash; one of the largest wholesale blank t-shirt and fleece manufacturers in the United States, which Harris and DeGeorge founded in 1992 before launching Alo. Explore more verified brand ownership dossiers in the <a href="/diffr/brand-origin">Diffr Brand Origin Hub</a>.</p>
 
 <h2>Alo Yoga Ownership &amp; Corporate Tree</h2>
 <table><thead><tr><th>Entity</th><th>Relationship to Alo</th><th>Headquarters &amp; Status</th></tr></thead><tbody>
@@ -924,7 +924,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: 'who-owns-skims-brand-guide',
-    title: 'Who Owns SKIMS (2026): Kim Kardashian, Jens Grede & Investors',
+    title: 'Who Owns SKIMS? Majority Stakes, Valuation & Nike Deal (2026)',
     description: 'Skims Body, Inc. is privately owned by co-founders Kim Kardashian, Jens & Emma Grede alongside Thrive Capital & Greenoaks. Full ownership stake & Nike deal breakdown.',
     date: '2026-11-16',
     readTime: '7 min read',
@@ -933,7 +933,7 @@ export const posts: BlogPost[] = [
     excerpt: 'SKIMS is operated by privately held Skims Body, Inc., co-founded in 2019 by Kim Kardashian, Jens Grede, and Emma Grede. Here is the ownership map, sister-venture context (Good American), and an honest verdict on which SKIMS pieces actually earn a wardrobe slot.',
     content: `
 <p><strong>Who owns SKIMS?</strong> SKIMS is owned by <strong>Skims Body, Inc.</strong>, a privately held American apparel and shapewear company co-founded in September 2019 by <strong>Kim Kardashian</strong>, CEO <strong>Jens Grede</strong>, and Chief Product Officer <strong>Emma Grede</strong>. Kim Kardashian and Jens Grede remain the largest individual shareholders alongside institutional venture and growth investors including <strong>Thrive Capital</strong>, <strong>Greenoaks</strong>, <strong>Wellington Management</strong>, <strong>Lone Pine Capital</strong>, and <strong>D1 Capital Partners</strong>.</p>
-<p>Unlike legacy mall intimates brands such as Victoria&rsquo;s Secret or <a href="/diffr/blog/who-owns-free-people-brand-guide">Free People (owned by URBN)</a>, SKIMS is not owned by a traditional public retail conglomerate. Nor is it affiliated with <a href="/diffr/blog/who-owns-alo-yoga-brand-guide">Alo Yoga</a>, Lululemon, or <a href="/diffr/blog/aritzia-sub-brands-guide">Aritzia</a>. Its closest corporate cousins are other Grede-co-founded brands &mdash; notably <strong>Good American</strong> (co-founded by Emma Grede and Khlo&eacute; Kardashian) and <strong>Safely</strong> &mdash; though SKIMS operates as a separate legal entity. Explore more verified brand ownership dossiers in the <a href="/diffr/brand-origin">Diffr Brand Origin Hub</a>.</p>
+<p>Unlike legacy mall intimates brands such as Victoria&rsquo;s Secret or <a href="/diffr/blog/who-owns-free-people-brand-guide">Free People (owned by URBN)</a>, SKIMS is not owned by a traditional public retail conglomerate. Nor is it affiliated with <a href="/diffr/blog/who-owns-alo-yoga-brand-guide">Alo Yoga</a>, <a href="/diffr/brands/lululemon">Lululemon</a>, or <a href="/diffr/brands/aritzia">Aritzia</a>. Its closest corporate cousins are other Grede-co-founded brands &mdash; notably <strong>Good American</strong> (co-founded by Emma Grede and Khlo&eacute; Kardashian) and <strong>Safely</strong> &mdash; though SKIMS operates as a separate legal entity. See the verified <a href="/diffr/brands/skims">SKIMS Brand Origin Dossier</a> or browse the <a href="/diffr/brand-origin">Diffr Brand Origin Hub</a>.</p>
 
 <h2>SKIMS Ownership &amp; Corporate Structure</h2>
 <table><thead><tr><th>Stakeholder</th><th>Role in SKIMS</th><th>Notes</th></tr></thead><tbody>
@@ -968,8 +968,8 @@ export const posts: BlogPost[] = [
   },
   {
     slug: 'alo-yoga-vs-lululemon-brand-guide',
-    title: 'Alo vs Lululemon (2026): Airlift vs Align & Wunder Train Test',
-    description: 'Lululemon Wunder Train (Everlux) outlasts Alo Airbrush in sweat & wash tests, while Alo Airlift wins sleek studio hold. Full 6-month durability & sizing verdict.',
+    title: 'Alo vs Lululemon (2026): Which Lasts Longer After 6 Months?',
+    description: 'Lululemon Wunder Train (Everlux) outlasts Alo Airbrush in sweat & wash tests, while Alo Airlift wins sleek Pilates compression. Full 6-month durability & sizing verdict.',
     date: '2026-11-16',
     readTime: '7 min read',
     tags: ['alo yoga vs lululemon', 'alo vs lululemon', 'alo airlift vs lululemon align', 'lululemon wunder train', 'athleisure', 'womens activewear', 'one brand rule'],
@@ -977,7 +977,7 @@ export const posts: BlogPost[] = [
     excerpt: 'Alo Yoga wins studio-to-street aesthetic and Airlift compression sheen; Lululemon wins sweat performance, Wunder Train durability, and technical running. Here is the side-by-side verdict.',
     content: `
 <p><strong>Alo Yoga vs Lululemon</strong> is the defining luxury activewear split. Both price leggings between $98 and $138, both dominate Pilates studios, and both run massive lifestyle apparel lines. Yet once you wash and wear them for six months, they separate cleanly by fabric engineering.</p>
-<p>In short: <strong>Lululemon wins technical performance and durability</strong> (<a href="/diffr/blog/lululemon-lines-explained">Wunder Train Everlux &amp; Swift</a>), while <strong>Alo Yoga wins studio-to-street polish and sleek compression</strong> (<a href="/diffr/blog/who-owns-alo-yoga-brand-guide">Airlift</a>).</p>
+<p>In short: <strong><a href="/diffr/brands/lululemon">Lululemon</a> wins technical performance and durability</strong> (<a href="/diffr/blog/lululemon-lines-explained">Wunder Train Everlux &amp; Swift</a>), while <strong>Alo Yoga wins studio-to-street polish and sleek compression</strong> (<a href="/diffr/blog/who-owns-alo-yoga-brand-guide">Airlift</a>).</p>
 
 <h2>Side-by-Side Comparison: Alo Yoga vs. Lululemon</h2>
 <table><thead><tr><th>Category</th><th>Alo Yoga</th><th>Lululemon</th><th>Winner</th></tr></thead><tbody>
@@ -1250,8 +1250,8 @@ export const posts: BlogPost[] = [
   },
   {
     slug: 'vuori-vs-alo-brand-guide',
-    title: 'Vuori vs Alo (2026): DreamKnit vs Airlift Pilling & Fit Test',
-    description: 'Vuori DreamKnit resists pilling and wins travel/lounge; Alo Airlift wins studio compression—while Accolade fleece pills. Full fabric, fit & price breakdown.',
+    title: 'Vuori vs Alo (2026): Why Vuori Outlasts Alo Fleece (Pilling Test)',
+    description: 'Vuori DreamKnit resists pilling and wins travel, joggers & men’s gear; Alo Airlift wins sleek studio leggings—while Accolade fleece pills. Full 2026 fabric & fit verdict.',
     date: '2026-11-17',
     readTime: '6 min read',
     tags: ['vuori vs alo', 'alo vs vuori', 'vuori vs alo yoga', 'athleisure', 'one brand rule'],
@@ -1259,7 +1259,7 @@ export const posts: BlogPost[] = [
     excerpt: 'Vuori wins everyday comfort, travel joggers, and zero-pill DreamKnit longevity; Alo Yoga wins Pilates studio polish and sleek Airlift compression. Here is the clean slot split.',
     content: `
 <p><strong>Vuori vs Alo Yoga</strong> is a choice between two California athleisure aesthetics: <strong>Vuori</strong> (Encinitas coastal comfort built around brushed DreamKnit) and <strong>Alo Yoga</strong> (Beverly Hills studio fashion built around sleek Airlift compression).</p>
-<p>In short: <strong>Vuori wins daily lounging, flights, and fabric longevity</strong>; <strong>Alo Yoga wins fitted studio sets and trend-forward Pilates looks</strong>. Also cross-shopping Lululemon? See <a href="/diffr/blog/vuori-vs-lululemon-brand-guide">Vuori vs Lululemon</a>, <a href="/diffr/blog/alo-yoga-vs-lululemon-brand-guide">Alo Yoga vs Lululemon</a>, and <a href="/diffr/blog/who-owns-alo-yoga-brand-guide">Who Owns Alo Yoga?</a></p>
+<p>In short: <strong><a href="/diffr/brands/vuori">Vuori</a> wins daily lounging, flights, and fabric longevity</strong>; <strong>Alo Yoga wins fitted studio sets and trend-forward Pilates looks</strong>. Also cross-shopping <a href="/diffr/brands/lululemon">Lululemon</a>? See <a href="/diffr/blog/vuori-vs-lululemon-brand-guide">Vuori vs Lululemon</a>, <a href="/diffr/blog/alo-yoga-vs-lululemon-brand-guide">Alo Yoga vs Lululemon</a>, and <a href="/diffr/blog/who-owns-alo-yoga-brand-guide">Who Owns Alo Yoga?</a></p>
 
 <h2>Side-by-Side Comparison: Vuori vs. Alo Yoga</h2>
 <table><thead><tr><th>Category</th><th>Vuori</th><th>Alo Yoga</th><th>Winner</th></tr></thead><tbody>
@@ -9809,8 +9809,8 @@ Diffr ends with: here is what you get.</p>
   },
   {
     slug: 'on-vs-hoka-brand-guide',
-    title: 'On vs Hoka (2026): Cloud vs Clifton 9 & Bondi 8 Standing Test',
-    description: 'Hoka Clifton 9 & Bondi 8 win 8-hour standing and joint cushion; On Cloud & Cloudmonster win firmer travel & sleek styling. Full mileage lifespan & foot-type verdict.',
+    title: 'On vs Hoka (2026): Which Wins for Standing, Walking & Cushion?',
+    description: 'Hoka Clifton 9 & Bondi 8 beat On Cloud for 8-hour concrete shifts and joint cushion; On Cloudtilt wins firmer travel styling. See mileage lifespan & fit verdict.',
     date: '2026-11-22',
     readTime: '6 min read',
     tags: ['on vs hoka', 'on cloud vs hoka', 'hoka clifton 9 vs on cloudmonster', 'best walking shoes', 'running shoes', 'one brand rule'],
@@ -9821,7 +9821,7 @@ Diffr ends with: here is what you get.</p>
 <p>Also cross-shopping stability or classic daily trainers? See <a href="/diffr/blog/on-your-feet-all-day-work-brand-guide">the standing all-day work kit</a> and <a href="/diffr/blog/running-gear-brand-guide">the running starter kit</a>.</p>
 
 <h2>The One-Line Verdict: On vs Hoka</h2>
-<p><strong>Choose Hoka</strong> (Clifton 9 or Bondi 8) if your top priority is joint protection, long-distance recovery, or 8+ hour shifts on concrete. <strong>Choose On</strong> (Cloudtilt or Cloudmonster 2) if you want a firmer, springier step, cleaner travel aesthetics, and less bulky sole overhang.</p>
+<p><strong>Choose <a href="/diffr/brands/hoka">Hoka</a></strong> (Clifton 9 or Bondi 8) if your top priority is joint protection, long-distance recovery, or 8+ hour shifts on concrete. <strong>Choose <a href="/diffr/brands/on-running">On</a></strong> (Cloudtilt or Cloudmonster 2) if you want a firmer, springier step, cleaner travel aesthetics, and less bulky sole overhang.</p>
 
 <h2>On Cloud vs Hoka — Head-to-Head Table</h2>
 <table><thead><tr><th>Category</th><th>On (Cloudtilt / Cloudmonster)</th><th>Hoka (Clifton 9 / Bondi 8)</th></tr></thead><tbody>
