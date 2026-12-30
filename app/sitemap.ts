@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { posts as gamePosts } from "./game/blog/posts";
 import { getAllPosts as getDiffrPosts } from "./diffr/blog/posts";
 import { getAllPosts as getPathoraGyPosts } from "./pathoragy/blog/posts";
 import { getAllGuides, toUrlSlug } from "./diffr/start/lib";
@@ -116,6 +117,24 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly",
       priority: 1,
     },
+    {
+      url: "https://truake.com/game",
+      lastModified: new Date(gamePosts[0].date),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: "https://truake.com/game/blog",
+      lastModified: new Date(gamePosts[0].date),
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
+    ...gamePosts.map((post) => ({
+      url: `https://truake.com/game/blog/${post.slug}`,
+      lastModified: new Date(post.date),
+      changeFrequency: "monthly" as const,
+      priority: 0.75,
+    })),
     {
       url: "https://truake.com/diffr",
       lastModified: new Date(),

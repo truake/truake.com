@@ -13,48 +13,46 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   metadataBase: new URL("https://truake.com"),
   title: {
-    default: "Truake — One Person. Full Company.",
+    default: "Truake — Independent Studio by Rock Lam",
     template: "%s | Truake",
   },
   description:
-    "Truake is a one-person company by Rock Lam, building AI-powered products for intentional living. Creator of Diffr — the curated brand guide that ends choice overload.",
+    "Truake is an independent creative studio founded by Rock Lam. Currently developing Truake Cube — a top-down mech roguelite for Windows PC — alongside Diffr and Pathoragy.",
   keywords: [
     "Truake",
-    "OPC",
-    "one person company",
+    "Truake Studio",
+    "Truake Cube",
     "Rock Lam",
+    "mech roguelite",
     "Diffr",
-    "curated shopping",
-    "brand guide",
-    "AI shopping",
-    "intentional consumption",
-    "diff-structism",
+    "Pathoragy",
+    "independent studio",
   ],
-  authors: [{ name: "Rock Lam", url: "https://truake.com/about" }],
+  authors: [{ name: "Rock Lam", url: "https://truake.com" }],
   creator: "Rock Lam",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: "https://truake.com",
     siteName: "Truake",
-    title: "Truake — One Person. Full Company.",
+    title: "Truake — Independent Studio by Rock Lam",
     description:
-      "One-person company building AI-powered products for intentional living. Creator of Diffr — the curated brand guide that ends choice overload.",
+      "Independent creative studio founded by Rock Lam. Currently developing Truake Cube for Windows PC.",
     images: [
       {
-        url: "/og-image.png",
+        url: "/game/og/game.jpg",
         width: 1200,
         height: 630,
-        alt: "Truake",
+        alt: "Truake Cube — Truake Studio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Truake — One Person. Full Company.",
+    title: "Truake — Independent Studio by Rock Lam",
     description:
-      "One-person company building AI-powered products for intentional living.",
-    images: ["/og-image.png"],
+      "Independent creative studio founded by Rock Lam. Currently developing Truake Cube for Windows PC.",
+    images: ["/game/og/game.jpg"],
     creator: "@truake",
   },
   robots: {

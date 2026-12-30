@@ -1,30 +1,42 @@
 import Image from "next/image";
 import Link from "next/link";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import type { Metadata } from "next";
-import { Cormorant_Garamond } from "next/font/google";
+import { Cormorant_Garamond, IBM_Plex_Mono } from "next/font/google";
+import HomePosterStage from "./home-poster-stage";
+import { posts, postDate } from "./game/blog/posts";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  weight: ["400", "500", "600", "700"],
   style: ["normal", "italic"],
   variable: "--font-cormorant",
   display: "swap",
 });
 
+const plexMono = IBM_Plex_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-home-mono",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
-  title: "Truake — One Person. Full Company. AI Products by Rock Lam",
+  title: "Truake — Independent Creative Studio by Rock Lam",
   description:
-    "A one-person AI company by Rock Lam, building products for intentional living. Maker of Diffr — the curated brand guide that ends choice overload.",
+    "Truake is an independent studio founded by Rock Lam. Currently developing Truake Cube — a top-down mech roguelite for Windows PC.",
   alternates: { canonical: "https://truake.com" },
 };
 
 export default function Home() {
+  const latestPost = posts[0];
+
   return (
     <div
-      className={cormorant.variable}
-      style={{ backgroundColor: "#ECEDE0", color: "#2A2620", minHeight: "100vh" }}
+      className={`${cormorant.variable} ${plexMono.variable}`}
+      style={{ backgroundColor: "#ECEDE0", color: "#221F1B", minHeight: "100vh" }}
     >
-      {/* Paper grain */}
+      {/* Fine archival paper grain */}
       <div
         aria-hidden="true"
         style={{
@@ -32,718 +44,457 @@ export default function Home() {
           inset: 0,
           zIndex: 0,
           pointerEvents: "none",
-          backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.4'/%3E%3C/svg%3E")`,
-          opacity: 0.022,
+          backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E")`,
+          opacity: 0.03,
         }}
       />
 
       <div style={{ position: "relative", zIndex: 1 }}>
-        {/* ── Nav ── */}
-        <nav
-          className="fixed top-0 left-0 right-0 z-50"
+        {/* ── Studio Header ── */}
+        <header
+          className="sticky top-0 z-50"
           style={{
-            backgroundColor: "rgba(236,237,224,0.94)",
-            backdropFilter: "blur(20px)",
-            borderBottom: "1px solid rgba(42,38,32,0.1)",
+            backgroundColor: "rgba(236, 237, 224, 0.92)",
+            backdropFilter: "blur(16px)",
+            WebkitBackdropFilter: "blur(16px)",
+            borderBottom: "1px solid rgba(34, 31, 27, 0.12)",
           }}
-          aria-label="Main navigation"
         >
-          <div className="max-w-7xl mx-auto px-8 h-16 flex items-center justify-between">
-            <Link href="/" aria-label="Truake home">
+          <nav
+            aria-label="Main navigation"
+            className="max-w-6xl mx-auto px-6 sm:px-10 h-16 flex items-center justify-between"
+          >
+            <Link href="/" aria-label="Truake home" className="inline-flex items-center">
               <Image
                 src="/truake-logo-web.png"
-                alt="Truake logo"
-                width={160}
-                height={52}
-                className="h-10 w-auto"
+                alt="Truake"
+                width={140}
+                height={44}
+                className="h-8 w-auto opacity-90"
                 priority
               />
             </Link>
-            <div className="flex items-center gap-10">
-              <div className="hidden md:flex items-center gap-8 text-xs tracking-[0.2em] uppercase">
-                {[
-                  { href: "#products", label: "Products" },
-                  { href: "#philosophy", label: "Philosophy" },
-                  { href: "#about", label: "About" },
-                ].map((item) => (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    className="truake-nav-link"
-                    style={{ color: "#2A2620" }}
-                  >
-                    {item.label}
-                  </Link>
-                ))}
+
+            <div className="flex items-center gap-6 sm:gap-9">
+              <div
+                className="hidden md:flex items-center gap-8 text-[11.5px] tracking-[0.18em] uppercase font-medium"
+                style={{ color: "rgba(34, 31, 27, 0.76)" }}
+              >
+                <Link href="/game" className="hover:opacity-50 transition-opacity">
+                  Truake Cube
+                </Link>
+                <Link href="/game/blog" className="hover:opacity-50 transition-opacity">
+                  Devlog
+                </Link>
+                <Link href="#slate" className="hover:opacity-50 transition-opacity">
+                  Slate
+                </Link>
+                <Link href="#studio" className="hover:opacity-50 transition-opacity">
+                  Studio
+                </Link>
               </div>
               <Link
-                href="/diffr"
-                className="text-xs font-medium tracking-[0.15em] uppercase px-5 py-2.5 truake-cta-primary"
-                style={{ backgroundColor: "#2A2620", color: "#ECEDE0" }}
+                href="/game"
+                className="inline-flex items-center gap-2 text-[11.5px] font-semibold tracking-[0.15em] uppercase px-4 py-2.5 transition-colors"
+                style={{ backgroundColor: "#0B2149", color: "#F6F6F0" }}
               >
-                Try Diffr →
+                Enter Game <ArrowRight size={14} aria-hidden />
               </Link>
             </div>
-          </div>
-        </nav>
+          </nav>
+        </header>
 
-        {/* ── Hero ── */}
-        <section className="pt-40 pb-8 px-8 overflow-hidden">
-          <div className="max-w-7xl mx-auto">
-            {/* Eyebrow */}
-            <div className="flex items-center gap-5 mb-10">
-              <div style={{ width: 48, height: 1, backgroundColor: "rgba(42,38,32,0.3)" }} />
-              <span
-                className="text-xs tracking-[0.35em] uppercase"
-                style={{ color: "#6B6560" }}
+        {/* ── Act I: Featured Production — Truake Cube Poster & Title Logo ── */}
+        <main>
+          <section className="pt-14 pb-24 sm:pt-20 sm:pb-32 px-6 sm:px-10">
+            <div className="max-w-6xl mx-auto">
+              {/* Top dateline rule */}
+              <div
+                className="flex flex-wrap items-center justify-between gap-4 pb-4 mb-12 sm:mb-16"
+                style={{ borderBottom: "1px solid rgba(34, 31, 27, 0.14)" }}
               >
-                Studio No. 001 · Rock Lam
-              </span>
-            </div>
-
-            {/* Headline */}
-            <div className="relative">
-              <h1
-                style={{
-                  fontFamily: "var(--font-cormorant), Georgia, serif",
-                  fontSize: "clamp(48px, 7vw, 92px)",
-                  lineHeight: 1.0,
-                  letterSpacing: "-0.025em",
-                  color: "#2A2620",
-                  fontWeight: 600,
-                  maxWidth: 860,
-                  textWrap: "balance",
-                } as React.CSSProperties}
-              >
-                Building the future,
-                <br />
-                <em style={{ color: "#9DC870", fontStyle: "italic" }}>one product</em>
-                <br />
-                at a time.
-              </h1>
-
-              {/* Margin note */}
-              <aside
-                className="hidden lg:block"
-                style={{
-                  position: "absolute",
-                  top: 0,
-                  right: 0,
-                  width: 196,
-                  borderLeft: "1px solid rgba(42,38,32,0.14)",
-                  paddingLeft: 20,
-                }}
-              >
-                <p className="text-xs leading-loose" style={{ color: "#6B6560" }}>
-                  Truake is an AI-powered one-person company. Every product, every line of code — built by one human with a clear philosophy: make things that reduce noise.
+                <p
+                  className="text-[11px] tracking-[0.2em] uppercase"
+                  style={{ fontFamily: "var(--font-home-mono), monospace", color: "#C93B10" }}
+                >
+                  Featured Production &middot; No. 01
                 </p>
-              </aside>
-            </div>
-
-            {/* CTAs */}
-            <div className="flex flex-wrap items-center gap-5 mt-12">
-              <Link
-                href="/diffr"
-                className="inline-flex items-center gap-3 px-8 py-4 text-sm font-medium tracking-[0.12em] uppercase truake-cta-primary"
-                style={{ backgroundColor: "#2A2620", color: "#ECEDE0" }}
-              >
-                Explore Diffr <span>→</span>
-              </Link>
-              <Link
-                href="#story"
-                className="text-sm font-medium tracking-[0.12em] uppercase pb-px truake-cta-ghost"
-                style={{ color: "#2A2620", borderBottom: "1px solid rgba(42,38,32,0.35)" }}
-              >
-                Read the Story
-              </Link>
-            </div>
-
-            {/* Cube — tilted, right-aligned; hidden on mobile to prevent CTA overlap */}
-            <div className="hidden sm:flex justify-end" style={{ marginTop: "-72px" }}>
-              <div style={{ position: "relative", transform: "rotate(4deg)" }}>
-                <div
-                  style={{
-                    width: 300,
-                    height: 300,
-                    backgroundColor: "rgba(255,255,255,0.58)",
-                    boxShadow: "24px 32px 64px rgba(42,38,32,0.13)",
-                  }}
+                <p
+                  className="text-[11px] tracking-[0.16em] uppercase"
+                  style={{ fontFamily: "var(--font-home-mono), monospace", color: "rgba(34, 31, 27, 0.5)" }}
                 >
-                  <Image
-                    src="/truake-cube-color.jpg"
-                    alt="Truake cube — a symbol of structured thinking"
-                    width={300}
-                    height={300}
-                    className="w-full h-full object-contain p-8"
-                    priority
-                  />
-                </div>
-                <div
-                  className="absolute -top-3 -left-3 text-xs font-medium tracking-widest uppercase px-3 py-1.5"
-                  style={{ backgroundColor: "#9DC870", color: "#2A2620" }}
-                >
-                  AI-Powered
-                </div>
-                <div
-                  className="absolute -bottom-3 -right-3 text-xs font-medium tracking-widest uppercase px-3 py-1.5"
-                  style={{ backgroundColor: "#A8C4D8", color: "#2A2620" }}
-                >
-                  OPC
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Section divider */}
-        <div className="max-w-7xl mx-auto px-8">
-          <div style={{ height: 1, backgroundColor: "rgba(42,38,32,0.1)" }} />
-        </div>
-
-        {/* ── Products ── */}
-        <section id="products" className="py-20 px-8">
-          <div className="max-w-7xl mx-auto">
-            <div className="flex items-baseline gap-8 mb-12">
-              <span
-                style={{
-                  fontFamily: "var(--font-cormorant), Georgia, serif",
-                  fontSize: 80,
-                  fontStyle: "italic",
-                  color: "rgba(42,38,32,0.07)",
-                  lineHeight: 1,
-                  letterSpacing: "-0.03em",
-                  fontWeight: 400,
-                }}
-              >
-                02
-              </span>
-              <div>
-                <h2 className="text-xs tracking-[0.3em] uppercase mb-0.5" style={{ color: "#6B6560" }}>
-                  Products
-                </h2>
-                <p className="text-sm" style={{ color: "#6B6560" }}>
-                  Less noise, more signal.
+                  Truake Studio &middot; Windows PC &middot; In Development
                 </p>
               </div>
-            </div>
 
-            {/* Cards — sharp-edged flush grid */}
-            <div
-              className="grid grid-cols-1 lg:grid-cols-5"
-              style={{ border: "1px solid rgba(42,38,32,0.12)" }}
-            >
-              {/* Diffr — 3 cols */}
-              <Link href="/diffr" className="lg:col-span-3 group">
-                <div
-                  className="relative overflow-hidden truake-product-card"
-                  style={{
-                    backgroundColor: "#EEF3FC",
-                    color: "#2A2620",
-                    minHeight: 380,
-                    padding: "44px 48px",
-                    borderRight: "1px solid rgba(42,38,32,0.08)",
-                  }}
-                >
-                  {/* Ghost watermark */}
-                  <div
-                    aria-hidden="true"
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-12 items-center">
+                {/* Left Column: Title Logo + Editorial Thesis + Latest Dispatch */}
+                <div className="lg:col-span-7 flex flex-col items-start">
+                  <h1 className="w-full max-w-[460px] sm:max-w-[500px] mb-8">
+                    <Image
+                      src="/game/arcade-cut.svg"
+                      alt="Truake Cube"
+                      width={1600}
+                      height={720}
+                      unoptimized
+                      priority
+                      className="block w-full h-auto"
+                    />
+                  </h1>
+
+                  <p
                     style={{
-                      position: "absolute",
-                      bottom: -30,
-                      right: -16,
                       fontFamily: "var(--font-cormorant), Georgia, serif",
-                      fontSize: "clamp(90px, 14vw, 180px)",
+                      fontSize: "clamp(28px, 3.3vw, 40px)",
                       fontStyle: "italic",
-                      fontWeight: 700,
-                      color: "rgba(27,139,245,0.07)",
-                      lineHeight: 1,
-                      letterSpacing: "-0.04em",
-                      pointerEvents: "none",
+                      fontWeight: 500,
+                      lineHeight: 1.2,
+                      color: "#0B2149",
                     }}
                   >
-                    Diffr
-                  </div>
-                  <div
-                    className="relative z-10 flex flex-col justify-between"
-                    style={{ minHeight: 292 }}
-                  >
-                    <div className="flex items-start justify-between">
-                      <div
-                        className="w-11 h-11 flex items-center justify-center"
-                        style={{
-                          border: "1px solid rgba(27,139,245,0.25)",
-                          backgroundColor: "rgba(27,139,245,0.1)",
-                        }}
-                      >
-                        <Image
-                          src="/diffr-icon.png"
-                          alt="Diffr"
-                          width={28}
-                          height={28}
-                          className="w-7 h-7 object-contain"
-                        />
-                      </div>
-                      <span
-                        className="text-xs tracking-[0.2em] uppercase px-3 py-1"
-                        style={{
-                          backgroundColor: "rgba(27,139,245,0.1)",
-                          color: "#1B8BF5",
-                          border: "1px solid rgba(27,139,245,0.2)",
-                        }}
-                      >
-                        Live
-                      </span>
-                    </div>
-                    <div>
-                      <div
-                        style={{ width: 28, height: 1, backgroundColor: "#1B8BF5", marginBottom: 16 }}
-                      />
-                      <h3
-                        style={{
-                          fontFamily: "var(--font-cormorant), Georgia, serif",
-                          fontSize: 38,
-                          fontWeight: 700,
-                          letterSpacing: "-0.02em",
-                          marginBottom: 12,
-                        }}
-                      >
-                        Diffr
-                      </h3>
-                      <p
-                        className="text-sm leading-relaxed mb-8"
-                        style={{ color: "rgba(42,38,32,0.55)", maxWidth: 360 }}
-                      >
-                        The curated brand guide that ends choice overload. One brand per category. No repeats. No noise. Built on the Non-Repetition Principle.
-                      </p>
-                      <span
-                        className="inline-flex items-center gap-2 text-sm font-medium"
-                        style={{ color: "#1B8BF5" }}
-                      >
-                        Learn more{" "}
-                        <span className="transition-transform group-hover:translate-x-1.5">→</span>
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              </Link>
-
-              {/* Pathoragy — 2 cols */}
-              <Link href="/pathoragy" className="lg:col-span-2 group">
-                <div
-                  className="relative overflow-hidden truake-product-card"
-                  style={{
-                    backgroundColor: "#EDE6DD",
-                    color: "#2A2620",
-                    minHeight: 380,
-                    padding: "44px 48px",
-                  }}
-                >
-                  {/* Ghost watermark — rotated */}
-                  <div
-                    aria-hidden="true"
-                    style={{
-                      position: "absolute",
-                      top: "50%",
-                      left: "50%",
-                      transform: "translate(-50%, -50%) rotate(-75deg)",
-                      fontFamily: "var(--font-cormorant), Georgia, serif",
-                      fontSize: "clamp(40px, 7vw, 88px)",
-                      fontStyle: "italic",
-                      fontWeight: 700,
-                      color: "rgba(232,84,53,0.08)",
-                      lineHeight: 1,
-                      letterSpacing: "-0.03em",
-                      pointerEvents: "none",
-                      whiteSpace: "nowrap",
-                    }}
-                  >
-                    Pathoragy
-                  </div>
-                  <div
-                    className="relative z-10 flex flex-col justify-between"
-                    style={{ minHeight: 292 }}
-                  >
-                    <div className="flex items-start justify-between">
-                      <div
-                        className="w-11 h-11 flex items-center justify-center"
-                        style={{
-                          background:
-                            "linear-gradient(135deg, rgba(232,84,53,0.15), rgba(232,84,53,0.08))",
-                          border: "1px solid rgba(232,84,53,0.2)",
-                        }}
-                      >
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                          <path d="M10 2L18 10L10 18L2 10Z" stroke="#E85435" strokeWidth="1.4" strokeLinejoin="round"/>
-                          <path d="M10 5.5L14.5 10L10 14.5L5.5 10Z" fill="rgba(232,84,53,0.15)" stroke="#E85435" strokeWidth="1" strokeLinejoin="round"/>
-                        </svg>
-                      </div>
-                      <span
-                        className="text-xs tracking-[0.2em] uppercase px-3 py-1"
-                        style={{
-                          backgroundColor: "rgba(232,84,53,0.08)",
-                          color: "#E85435",
-                          border: "1px solid rgba(232,84,53,0.18)",
-                        }}
-                      >
-                        iOS Beta
-                      </span>
-                    </div>
-                    <div>
-                      <div
-                        style={{ width: 28, height: 1, backgroundColor: "#E85435", marginBottom: 16 }}
-                      />
-                      <h3
-                        style={{
-                          fontFamily: "var(--font-cormorant), Georgia, serif",
-                          fontSize: 38,
-                          fontWeight: 700,
-                          letterSpacing: "-0.02em",
-                          marginBottom: 12,
-                        }}
-                      >
-                        Pathoragy
-                      </h3>
-                      <p
-                        className="text-sm leading-relaxed mb-8"
-                        style={{ color: "rgba(42,38,32,0.55)" }}
-                      >
-                        A long-horizon life planning app for iOS. Turn wealth, knowledge, and interest goals into structured routes and evidence-backed tasks.
-                      </p>
-                      <span
-                        className="inline-flex items-center gap-2 text-sm font-medium"
-                        style={{ color: "#E85435" }}
-                      >
-                        Learn more{" "}
-                        <span className="transition-transform group-hover:translate-x-1.5">→</span>
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              </Link>
-            </div>
-          </div>
-        </section>
-
-        {/* ── Philosophy ── */}
-        <section id="philosophy" className="py-20 px-8" style={{ backgroundColor: "#F8F5F1" }}>
-          <div className="max-w-7xl mx-auto">
-            <div className="flex items-baseline gap-8 mb-16">
-              <span
-                style={{
-                  fontFamily: "var(--font-cormorant), Georgia, serif",
-                  fontSize: 80,
-                  fontStyle: "italic",
-                  color: "rgba(42,38,32,0.055)",
-                  lineHeight: 1,
-                  letterSpacing: "-0.03em",
-                }}
-              >
-                03
-              </span>
-              <h2
-                className="text-xs tracking-[0.3em] uppercase"
-                style={{ color: "rgba(42,38,32,0.35)" }}
-              >
-                Philosophy
-              </h2>
-            </div>
-
-            <div
-              className="grid grid-cols-1 md:grid-cols-3"
-              style={{ borderTop: "1px solid rgba(42,38,32,0.08)" }}
-            >
-              {[
-                {
-                  num: "I",
-                  title: "Anti-Entropy",
-                  desc: "Everything tends toward chaos. Truake products fight that — by building structure into how you decide, buy, and live.",
-                  accent: "#9DC870",
-                },
-                {
-                  num: "II",
-                  title: "Non-Repetition",
-                  desc: "In any scenario, every slot gets one brand. No overlaps, no redundancy. The Non-Repetition Principle forces genuine diversity.",
-                  accent: "#A8C4D8",
-                },
-                {
-                  num: "III",
-                  title: "One Person.",
-                  desc: "No team, no investors, no committees. Every decision is made by one person who uses every product they build.",
-                  accent: "#E8A0A8",
-                },
-              ].map((item, i) => (
-                <div
-                  key={item.title}
-                  className="py-10 truake-philosophy-item"
-                  style={{
-                    paddingLeft: i === 0 ? 0 : 40,
-                    paddingRight: i === 2 ? 0 : 40,
-                    borderLeft: i > 0 ? "1px solid rgba(42,38,32,0.08)" : "none",
-                  }}
-                >
-                  <div
-                    style={{
-                      fontFamily: "var(--font-cormorant), Georgia, serif",
-                      fontSize: 52,
-                      fontStyle: "italic",
-                      color: "rgba(42,38,32,0.06)",
-                      lineHeight: 1,
-                      marginBottom: 20,
-                      letterSpacing: "-0.02em",
-                    }}
-                  >
-                    {item.num}
-                  </div>
-                  <div
-                    style={{ width: 20, height: 2, backgroundColor: item.accent, marginBottom: 18 }}
-                  />
-                  <h3
-                    style={{
-                      fontFamily: "var(--font-cormorant), Georgia, serif",
-                      fontSize: 26,
-                      fontWeight: 600,
-                      color: "#2A2620",
-                      marginBottom: 14,
-                      letterSpacing: "-0.01em",
-                    }}
-                  >
-                    {item.title}
-                  </h3>
-                  <p className="text-sm leading-loose" style={{ color: "rgba(42,38,32,0.65)" }}>
-                    {item.desc}
+                    “The mech resets. The battery remembers.”
                   </p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
 
-        {/* ── About ── */}
-        <section id="about" className="py-20 px-8">
-          <div className="max-w-7xl mx-auto">
-            <div className="flex items-baseline gap-8 mb-16">
-              <span
+                  <p
+                    className="mt-5 text-[16px] sm:text-[17px] leading-[1.75] max-w-[52ch]"
+                    style={{ color: "rgba(34, 31, 27, 0.74)" }}
+                  >
+                    A top-down mech roguelite created by Rock Lam. Build a disposable workshop machine each expedition, carry one persistent battery across five industrial factions, and fight through a divided harbor city.
+                  </p>
+
+                  {/* Primary navigation actions */}
+                  <div className="mt-9 flex flex-wrap items-center gap-5 sm:gap-7">
+                    <Link
+                      href="/game"
+                      className="inline-flex items-center gap-3 px-7 py-4 text-xs font-semibold tracking-[0.16em] uppercase transition-opacity hover:opacity-85"
+                      style={{ backgroundColor: "#0B2149", color: "#F6F6F0" }}
+                    >
+                      Explore Truake Cube <ArrowRight size={15} aria-hidden />
+                    </Link>
+                    <Link
+                      href="/game/blog"
+                      className="inline-flex items-center gap-2 py-2 text-xs font-semibold tracking-[0.16em] uppercase transition-opacity hover:opacity-55"
+                      style={{
+                        color: "#221F1B",
+                        borderBottom: "1px solid rgba(34, 31, 27, 0.45)",
+                      }}
+                    >
+                      Development Log ({posts.length})
+                    </Link>
+                  </div>
+
+                  {/* Live Workshop Dispatch Feed Note */}
+                  {latestPost && (
+                    <div
+                      className="mt-14 pt-6 w-full max-w-[520px]"
+                      style={{ borderTop: "1px solid rgba(34, 31, 27, 0.14)" }}
+                    >
+                      <div className="flex items-center gap-3 mb-2">
+                        <span
+                          className="inline-block w-1.5 h-1.5"
+                          style={{ backgroundColor: "#C93B10" }}
+                          aria-hidden="true"
+                        />
+                        <span
+                          className="text-[11px] tracking-[0.15em] uppercase"
+                          style={{ fontFamily: "var(--font-home-mono), monospace", color: "rgba(34, 31, 27, 0.55)" }}
+                        >
+                          Latest Workshop Note &middot; {postDate(latestPost.date)} &middot; {latestPost.category}
+                        </span>
+                      </div>
+                      <Link
+                        href={`/game/blog/${latestPost.slug}`}
+                        className="group inline-flex items-baseline gap-2"
+                      >
+                        <span
+                          className="text-lg font-semibold tracking-[-0.01em] group-hover:underline"
+                          style={{ color: "#221F1B", textUnderlineOffset: "4px" }}
+                        >
+                          {latestPost.title}
+                        </span>
+                        <span
+                          className="text-xs transition-transform group-hover:translate-x-1"
+                          style={{ color: "#C93B10" }}
+                          aria-hidden="true"
+                        >
+                          →
+                        </span>
+                      </Link>
+                      <p
+                        className="mt-1 text-sm leading-relaxed line-clamp-2"
+                        style={{ color: "rgba(34, 31, 27, 0.58)" }}
+                      >
+                        {latestPost.description}
+                      </p>
+                    </div>
+                  )}
+                </div>
+
+                {/* Right Column: Mounted Theatrical Poster Showcase */}
+                <div className="lg:col-span-5">
+                  <HomePosterStage />
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* ── Act II: Intentional "Coming Soon" Architectural Whitespace ── */}
+          <section
+            id="slate"
+            className="py-28 sm:py-36 px-6 sm:px-10"
+            style={{ backgroundColor: "#F4F4EC", borderTop: "1px solid rgba(34, 31, 27, 0.1)" }}
+          >
+            <div className="max-w-6xl mx-auto">
+              <div
+                className="flex flex-wrap items-baseline justify-between gap-4 pt-4 pb-5 mb-16 sm:mb-24"
                 style={{
-                  fontFamily: "var(--font-cormorant), Georgia, serif",
-                  fontSize: 80,
-                  fontStyle: "italic",
-                  color: "rgba(42,38,32,0.06)",
-                  lineHeight: 1,
-                  letterSpacing: "-0.03em",
+                  borderTop: "3px double rgba(34, 31, 27, 0.8)",
+                  borderBottom: "1px solid rgba(34, 31, 27, 0.12)",
                 }}
               >
-                04
-              </span>
-              <h2
-                className="text-xs tracking-[0.3em] uppercase"
-                style={{ color: "#6B6560" }}
-              >
-                The Founder
-              </h2>
-            </div>
+                <h2
+                  className="text-xs font-semibold tracking-[0.24em] uppercase"
+                  style={{ fontFamily: "var(--font-home-mono), monospace", color: "#221F1B" }}
+                >
+                  Forthcoming Slate
+                </h2>
+                <span
+                  className="text-xs tracking-[0.16em] uppercase"
+                  style={{ fontFamily: "var(--font-home-mono), monospace", color: "rgba(34, 31, 27, 0.42)" }}
+                >
+                  Archive &amp; Unannounced Works
+                </span>
+              </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
-              <div className="lg:col-span-2">
+              {/* Generous open architectural grid with deliberate negative space */}
+              <div
+                className="grid grid-cols-1 md:grid-cols-3"
+                style={{ borderTop: "1px solid rgba(34, 31, 27, 0.12)", borderBottom: "1px solid rgba(34, 31, 27, 0.12)" }}
+              >
                 <div
+                  className="py-12 md:py-16 md:pr-10 flex flex-col justify-between min-h-[260px] sm:min-h-[300px]"
+                  style={{ borderBottom: "1px solid rgba(34, 31, 27, 0.08)" }}
+                >
+                  <span
+                    className="text-[11px] tracking-[0.18em] uppercase"
+                    style={{ fontFamily: "var(--font-home-mono), monospace", color: "rgba(34, 31, 27, 0.38)" }}
+                  >
+                    No. 02 &middot; Campaign
+                  </span>
+                  <div>
+                    <p
+                      style={{
+                        fontFamily: "var(--font-cormorant), Georgia, serif",
+                        fontSize: 28,
+                        fontStyle: "italic",
+                        color: "rgba(34, 31, 27, 0.72)",
+                        lineHeight: 1.2,
+                      }}
+                    >
+                      Weapon Sun &amp; Full Seven-Chapter Arc
+                    </p>
+                    <p
+                      className="mt-3 text-[11px] tracking-[0.2em] uppercase"
+                      style={{ fontFamily: "var(--font-home-mono), monospace", color: "rgba(34, 31, 27, 0.38)" }}
+                    >
+                      Coming Soon
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  className="py-12 md:py-16 md:px-10 flex flex-col justify-between min-h-[260px] sm:min-h-[300px]"
                   style={{
-                    fontFamily: "var(--font-cormorant), Georgia, serif",
-                    fontSize: 88,
-                    fontStyle: "italic",
-                    color: "rgba(168,196,216,0.45)",
-                    lineHeight: 1,
-                    letterSpacing: "-0.04em",
-                    fontWeight: 300,
+                    borderLeft: "1px solid rgba(34, 31, 27, 0.1)",
+                    borderBottom: "1px solid rgba(34, 31, 27, 0.08)",
                   }}
                 >
-                  RL
+                  <span
+                    className="text-[11px] tracking-[0.18em] uppercase"
+                    style={{ fontFamily: "var(--font-home-mono), monospace", color: "rgba(34, 31, 27, 0.38)" }}
+                  >
+                    No. 03 &middot; Audio &amp; Print
+                  </span>
+                  <div>
+                    <p
+                      style={{
+                        fontFamily: "var(--font-cormorant), Georgia, serif",
+                        fontSize: 28,
+                        fontStyle: "italic",
+                        color: "rgba(34, 31, 27, 0.72)",
+                        lineHeight: 1.2,
+                      }}
+                    >
+                      Original Soundtrack &amp; Art Book
+                    </p>
+                    <p
+                      className="mt-3 text-[11px] tracking-[0.2em] uppercase"
+                      style={{ fontFamily: "var(--font-home-mono), monospace", color: "rgba(34, 31, 27, 0.38)" }}
+                    >
+                      Coming Soon
+                    </p>
+                  </div>
                 </div>
+
+                {/* Intentional quiet blank reserve plate */}
                 <div
-                  style={{
-                    width: 1,
-                    height: 100,
-                    backgroundColor: "rgba(42,38,32,0.1)",
-                    marginTop: 16,
-                  }}
-                />
+                  className="py-12 md:py-16 md:pl-10 flex flex-col justify-between min-h-[260px] sm:min-h-[300px]"
+                  style={{ borderLeft: "1px solid rgba(34, 31, 27, 0.1)" }}
+                >
+                  <span
+                    className="text-[11px] tracking-[0.18em] uppercase"
+                    style={{ fontFamily: "var(--font-home-mono), monospace", color: "rgba(34, 31, 27, 0.28)" }}
+                  >
+                    No. 04 &middot; Unannounced
+                  </span>
+                  <div>
+                    <div
+                      style={{ width: 28, height: 1, backgroundColor: "rgba(34, 31, 27, 0.22)", marginBottom: 14 }}
+                    />
+                    <p
+                      className="text-[11px] tracking-[0.22em] uppercase"
+                      style={{ fontFamily: "var(--font-home-mono), monospace", color: "rgba(34, 31, 27, 0.34)" }}
+                    >
+                      In Quiet Preparation &middot; Coming Soon
+                    </p>
+                  </div>
+                </div>
               </div>
-              <div className="lg:col-span-8">
+            </div>
+          </section>
+
+          {/* ── Act III: Studio Colophon & Sister Publications ── */}
+          <section
+            id="studio"
+            className="py-20 sm:py-28 px-6 sm:px-10"
+            style={{ borderTop: "1px solid rgba(34, 31, 27, 0.1)" }}
+          >
+            <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+              <div className="lg:col-span-5">
+                <p
+                  className="text-[11px] tracking-[0.2em] uppercase mb-4"
+                  style={{ fontFamily: "var(--font-home-mono), monospace", color: "rgba(34, 31, 27, 0.48)" }}
+                >
+                  About the Studio
+                </p>
                 <h2
                   style={{
                     fontFamily: "var(--font-cormorant), Georgia, serif",
-                    fontSize: 48,
+                    fontSize: "clamp(30px, 3.2vw, 40px)",
                     fontWeight: 600,
-                    marginBottom: 28,
-                    letterSpacing: "-0.02em",
-                    color: "#2A2620",
+                    lineHeight: 1.15,
+                    color: "#221F1B",
                   }}
                 >
-                  Rock Lam
+                  Truake
                 </h2>
-                <p className="text-base leading-loose mb-5" style={{ color: "#6B6560" }}>
-                  Designer turned builder. Rock Lam started Truake as a creative studio with a belief: that a single person, armed with the right tools and philosophy, can build something that lasts.
-                </p>
-                <p className="text-base leading-loose mb-5" style={{ color: "#6B6560" }}>
-                  Today, Truake is a fully AI-operated one-person company. Rock uses AI for engineering, design, writing, and operations — not to replace human judgment, but to amplify it.
-                </p>
-                <p className="text-base leading-loose" style={{ color: "#6B6560" }}>
-                  The current focus: Diffr — a tool born from the Diff-Structism philosophy, which
-                  argues that{" "}
-                  <em>difference, not substance, is the fundamental fabric of reality</em> — and
-                  that how you shop reflects how you think.
+                <p
+                  className="mt-4 text-[15px] leading-[1.8] max-w-[44ch]"
+                  style={{ color: "rgba(34, 31, 27, 0.66)" }}
+                >
+                  An independent creative studio founded by Rock Lam—designing original worlds, software, and editorial systems with small-studio discipline.
                 </p>
               </div>
+
+              <div className="lg:col-span-7 lg:pl-12">
+                <p
+                  className="text-[11px] tracking-[0.2em] uppercase pb-3 mb-2"
+                  style={{
+                    fontFamily: "var(--font-home-mono), monospace",
+                    color: "rgba(34, 31, 27, 0.48)",
+                    borderBottom: "1px solid rgba(34, 31, 27, 0.14)",
+                  }}
+                >
+                  Published Software &amp; Guides
+                </p>
+                <div className="divide-y" style={{ borderColor: "rgba(34, 31, 27, 0.1)" }}>
+                  <Link
+                    href="/diffr"
+                    className="group py-5 flex items-baseline justify-between gap-6"
+                  >
+                    <div>
+                      <span className="text-base font-semibold" style={{ color: "#221F1B" }}>
+                        Diffr
+                      </span>
+                      <span className="ml-3 text-sm" style={{ color: "rgba(34, 31, 27, 0.56)" }}>
+                        Curated brand guides built on the Non-Repetition Principle
+                      </span>
+                    </div>
+                    <span
+                      className="inline-flex items-center gap-1 text-xs uppercase tracking-[0.14em] shrink-0 group-hover:translate-x-0.5 transition-transform"
+                      style={{ fontFamily: "var(--font-home-mono), monospace", color: "#1B8BF5" }}
+                    >
+                      Live <ArrowUpRight size={13} aria-hidden />
+                    </span>
+                  </Link>
+
+                  <Link
+                    href="/pathoragy"
+                    className="group py-5 flex items-baseline justify-between gap-6"
+                  >
+                    <div>
+                      <span className="text-base font-semibold" style={{ color: "#221F1B" }}>
+                        Pathoragy
+                      </span>
+                      <span className="ml-3 text-sm" style={{ color: "rgba(34, 31, 27, 0.56)" }}>
+                        Long-horizon life planning &amp; structured routes for iOS
+                      </span>
+                    </div>
+                    <span
+                      className="inline-flex items-center gap-1 text-xs uppercase tracking-[0.14em] shrink-0 group-hover:translate-x-0.5 transition-transform"
+                      style={{ fontFamily: "var(--font-home-mono), monospace", color: "#C93B10" }}
+                    >
+                      iOS Beta <ArrowUpRight size={13} aria-hidden />
+                    </span>
+                  </Link>
+                </div>
+              </div>
             </div>
-          </div>
-        </section>
-
-        {/* ── CTA ── */}
-        <section
-          id="story"
-          className="py-24 px-8 relative overflow-hidden"
-          style={{ backgroundColor: "#A8C4D8" }}
-        >
-          <div
-            aria-hidden="true"
-            className="hidden lg:block"
-            style={{
-              position: "absolute",
-              bottom: -60,
-              right: -40,
-              fontFamily: "var(--font-cormorant), Georgia, serif",
-              fontSize: 260,
-              fontStyle: "italic",
-              color: "rgba(42,38,32,0.055)",
-              lineHeight: 1,
-              pointerEvents: "none",
-              letterSpacing: "-0.04em",
-            }}
-          >
-            Diffr
-          </div>
-          <div className="max-w-7xl mx-auto relative z-10">
-            <div className="max-w-xl">
-              <div
-                style={{ width: 36, height: 1, backgroundColor: "#2A2620", marginBottom: 24 }}
-              />
-              <h2
-                style={{
-                  fontFamily: "var(--font-cormorant), Georgia, serif",
-                  fontSize: "clamp(40px, 5.5vw, 72px)",
-                  fontWeight: 600,
-                  lineHeight: 1.1,
-                  color: "#2A2620",
-                  marginBottom: 20,
-                  letterSpacing: "-0.025em",
-                  textWrap: "balance",
-                } as React.CSSProperties}
-              >
-                Stop drowning
-                <br />
-                <em>in options.</em>
-              </h2>
-              <p className="text-base mb-10" style={{ color: "rgba(42,38,32,0.58)" }}>
-                Try Diffr — the curated brand guide built on the Non-Repetition Principle.
-              </p>
-              <Link
-                href="/diffr"
-                className="inline-flex items-center gap-3 px-8 py-4 text-sm font-medium tracking-[0.12em] uppercase truake-cta-primary"
-                style={{ backgroundColor: "#2A2620", color: "#ECEDE0" }}
-              >
-                Discover Diffr →
-              </Link>
-            </div>
-          </div>
-        </section>
-
-        {/* ── Global styles ── */}
-        <style dangerouslySetInnerHTML={{ __html: `
-          /* ── Product card lift (replaces brightness filter) ── */
-          .truake-product-card {
-            transition: transform 300ms cubic-bezier(0.34,1.56,0.64,1),
-                        box-shadow 300ms ease;
-          }
-          .truake-product-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 20px 56px rgba(42,38,32,0.11);
-          }
-
-          /* ── Primary CTA button ── */
-          .truake-cta-primary {
-            transition: opacity 180ms ease,
-                        transform 200ms cubic-bezier(0.34,1.56,0.64,1);
-          }
-          .truake-cta-primary:hover  { opacity: 0.76; }
-          .truake-cta-primary:active {
-            transform: scale(0.96);
-            transition-duration: 70ms;
-          }
-          .truake-cta-primary:focus-visible {
-            outline: 2px solid rgba(42,38,32,0.45);
-            outline-offset: 3px;
-          }
-
-          /* ── Ghost CTA (underline link) ── */
-          .truake-cta-ghost {
-            transition: opacity 150ms ease;
-          }
-          .truake-cta-ghost:hover  { opacity: 0.45; }
-          .truake-cta-ghost:active { opacity: 0.25; }
-
-          /* ── Nav links ── */
-          .truake-nav-link {
-            transition: opacity 150ms ease;
-          }
-          .truake-nav-link:hover { opacity: 0.42; }
-
-          /* ── Philosophy item hover ── */
-          .truake-philosophy-item {
-            transition: transform 250ms cubic-bezier(0.34,1.56,0.64,1);
-          }
-          .truake-philosophy-item:hover { transform: translateY(-3px); }
-
-          /* ── Reduce motion ── */
-          @media (prefers-reduced-motion: reduce) {
-            .truake-product-card,
-            .truake-cta-primary,
-            .truake-cta-ghost,
-            .truake-nav-link,
-            .truake-philosophy-item {
-              transition: none !important;
-              transform: none !important;
-            }
-          }
-        ` }} />
+          </section>
+        </main>
 
         {/* ── Footer ── */}
-        <footer className="py-10 px-8" style={{ borderTop: "1px solid rgba(42,38,32,0.1)" }}>
-          <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
-            <Image
-              src="/truake-logo.png"
-              alt="Truake"
-              width={72}
-              height={28}
-              className="h-5 w-auto brightness-0 opacity-40"
-            />
-            <p
-              className="text-xs tracking-[0.08em]"
-              style={{ color: "rgba(42,38,32,0.35)" }}
-            >
-              © {new Date().getFullYear()} Truake. Built by Rock Lam.
-            </p>
+        <footer
+          className="py-10 px-6 sm:px-10"
+          style={{ borderTop: "1px solid rgba(34, 31, 27, 0.12)" }}
+        >
+          <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div className="flex items-center gap-4">
+              <Image
+                src="/truake-logo.png"
+                alt="Truake"
+                width={72}
+                height={28}
+                className="h-4.5 w-auto brightness-0 opacity-45"
+              />
+              <span
+                className="text-xs"
+                style={{ color: "rgba(34, 31, 27, 0.42)" }}
+              >
+                &copy; {new Date().getFullYear()} Truake &middot; Rock Lam
+              </span>
+            </div>
+
             <div
-              className="flex gap-8 text-xs tracking-[0.15em] uppercase"
-              style={{ color: "rgba(42,38,32,0.45)" }}
+              className="flex flex-wrap justify-center gap-x-7 gap-y-3 text-[11px] tracking-[0.16em] uppercase"
+              style={{ fontFamily: "var(--font-home-mono), monospace", color: "rgba(34, 31, 27, 0.52)" }}
             >
-              <Link href="/diffr" className="hover:opacity-100 transition-opacity">
+              <Link href="/game" className="hover:opacity-100 opacity-85 transition-opacity">
+                Truake Cube
+              </Link>
+              <Link href="/game/blog" className="hover:opacity-100 opacity-85 transition-opacity">
+                Game Blog
+              </Link>
+              <Link href="/diffr" className="hover:opacity-100 opacity-85 transition-opacity">
                 Diffr
               </Link>
-              <Link href="/diffr/start" className="hover:opacity-100 transition-opacity">
-                Starter Guides
+              <Link href="/diffr/blog" className="hover:opacity-100 opacity-85 transition-opacity">
+                Diffr Blog
               </Link>
-              <Link href="/diffr/blog" className="hover:opacity-100 transition-opacity">
-                Blog
-              </Link>
-              <a href="mailto:hello@truake.com" className="hover:opacity-100 transition-opacity">
+              <a href="https://x.com/truake" className="hover:opacity-100 opacity-85 transition-opacity">
+                X / @truake
+              </a>
+              <a href="mailto:hello@truake.com" className="hover:opacity-100 opacity-85 transition-opacity">
                 Contact
               </a>
             </div>
