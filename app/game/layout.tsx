@@ -49,6 +49,7 @@ export default function GameLayout({ children }: { children: React.ReactNode }) 
           </div>
           <div className={s.navLinks}>
             <Link href="/game">Game</Link>
+            <Link href="/truake_cube">World &amp; Lore</Link>
             <Link href="/game#posters" className={s.hideMobile}>Posters</Link>
             <Link href="/game/blog">Devlog</Link>
             <a href="/game/blog/rss.xml" className={s.rssNav} aria-label="Devlog RSS feed" title="RSS Feed">

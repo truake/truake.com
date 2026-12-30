@@ -118,6 +118,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 1,
     },
     {
+      url: "https://truake.com/truake_cube",
+      lastModified: new Date(gamePosts[0].date),
+      changeFrequency: "weekly",
+      priority: 0.92,
+    },
+    {
       url: "https://truake.com/game",
       lastModified: new Date(gamePosts[0].date),
       changeFrequency: "weekly",

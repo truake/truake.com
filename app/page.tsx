@@ -172,6 +172,16 @@ export default function Home() {
                       Explore Truake Cube <ArrowRight size={15} aria-hidden />
                     </Link>
                     <Link
+                      href="/truake_cube"
+                      className="inline-flex items-center gap-2 py-2 text-xs font-semibold tracking-[0.16em] uppercase transition-opacity hover:opacity-55"
+                      style={{
+                        color: "#221F1B",
+                        borderBottom: "1px solid rgba(34, 31, 27, 0.45)",
+                      }}
+                    >
+                      World &amp; Chronicle
+                    </Link>
+                    <Link
                       href="/game/blog"
                       className="inline-flex items-center gap-2 py-2 text-xs font-semibold tracking-[0.16em] uppercase transition-opacity hover:opacity-55"
                       style={{
