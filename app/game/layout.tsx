@@ -45,7 +45,9 @@ export default function GameLayout({ children }: { children: React.ReactNode }) 
               <Image src="/truake-logo-web.png" width={100} height={24} alt="Truake" />
             </Link>
             <span className={s.crumbSep} aria-hidden="true">/</span>
-            <Link href="/game" className={s.crumbTitle}>Cube</Link>
+            <Link href="/game" className={s.crumbLogo} aria-label="Truake Cube">
+              <Image src="/game/truake-cube-logo-black.png" width={2910} height={1106} alt="Truake Cube" priority />
+            </Link>
           </div>
           <div className={s.navLinks}>
             <Link href="/game">Game</Link>

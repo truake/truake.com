@@ -140,14 +140,15 @@
   font-size: 15px;
 }
 
-.crumbTitle {
-  font-family: var(--mono);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--petrol);
-  text-decoration: none;
+.crumbLogo {
+  display: inline-flex;
+  align-items: center;
+}
+
+.crumbLogo img {
+  height: 23px;
+  width: auto;
+  display: block;
 }
 
 .navLinks {

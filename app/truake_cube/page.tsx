@@ -159,7 +159,9 @@ export default function TruakeCubeMonographPage() {
               <Image src="/truake-logo-web.png" width={92} height={22} alt="Truake" />
             </Link>
             <span className={s.crumbSep} aria-hidden="true">/</span>
-            <Link href="/truake_cube" className={s.crumbTitle}>Truake Cube</Link>
+            <Link href="/truake_cube" className={s.crumbLogo} aria-label="Truake Cube">
+              <Image src="/game/truake-cube-logo-black.png" width={2910} height={1106} alt="Truake Cube" priority />
+            </Link>
           </div>
           <div className={s.navLinks}>
             <a href="#chronicle">Chronicle</a>
