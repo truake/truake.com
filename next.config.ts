@@ -24,6 +24,11 @@ const nextConfig: NextConfig = {
         destination: "https://truake.com/:path*",
         permanent: true,
       },
+      {
+        source: "/diffr/brands/red-wing-shoes",
+        destination: "/diffr/brands/red-wing",
+        permanent: true,
+      },
     ];
   },
   async headers() {

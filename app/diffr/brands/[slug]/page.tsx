@@ -626,8 +626,8 @@ export default async function BrandOriginDetailPage({
       />
       <BrandOriginTelemetry brandId={brand.id} brandSlug={brand.slug} status={overallStatus} />
 
-      <div style={{ maxWidth: 1040, margin: "0 auto", padding: "0 24px" }}>
-        <nav aria-label="Breadcrumb" style={{ fontSize: 13, color: ORIGIN_COLORS.t60, marginBottom: 20 }}>
+      <div style={{ maxWidth: 1160, margin: "0 auto", padding: "0 24px" }}>
+        <nav aria-label="Breadcrumb" style={{ fontSize: 13, color: ORIGIN_COLORS.t60, marginBottom: 18 }}>
           <Link href="/diffr" style={{ color: ORIGIN_COLORS.t60, textDecoration: "none" }}>
             Diffr
           </Link>
@@ -639,70 +639,162 @@ export default async function BrandOriginDetailPage({
           <span style={{ color: ORIGIN_COLORS.text, fontWeight: 600 }}>{brand.name}</span>
         </nav>
 
-        <header
+        {/* Hero Spotlight + At-a-Glance Verdict Strip */}
+        <section
           style={{
-            display: "flex",
-            gap: 20,
-            alignItems: "center",
-            flexWrap: "wrap",
-            marginBottom: 24,
+            background: "#FFFFFF",
+            border: `1px solid ${ORIGIN_COLORS.border}`,
+            borderRadius: 20,
+            padding: "24px 26px",
+            marginBottom: 28,
+            boxShadow: "0 2px 12px rgba(42,38,32,0.03)",
           }}
         >
-          {brand.supabase_logo_url && (
-            <div
-              style={{
-                width: 72,
-                height: 72,
-                borderRadius: 16,
-                background: "#FFFFFF",
-                border: `1px solid ${ORIGIN_COLORS.border}`,
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                padding: 10,
-                flexShrink: 0,
-              }}
-            >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={brand.supabase_logo_url}
-                alt={`${brand.name} logo`}
-                width={52}
-                height={52}
-                style={{ maxWidth: "100%", maxHeight: "100%", objectFit: "contain" }}
-              />
-            </div>
-          )}
-          <div style={{ flex: "1 1 320px" }}>
-            <div style={{ display: "flex", gap: 10, alignItems: "center", flexWrap: "wrap", marginBottom: 8 }}>
-              <StatusBadge status={overallStatus} />
-              <ConfidencePill confidence={audit?.confidence ?? "unknown"} />
-              {brand.diffr_primary_category && industrySlug && (
-                <Link
-                  href={`/diffr/brand-origin/industries/${industrySlug}`}
-                  style={{ fontSize: 12, fontFamily: "var(--font-mono), monospace", color: ORIGIN_COLORS.blue }}
-                >
-                  · {brand.diffr_primary_category}
-                </Link>
-              )}
-            </div>
-            <h1
-              style={{
-                fontFamily: "var(--font-display), serif",
-                fontSize: "clamp(28px, 4.5vw, 44px)",
-                lineHeight: 1.14,
-                margin: 0,
-              }}
-            >
-              {brand.name} — Brand Origin & History
-            </h1>
-            {brand.canonical_entity_name && (
-              <div style={{ fontSize: 13.5, color: ORIGIN_COLORS.t60, marginTop: 4 }}>
-                Canonical legal entity: <strong>{brand.canonical_entity_name}</strong>
+          <header
+            style={{
+              display: "flex",
+              gap: 20,
+              alignItems: "center",
+              flexWrap: "wrap",
+              marginBottom: 20,
+            }}
+          >
+            {brand.supabase_logo_url && (
+              <div
+                style={{
+                  width: 84,
+                  height: 84,
+                  borderRadius: 18,
+                  background: ORIGIN_COLORS.card,
+                  border: `1px solid ${ORIGIN_COLORS.border}`,
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  padding: 12,
+                  flexShrink: 0,
+                }}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={brand.supabase_logo_url}
+                  alt={`${brand.name} logo`}
+                  width={60}
+                  height={60}
+                  style={{ maxWidth: "100%", maxHeight: "100%", objectFit: "contain" }}
+                />
               </div>
             )}
+            <div style={{ flex: "1 1 320px" }}>
+              <div style={{ display: "flex", gap: 10, alignItems: "center", flexWrap: "wrap", marginBottom: 8 }}>
+                <StatusBadge status={overallStatus} />
+                <ConfidencePill confidence={audit?.confidence ?? "unknown"} />
+                {brand.diffr_primary_category && industrySlug && (
+                  <Link
+                    href={`/diffr/brand-origin/industries/${industrySlug}`}
+                    style={{ fontSize: 12, fontFamily: "var(--font-mono), monospace", color: ORIGIN_COLORS.blue }}
+                  >
+                    · {brand.diffr_primary_category}
+                  </Link>
+                )}
+              </div>
+              <h1
+                style={{
+                  fontFamily: "var(--font-display), serif",
+                  fontSize: "clamp(28px, 4vw, 42px)",
+                  lineHeight: 1.12,
+                  margin: 0,
+                }}
+              >
+                {brand.name} — Brand Origin & History
+              </h1>
+              {brand.canonical_entity_name && (
+                <div style={{ fontSize: 13.5, color: ORIGIN_COLORS.t60, marginTop: 6 }}>
+                  Canonical legal entity: <strong>{brand.canonical_entity_name}</strong>
+                </div>
+              )}
+            </div>
+          </header>
+
+          {/* At-a-Glance Verdict Strip */}
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3" style={{ marginBottom: audit?.public_summary ? 18 : 0 }}>
+            <div
+              style={{
+                background: ORIGIN_COLORS.card,
+                border: `1px solid ${ORIGIN_COLORS.border}`,
+                borderRadius: 12,
+                padding: "12px 14px",
+              }}
+            >
+              <div style={{ fontSize: 11, fontFamily: "var(--font-mono), monospace", textTransform: "uppercase", color: ORIGIN_COLORS.t60, marginBottom: 4 }}>
+                Founding Origin
+              </div>
+              <div style={{ fontSize: 15, fontWeight: 700, color: ORIGIN_COLORS.text }}>
+                {foundedLocationDisplay}
+              </div>
+              {yearFieldVerified && brand.founded_year && (
+                <div style={{ fontSize: 12, color: ORIGIN_COLORS.t60, marginTop: 2 }}>
+                  Est. {brand.founded_year}
+                </div>
+              )}
+            </div>
+
+            <div
+              style={{
+                background: ORIGIN_COLORS.card,
+                border: `1px solid ${ORIGIN_COLORS.border}`,
+                borderRadius: 12,
+                padding: "12px 14px",
+              }}
+            >
+              <div style={{ fontSize: 11, fontFamily: "var(--font-mono), monospace", textTransform: "uppercase", color: ORIGIN_COLORS.t60, marginBottom: 4 }}>
+                Ultimate Control
+              </div>
+              <div style={{ fontSize: 15, fontWeight: 700, color: ORIGIN_COLORS.text }}>
+                {ultimateControlDisplay}
+              </div>
+              {currentOwnerDisplay && currentOwnerDisplay !== ultimateControlDisplay && (
+                <div style={{ fontSize: 12, color: ORIGIN_COLORS.t60, marginTop: 2 }}>
+                  Owner: {currentOwnerDisplay}
+                </div>
+              )}
+            </div>
+
+            <div
+              style={{
+                background: ORIGIN_COLORS.card,
+                border: `1px solid ${ORIGIN_COLORS.border}`,
+                borderRadius: 12,
+                padding: "12px 14px",
+              }}
+            >
+              <div style={{ fontSize: 11, fontFamily: "var(--font-mono), monospace", textTransform: "uppercase", color: ORIGIN_COLORS.t60, marginBottom: 4 }}>
+                Editorial Audit
+              </div>
+              <div style={{ fontSize: 15, fontWeight: 700, color: ORIGIN_COLORS.text }}>
+                {overallStatus}
+              </div>
+              <div style={{ fontSize: 12, fontFamily: "var(--font-mono), monospace", color: ORIGIN_COLORS.t60, marginTop: 2 }}>
+                {audit?.reviewed_at ? `Reviewed ${new Date(audit.reviewed_at).toISOString().slice(0, 10)}` : "Pending review"}
+              </div>
+            </div>
           </div>
-        </header>
+
+          {audit?.public_summary && (
+            <div
+              style={{
+                background: ORIGIN_COLORS.bg,
+                borderLeft: `4px solid ${ORIGIN_COLORS.blue}`,
+                borderRadius: 10,
+                padding: "14px 18px",
+                fontSize: 15,
+                lineHeight: 1.6,
+                color: ORIGIN_COLORS.t80,
+              }}
+            >
+              {audit.public_summary}
+            </div>
+          )}
+        </section>
 
         {/* Entity Disambiguation Notice (e.g. Volvo Cars vs Volvo Group) */}
         {brand.disambiguation_note && (
@@ -712,7 +804,7 @@ export default async function BrandOriginDetailPage({
               border: "1px solid rgba(124,77,6,0.25)",
               borderRadius: 12,
               padding: "14px 18px",
-              marginBottom: 22,
+              marginBottom: 24,
               fontSize: 14,
               lineHeight: 1.55,
               color: ORIGIN_COLORS.amberText,
@@ -738,619 +830,607 @@ export default async function BrandOriginDetailPage({
           </div>
         )}
 
-        {audit?.public_summary && (
-          <div
-            style={{
-              background: "#FFFFFF",
-              borderLeft: `4px solid ${ORIGIN_COLORS.blue}`,
-              borderTop: `1px solid ${ORIGIN_COLORS.border}`,
-              borderRight: `1px solid ${ORIGIN_COLORS.border}`,
-              borderBottom: `1px solid ${ORIGIN_COLORS.border}`,
-              borderRadius: 12,
-              padding: "16px 20px",
-              marginBottom: 28,
-              fontSize: 15.5,
-              lineHeight: 1.6,
-              color: ORIGIN_COLORS.t80,
-            }}
-          >
-            {audit.public_summary}
-          </div>
-        )}
-
-        {/* Above-the-fold Brand Origin Facts Card */}
-        <section
-          aria-labelledby="origin-facts-heading"
-          style={{
-            background: "#FFFFFF",
-            border: `1px solid ${ORIGIN_COLORS.border}`,
-            borderRadius: 18,
-            padding: 24,
-            marginBottom: 40,
-          }}
-        >
-          <div
-            style={{
-              display: "flex",
-              justifyContent: "space-between",
-              alignItems: "baseline",
-              flexWrap: "wrap",
-              gap: 12,
-              marginBottom: 16,
-              paddingBottom: 12,
-              borderBottom: `1px solid ${ORIGIN_COLORS.border}`,
-            }}
-          >
-            <h2
-              id="origin-facts-heading"
-              style={{ fontFamily: "var(--font-display), serif", fontSize: 24, margin: 0 }}
-            >
-              Brand Origin Facts
-            </h2>
-            <div style={{ fontSize: 12.5, fontFamily: "var(--font-mono), monospace", color: ORIGIN_COLORS.t60 }}>
-              Verification status: <strong>{overallStatus}</strong> · Last reviewed:{" "}
-              <strong>
-                {audit?.reviewed_at ? new Date(audit.reviewed_at).toISOString().slice(0, 10) : "Not yet reviewed"}
-              </strong>
-            </div>
-          </div>
-
-          <dl style={{ margin: 0, display: "grid", gap: 0 }}>
-            {factsRows.map((row) => (
-              <div
-                key={row.label}
-                style={{
-                  display: "grid",
-                  gridTemplateColumns: "minmax(210px, 260px) 1fr",
-                  gap: 16,
-                  padding: "14px 0",
-                  borderBottom: `1px solid ${ORIGIN_COLORS.border}`,
-                }}
-              >
-                <dt style={{ fontWeight: 700, fontSize: 14, color: ORIGIN_COLORS.t80 }}>{row.label}</dt>
-                <dd style={{ margin: 0, fontSize: 15, color: ORIGIN_COLORS.text }}>
-                  <div>{row.value}</div>
-                  <EvidenceDrawer
-                    brandSlug={brand.slug}
-                    sources={row.sources}
-                    assertions={row.assertions}
-                  />
-                </dd>
-              </div>
-            ))}
-
-            <div
-              style={{
-                display: "grid",
-                gridTemplateColumns: "minmax(210px, 260px) 1fr",
-                gap: 16,
-                padding: "14px 0",
-                borderBottom: `1px solid ${ORIGIN_COLORS.border}`,
-              }}
-            >
-              <dt style={{ fontWeight: 700, fontSize: 14, color: ORIGIN_COLORS.t80 }}>Verification status</dt>
-              <dd style={{ margin: 0, display: "flex", gap: 10, alignItems: "center", flexWrap: "wrap" }}>
-                <StatusBadge status={overallStatus} />
-                <ConfidencePill confidence={audit?.confidence ?? "unknown"} />
-                <Link
-                  href="/diffr/brand-origin/methodology"
-                  style={{ fontSize: 13, color: ORIGIN_COLORS.blue, textDecoration: "underline" }}
-                >
-                  Brand Heritage Verification Standards
-                </Link>
-              </dd>
-            </div>
-
-            <div
-              style={{
-                display: "grid",
-                gridTemplateColumns: "minmax(210px, 260px) 1fr",
-                gap: 16,
-                paddingTop: 14,
-              }}
-            >
-              <dt style={{ fontWeight: 700, fontSize: 14, color: ORIGIN_COLORS.t80 }}>Last reviewed</dt>
-              <dd style={{ margin: 0, fontSize: 14, fontFamily: "var(--font-mono), monospace", color: ORIGIN_COLORS.t80 }}>
-                {audit?.reviewed_at
-                  ? new Date(audit.reviewed_at).toISOString().slice(0, 10)
-                  : "Not yet reviewed by editorial desk"}
-                {audit?.next_review_at
-                  ? ` · Next scheduled check: ${new Date(audit.next_review_at).toISOString().slice(0, 10)}`
-                  : ""}
-              </dd>
-            </div>
-          </dl>
-        </section>
-
-        {/* Search Intent H2 #1: Where is [Brand] from? */}
-        <section style={{ marginBottom: 36 }}>
-          <h2 style={{ fontFamily: "var(--font-display), serif", fontSize: 26, margin: "0 0 12px" }}>
-            Where is {brand.name} from?
-          </h2>
-          <div
-            style={{
-              background: ORIGIN_COLORS.card,
-              border: `1px solid ${ORIGIN_COLORS.border}`,
-              borderRadius: 16,
-              padding: 22,
-              fontSize: 15,
-              lineHeight: 1.65,
-              color: ORIGIN_COLORS.t80,
-            }}
-          >
-            {brand.origin_country_code ? (
-              <p style={{ margin: 0 }}>
-                <strong>{brand.name}</strong> was founded in <strong>{foundedLocationDisplay}</strong>
-                {brand.founded_date
-                  ? ` on ${brand.founded_date}`
-                  : yearFieldVerified && brand.founded_year
-                    ? ` in ${brand.founded_year}`
-                    : ""}
-                . In the Diffr Brand Origin Database, founding origin reflects where the marque was historically
-                established—independent of later corporate acquisitions, stock-exchange listings, trademark filings, or
-                SKU manufacturing locations.
-              </p>
-            ) : (
-              <p style={{ margin: 0 }}>
-                Diffr has not yet verified primary incorporation or archival records establishing where {brand.name} was
-                originally founded. Until primary evidence is reviewed, founding origin remains{" "}
-                <strong>Unknown / Not yet verified</strong>.
-              </p>
-            )}
-          </div>
-        </section>
-
-        {/* Search Intent H2 #2: Is [Brand] a [Country] brand? (Rendered when country context exists) */}
-        {comparisonCountryName && (
-          <section style={{ marginBottom: 36 }}>
-            <h2 style={{ fontFamily: "var(--font-display), serif", fontSize: 26, margin: "0 0 12px" }}>
-              Is {brand.name} a {comparisonCountryName} brand?
-            </h2>
-            <div
+        {/* Two-Column Focused Layout: Main Narrative (Left) + Sticky Facts & Links Sidebar (Right) */}
+        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1.65fr)_minmax(320px,1fr)] gap-7 items-start">
+          {/* LEFT COLUMN: Primary Narrative, Ownership, Manufacturing & Scenes */}
+          <div style={{ display: "grid", gap: 28, minWidth: 0 }}>
+            {/* Primary Verdict: Origin & Country Comparison */}
+            <section
               style={{
                 background: "#FFFFFF",
                 border: `1px solid ${ORIGIN_COLORS.border}`,
-                borderRadius: 16,
-                padding: 22,
-                fontSize: 15,
-                lineHeight: 1.65,
-                color: ORIGIN_COLORS.t80,
+                borderRadius: 18,
+                padding: 24,
+                display: "grid",
+                gap: 20,
               }}
             >
-              {originCountryName && primaryControlCountryName && originCountryName !== primaryControlCountryName ? (
-                <p style={{ margin: 0 }}>
-                  It depends on whether you mean <strong>founding heritage</strong> or{" "}
-                  <strong>current corporate control</strong>: {brand.name} was historically founded in{" "}
-                  <strong>{foundedLocationDisplay}</strong>, whereas current ultimate corporate control traces to{" "}
-                  <strong>{ultimateControlDisplay}</strong>. Under Diffr’s methodology, cross-border acquisition updates
-                  ownership history without altering historical founding origin.
-                </p>
-              ) : (
-                <p style={{ margin: 0 }}>
-                  Based on verified founding records, {brand.name} originated in{" "}
-                  <strong>{foundedLocationDisplay}</strong>. Individual product lines may be manufactured across multiple
-                  countries, and trademarks may be registered internationally without changing founding origin.
-                </p>
+              <div>
+                <h2 style={{ fontFamily: "var(--font-display), serif", fontSize: 24, margin: "0 0 10px" }}>
+                  Where is {brand.name} from?
+                </h2>
+                {brand.origin_country_code ? (
+                  <p style={{ margin: 0, fontSize: 15, lineHeight: 1.65, color: ORIGIN_COLORS.t80 }}>
+                    <strong>{brand.name}</strong> was founded in <strong>{foundedLocationDisplay}</strong>
+                    {brand.founded_date
+                      ? ` on ${brand.founded_date}`
+                      : yearFieldVerified && brand.founded_year
+                        ? ` in ${brand.founded_year}`
+                        : ""}
+                    . In the Diffr Brand Origin Database, founding origin reflects where the marque was historically
+                    established—independent of later corporate acquisitions, stock-exchange listings, trademark filings, or
+                    SKU manufacturing locations.
+                  </p>
+                ) : (
+                  <p style={{ margin: 0, fontSize: 15, lineHeight: 1.65, color: ORIGIN_COLORS.t80 }}>
+                    Diffr has not yet verified primary incorporation or archival records establishing where {brand.name} was
+                    originally founded. Until primary evidence is reviewed, founding origin remains{" "}
+                    <strong>Unknown / Not yet verified</strong>.
+                  </p>
+                )}
+              </div>
+
+              {comparisonCountryName && (
+                <div style={{ paddingTop: 18, borderTop: `1px solid ${ORIGIN_COLORS.border}` }}>
+                  <h2 style={{ fontFamily: "var(--font-display), serif", fontSize: 21, margin: "0 0 8px" }}>
+                    Is {brand.name} a {comparisonCountryName} brand?
+                  </h2>
+                  {originCountryName && primaryControlCountryName && originCountryName !== primaryControlCountryName ? (
+                    <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.65, color: ORIGIN_COLORS.t80 }}>
+                      It depends on whether you mean <strong>founding heritage</strong> or{" "}
+                      <strong>current corporate control</strong>: {brand.name} was historically founded in{" "}
+                      <strong>{foundedLocationDisplay}</strong>, whereas current ultimate corporate control traces to{" "}
+                      <strong>{ultimateControlDisplay}</strong>. Under Diffr’s methodology, cross-border acquisition updates
+                      ownership history without altering historical founding origin.
+                    </p>
+                  ) : (
+                    <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.65, color: ORIGIN_COLORS.t80 }}>
+                      Based on verified founding records, {brand.name} originated in{" "}
+                      <strong>{foundedLocationDisplay}</strong>. Individual product lines may be manufactured across multiple
+                      countries, and trademarks may be registered internationally without changing founding origin.
+                    </p>
+                  )}
+                </div>
               )}
-            </div>
-          </section>
-        )}
+            </section>
 
-        {/* Search Intent H2 #3: Who founded [Brand]? */}
-        <section style={{ marginBottom: 36 }}>
-          <h2 style={{ fontFamily: "var(--font-display), serif", fontSize: 26, margin: "0 0 12px" }}>
-            Who founded {brand.name}?
-          </h2>
-          <div
-            style={{
-              background: ORIGIN_COLORS.card,
-              border: `1px solid ${ORIGIN_COLORS.border}`,
-              borderRadius: 16,
-              padding: 20,
-              fontSize: 15,
-              lineHeight: 1.6,
-              color: ORIGIN_COLORS.t80,
-            }}
-          >
-            {founders.length > 0 ? (
-              <p style={{ margin: 0 }}>
-                Verified primary sources credit <strong>{foundersDisplay}</strong> with founding {brand.name}
-                {yearFieldVerified && brand.founded_year ? ` (${brand.founded_year})` : ""}. Note that later trademark
-                applicants or regional distributors are recorded separately and are not treated as historical founders.
-              </p>
-            ) : (
-              <p style={{ margin: 0 }}>
-                Founder records for {brand.name} are currently marked <strong>Unknown / Not yet verified</strong> pending
-                corroboration in primary incorporation or contemporaneous archival documents.
-              </p>
-            )}
-          </div>
-        </section>
-
-        {/* Search Intent H2 #4: Who owns [Brand]? */}
-        <section style={{ marginBottom: 38 }}>
-          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", flexWrap: "wrap", gap: 8, marginBottom: 12 }}>
-            <h2 style={{ fontFamily: "var(--font-display), serif", fontSize: 26, margin: 0 }}>
-              Who owns {brand.name}? Corporate ownership & timeline
-            </h2>
-            <Link href="/diffr/brand-origin/ownership-changes" style={{ fontSize: 13.5, color: ORIGIN_COLORS.blue, fontWeight: 600 }}>
-              Browse Brand Ownership Database →
-            </Link>
-          </div>
-          {ownership.length === 0 ? (
-            <div
-              style={{
-                background: ORIGIN_COLORS.card,
-                border: `1px solid ${ORIGIN_COLORS.border}`,
-                borderRadius: 16,
-                padding: 20,
-                fontSize: 14.5,
-                color: ORIGIN_COLORS.t60,
-              }}
-            >
-              No verified legal-entity ownership timeline has been attached to {brand.name} yet.
-            </div>
-          ) : (
-            <div style={{ display: "grid", gap: 12 }}>
-              {ownership.map((o) => {
-                const src = o.source_id ? evidenceMap.get(o.source_id) : null;
-                return (
-                  <div
-                    key={o.id}
-                    style={{
-                      background: "#FFFFFF",
-                      border: `1px solid ${ORIGIN_COLORS.border}`,
-                      borderRadius: 14,
-                      padding: 18,
-                      display: "grid",
-                      gap: 6,
-                    }}
-                  >
-                    <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 8 }}>
-                      <strong>
-                        {o.legal_entity_name}
-                        {o.registration_country ? ` (${formatCountryCode(o.registration_country)})` : ""}
-                      </strong>
-                      <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: 12, color: ORIGIN_COLORS.t60 }}>
-                        {o.valid_from ?? "Historical"} → {o.is_current ? "Present" : o.valid_to ?? "Historical"}
-                      </span>
-                    </div>
-                    {(o.ultimate_parent_name || o.ultimate_control_country) && (
-                      <div style={{ fontSize: 14, color: ORIGIN_COLORS.t80 }}>
-                        Ultimate parent / control:{" "}
-                        <strong>{o.ultimate_parent_name ?? "Disclosed parent"}</strong>
-                        {o.ultimate_control_country
-                          ? ` · ${formatCountryCode(o.ultimate_control_country)}`
-                          : ""}
-                        {o.ownership_share != null ? ` (${o.ownership_share}% share)` : ""}
-                      </div>
-                    )}
-                    {o.acquisition_event_summary && (
-                      <div style={{ fontSize: 13.5, color: ORIGIN_COLORS.t60 }}>{o.acquisition_event_summary}</div>
-                    )}
-                    {src?.url && (
-                      <div style={{ fontSize: 13 }}>
-                        Official Filing / Source:{" "}
-                        <TrackedSourceLink href={src.url} brandSlug={brand.slug} sourceId={src.id}>
-                          {src.publisher} — {src.title}
-                        </TrackedSourceLink>
-                      </div>
-                    )}
-                  </div>
-                );
-              })}
-            </div>
-          )}
-        </section>
-
-        {/* Search Intent H2 #5: Where are [Brand] products made? */}
-        <section style={{ marginBottom: 38 }}>
-          <h2 style={{ fontFamily: "var(--font-display), serif", fontSize: 26, margin: "0 0 12px" }}>
-            Where are {brand.name} products made?
-          </h2>
-          <p style={{ margin: "0 0 14px", fontSize: 14, color: ORIGIN_COLORS.t60 }}>
-            Manufacturing origin is recorded at the individual product line or batch level rather than assumed across an entire brand catalog.
-          </p>
-          {manufacturing.length === 0 ? (
-            <div
-              style={{
-                background: ORIGIN_COLORS.card,
-                border: `1px solid ${ORIGIN_COLORS.border}`,
-                borderRadius: 16,
-                padding: 20,
-                fontSize: 14.5,
-                color: ORIGIN_COLORS.t60,
-              }}
-            >
-              No SKU-specific manufacturing disclosures are currently recorded for {brand.name}. Check individual product packaging or customs declarations for batch-specific origin.
-            </div>
-          ) : (
-            <div style={{ display: "grid", gap: 10 }}>
-              {manufacturing.map((m) => {
-                const src = m.source_id ? evidenceMap.get(m.source_id) : null;
-                return (
-                  <div
-                    key={m.id}
-                    style={{
-                      background: "#FFFFFF",
-                      border: `1px solid ${ORIGIN_COLORS.border}`,
-                      borderRadius: 12,
-                      padding: "14px 18px",
-                      display: "flex",
-                      justifyContent: "space-between",
-                      flexWrap: "wrap",
-                      gap: 10,
-                      fontSize: 14,
-                    }}
-                  >
-                    <div>
-                      <strong>{m.product_line_name || m.sku_or_batch_label || `Product Line #${m.product_line_id}`}</strong>
-                      {m.sku_or_batch_label && m.product_line_name ? ` (${m.sku_or_batch_label})` : ""} —{" "}
-                      <span>Manufactured in {formatCountryCode(m.country_code)}</span>
-                      {m.factory_name ? ` · ${m.factory_name}` : ""}
-                    </div>
-                    <div style={{ fontSize: 12.5, color: ORIGIN_COLORS.t60 }}>
-                      {src?.url ? (
-                        <TrackedSourceLink href={src.url} brandSlug={brand.slug} sourceId={src.id}>
-                          {src.publisher}
-                        </TrackedSourceLink>
-                      ) : (
-                        src?.publisher || ""
-                      )}
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          )}
-        </section>
-
-        {/* Trademark Registrations vs Origin */}
-        <section style={{ marginBottom: 38 }}>
-          <h2 style={{ fontFamily: "var(--font-display), serif", fontSize: 26, margin: "0 0 12px" }}>
-            Trademark registrations vs. brand origin for {brand.name}
-          </h2>
-          <p style={{ margin: "0 0 14px", fontSize: 14, color: ORIGIN_COLORS.t60 }}>
-            Trademarks are territorial rights. A trademark registration or applicant entity in a given country does
-            not by itself prove the brand was founded there.
-          </p>
-          {trademarks.length === 0 ? (
-            <div
-              style={{
-                background: ORIGIN_COLORS.card,
-                border: `1px solid ${ORIGIN_COLORS.border}`,
-                borderRadius: 16,
-                padding: 20,
-                fontSize: 14.5,
-                color: ORIGIN_COLORS.t60,
-              }}
-            >
-              No specific trademark registration records have been linked for {brand.name} yet.
-            </div>
-          ) : (
-            <div style={{ overflowX: "auto", background: "#FFFFFF", borderRadius: 14, border: `1px solid ${ORIGIN_COLORS.border}` }}>
-              <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 13.5, textAlign: "left" }}>
-                <thead>
-                  <tr style={{ borderBottom: `1px solid ${ORIGIN_COLORS.border}`, background: ORIGIN_COLORS.card }}>
-                    <th style={{ padding: "12px 14px" }}>Jurisdiction</th>
-                    <th style={{ padding: "12px 14px" }}>Reg. No.</th>
-                    <th style={{ padding: "12px 14px" }}>Applicant / Holder</th>
-                    <th style={{ padding: "12px 14px" }}>Filing / Reg. Date</th>
-                    <th style={{ padding: "12px 14px" }}>Status</th>
-                    <th style={{ padding: "12px 14px" }}>Registry Source</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {trademarks.map((tm) => {
-                    const src = tm.source_id ? evidenceMap.get(tm.source_id) : null;
-                    return (
-                      <tr key={tm.id} style={{ borderBottom: `1px solid ${ORIGIN_COLORS.border}` }}>
-                        <td style={{ padding: "12px 14px", fontWeight: 600 }}>{tm.jurisdiction}</td>
-                        <td style={{ padding: "12px 14px", fontFamily: "var(--font-mono), monospace" }}>
-                          {tm.registration_no}
-                        </td>
-                        <td style={{ padding: "12px 14px" }}>
-                          {[tm.applicant_name, tm.holder_name && tm.holder_name !== tm.applicant_name ? `→ ${tm.holder_name}` : null]
-                            .filter(Boolean)
-                            .join(" ") || "—"}
-                        </td>
-                        <td style={{ padding: "12px 14px", fontFamily: "var(--font-mono), monospace" }}>
-                          {tm.filing_date || tm.registration_date || "—"}
-                        </td>
-                        <td style={{ padding: "12px 14px" }}>{tm.status || "—"}</td>
-                        <td style={{ padding: "12px 14px" }}>
-                          {src?.url ? (
-                            <TrackedSourceLink href={src.url} brandSlug={brand.slug} sourceId={src.id}>
-                              {src.publisher}
-                            </TrackedSourceLink>
-                          ) : (
-                            src?.publisher || "—"
-                          )}
-                        </td>
-                      </tr>
-                    );
-                  })}
-                </tbody>
-              </table>
-            </div>
-          )}
-        </section>
-
-        {/* Explicit Separation: Brand Self-Statements vs Legacy Claims vs Public Corrections */}
-        {(brandClaimsSelf.length > 0 || legacyClaims.length > 0 || changes.length > 0) && (
-          <section style={{ marginBottom: 38 }}>
-            <h2 style={{ fontFamily: "var(--font-display), serif", fontSize: 26, margin: "0 0 12px" }}>
-              Brand self-statements, historical claims & public corrections
-            </h2>
-
-            {brandClaimsSelf.length > 0 && (
-              <div
+            {/* Promoted: Related Diffr Scenes featuring this brand */}
+            {relatedScenes.length > 0 && (
+              <section
                 style={{
                   background: "#FFFFFF",
                   border: `1px solid ${ORIGIN_COLORS.border}`,
-                  borderRadius: 16,
-                  padding: 20,
-                  marginBottom: 14,
+                  borderRadius: 18,
+                  padding: 24,
                 }}
               >
-                <div style={{ fontSize: 13, fontWeight: 700, marginBottom: 8, color: ORIGIN_COLORS.amberText }}>
-                  Brand Self-Statements & Marketing Claims (recorded as claims, distinct from verified facts)
+                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 8, marginBottom: 14 }}>
+                  <h2 style={{ fontFamily: "var(--font-display), serif", fontSize: 22, margin: 0 }}>
+                    Featured in Diffr Scenes
+                  </h2>
+                  <span style={{ fontSize: 12, fontFamily: "var(--font-mono), monospace", color: ORIGIN_COLORS.t60 }}>
+                    {relatedScenes.length} curated scene{relatedScenes.length === 1 ? "" : "s"}
+                  </span>
                 </div>
-                <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8, fontSize: 14, color: ORIGIN_COLORS.t80 }}>
-                  {brandClaimsSelf.map((c) => {
-                    const src = c.source_id ? evidenceMap.get(c.source_id) : null;
-                    return (
-                      <li key={c.id}>
-                        <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: 12, color: ORIGIN_COLORS.t60 }}>
-                          [{c.claim_type} · claimed by {c.claimed_by}]
-                        </span>{" "}
-                        {c.claim_text}
-                        {c.supersession_reason && (
-                          <span style={{ fontSize: 12.5, color: ORIGIN_COLORS.disputeText }}>
-                            {" "}
-                            (Note: {c.supersession_reason})
-                          </span>
-                        )}
-                        {src?.url && (
-                          <>
-                            {" "}
-                            (
-                            <TrackedSourceLink href={src.url} brandSlug={brand.slug} sourceId={src.id}>
-                              claim source
-                            </TrackedSourceLink>
-                            )
-                          </>
-                        )}
-                      </li>
-                    );
-                  })}
-                </ul>
-              </div>
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(220px, 1fr))", gap: 12 }}>
+                  {relatedScenes.map((sc) => (
+                    <Link
+                      key={sc.presetId}
+                      href={`/diffr/start/${sc.slug}`}
+                      style={{
+                        background: ORIGIN_COLORS.card,
+                        border: `1px solid ${ORIGIN_COLORS.border}`,
+                        borderRadius: 12,
+                        padding: 15,
+                        textDecoration: "none",
+                        color: ORIGIN_COLORS.text,
+                        display: "grid",
+                        gap: 4,
+                      }}
+                    >
+                      <strong style={{ fontSize: 15 }}>{sc.name}</strong>
+                      {sc.description && (
+                        <span style={{ fontSize: 13, color: ORIGIN_COLORS.t60, lineHeight: 1.45 }}>
+                          {sc.description.slice(0, 100)}
+                          {sc.description.length > 100 ? "…" : ""}
+                        </span>
+                      )}
+                    </Link>
+                  ))}
+                </div>
+              </section>
             )}
 
-            {legacyClaims.length > 0 && (
-              <div
+            {/* Founders & Corporate Ownership Timeline */}
+            <section
+              style={{
+                background: "#FFFFFF",
+                border: `1px solid ${ORIGIN_COLORS.border}`,
+                borderRadius: 18,
+                padding: 24,
+                display: "grid",
+                gap: 18,
+              }}
+            >
+              <div>
+                <h2 style={{ fontFamily: "var(--font-display), serif", fontSize: 22, margin: "0 0 8px" }}>
+                  Who founded {brand.name}?
+                </h2>
+                {founders.length > 0 ? (
+                  <p style={{ margin: 0, fontSize: 14.5, lineHeight: 1.6, color: ORIGIN_COLORS.t80 }}>
+                    Verified primary sources credit <strong>{foundersDisplay}</strong> with founding {brand.name}
+                    {yearFieldVerified && brand.founded_year ? ` (${brand.founded_year})` : ""}. Later trademark
+                    applicants or regional distributors are recorded separately and are not treated as historical founders.
+                  </p>
+                ) : (
+                  <p style={{ margin: 0, fontSize: 14, color: ORIGIN_COLORS.t60 }}>
+                    Founder records are currently marked <strong>Unknown / Not yet verified</strong> pending primary incorporation or archival corroboration.
+                  </p>
+                )}
+              </div>
+
+              <div style={{ paddingTop: 16, borderTop: `1px solid ${ORIGIN_COLORS.border}` }}>
+                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", flexWrap: "wrap", gap: 8, marginBottom: 10 }}>
+                  <h2 style={{ fontFamily: "var(--font-display), serif", fontSize: 22, margin: 0 }}>
+                    Who owns {brand.name}? Corporate ownership & timeline
+                  </h2>
+                  <Link href="/diffr/brand-origin/ownership-changes" style={{ fontSize: 13, color: ORIGIN_COLORS.blue, fontWeight: 600 }}>
+                    Ownership Database →
+                  </Link>
+                </div>
+                {ownership.length === 0 ? (
+                  <p style={{ margin: 0, fontSize: 14, color: ORIGIN_COLORS.t60 }}>
+                    No verified legal-entity ownership timeline has been attached to {brand.name} yet.
+                  </p>
+                ) : (
+                  <div style={{ display: "grid", gap: 10 }}>
+                    {ownership.map((o) => {
+                      const src = o.source_id ? evidenceMap.get(o.source_id) : null;
+                      return (
+                        <div
+                          key={o.id}
+                          style={{
+                            background: ORIGIN_COLORS.card,
+                            border: `1px solid ${ORIGIN_COLORS.border}`,
+                            borderRadius: 12,
+                            padding: 16,
+                            display: "grid",
+                            gap: 6,
+                          }}
+                        >
+                          <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 8 }}>
+                            <strong>
+                              {o.legal_entity_name}
+                              {o.registration_country ? ` (${formatCountryCode(o.registration_country)})` : ""}
+                            </strong>
+                            <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: 12, color: ORIGIN_COLORS.t60 }}>
+                              {o.valid_from ?? "Historical"} → {o.is_current ? "Present" : o.valid_to ?? "Historical"}
+                            </span>
+                          </div>
+                          {(o.ultimate_parent_name || o.ultimate_control_country) && (
+                            <div style={{ fontSize: 13.5, color: ORIGIN_COLORS.t80 }}>
+                              Ultimate parent / control:{" "}
+                              <strong>{o.ultimate_parent_name ?? "Disclosed parent"}</strong>
+                              {o.ultimate_control_country
+                                ? ` · ${formatCountryCode(o.ultimate_control_country)}`
+                                : ""}
+                              {o.ownership_share != null ? ` (${o.ownership_share}% share)` : ""}
+                            </div>
+                          )}
+                          {o.acquisition_event_summary && (
+                            <div style={{ fontSize: 13, color: ORIGIN_COLORS.t60 }}>{o.acquisition_event_summary}</div>
+                          )}
+                          {src?.url && (
+                            <div style={{ fontSize: 12.5 }}>
+                              Source:{" "}
+                              <TrackedSourceLink href={src.url} brandSlug={brand.slug} sourceId={src.id}>
+                                {src.publisher} — {src.title}
+                              </TrackedSourceLink>
+                            </div>
+                          )}
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
+            </section>
+
+            {/* Manufacturing & Trademarks: Full cards when populated, compact collapsible when sparse */}
+            {(manufacturing.length > 0 || trademarks.length > 0) ? (
+              <div style={{ display: "grid", gap: 24 }}>
+                {manufacturing.length > 0 && (
+                  <section
+                    style={{
+                      background: "#FFFFFF",
+                      border: `1px solid ${ORIGIN_COLORS.border}`,
+                      borderRadius: 18,
+                      padding: 24,
+                    }}
+                  >
+                    <h2 style={{ fontFamily: "var(--font-display), serif", fontSize: 22, margin: "0 0 8px" }}>
+                      Where are {brand.name} products made?
+                    </h2>
+                    <p style={{ margin: "0 0 14px", fontSize: 13.5, color: ORIGIN_COLORS.t60 }}>
+                      Manufacturing origin is recorded at the individual product line or batch level rather than assumed across an entire catalog.
+                    </p>
+                    <div style={{ display: "grid", gap: 10 }}>
+                      {manufacturing.map((m) => {
+                        const src = m.source_id ? evidenceMap.get(m.source_id) : null;
+                        return (
+                          <div
+                            key={m.id}
+                            style={{
+                              background: ORIGIN_COLORS.card,
+                              border: `1px solid ${ORIGIN_COLORS.border}`,
+                              borderRadius: 12,
+                              padding: "12px 16px",
+                              display: "flex",
+                              justifyContent: "space-between",
+                              flexWrap: "wrap",
+                              gap: 10,
+                              fontSize: 14,
+                            }}
+                          >
+                            <div>
+                              <strong>{m.product_line_name || m.sku_or_batch_label || `Product Line #${m.product_line_id}`}</strong>
+                              {m.sku_or_batch_label && m.product_line_name ? ` (${m.sku_or_batch_label})` : ""} —{" "}
+                              <span>Manufactured in {formatCountryCode(m.country_code)}</span>
+                              {m.factory_name ? ` · ${m.factory_name}` : ""}
+                            </div>
+                            <div style={{ fontSize: 12.5, color: ORIGIN_COLORS.t60 }}>
+                              {src?.url ? (
+                                <TrackedSourceLink href={src.url} brandSlug={brand.slug} sourceId={src.id}>
+                                  {src.publisher}
+                                </TrackedSourceLink>
+                              ) : (
+                                src?.publisher || ""
+                              )}
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </section>
+                )}
+
+                {trademarks.length > 0 && (
+                  <section
+                    style={{
+                      background: "#FFFFFF",
+                      border: `1px solid ${ORIGIN_COLORS.border}`,
+                      borderRadius: 18,
+                      padding: 24,
+                    }}
+                  >
+                    <h2 style={{ fontFamily: "var(--font-display), serif", fontSize: 22, margin: "0 0 8px" }}>
+                      Trademark registrations vs. brand origin
+                    </h2>
+                    <p style={{ margin: "0 0 14px", fontSize: 13.5, color: ORIGIN_COLORS.t60 }}>
+                      Trademarks are territorial rights and do not by themselves prove where a brand was founded.
+                    </p>
+                    <div style={{ overflowX: "auto", borderRadius: 12, border: `1px solid ${ORIGIN_COLORS.border}` }}>
+                      <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 13, textAlign: "left" }}>
+                        <thead>
+                          <tr style={{ borderBottom: `1px solid ${ORIGIN_COLORS.border}`, background: ORIGIN_COLORS.card }}>
+                            <th style={{ padding: "10px 12px" }}>Jurisdiction</th>
+                            <th style={{ padding: "10px 12px" }}>Reg. No.</th>
+                            <th style={{ padding: "10px 12px" }}>Applicant / Holder</th>
+                            <th style={{ padding: "10px 12px" }}>Date</th>
+                            <th style={{ padding: "10px 12px" }}>Status</th>
+                            <th style={{ padding: "10px 12px" }}>Source</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {trademarks.map((tm) => {
+                            const src = tm.source_id ? evidenceMap.get(tm.source_id) : null;
+                            return (
+                              <tr key={tm.id} style={{ borderBottom: `1px solid ${ORIGIN_COLORS.border}` }}>
+                                <td style={{ padding: "10px 12px", fontWeight: 600 }}>{tm.jurisdiction}</td>
+                                <td style={{ padding: "10px 12px", fontFamily: "var(--font-mono), monospace" }}>
+                                  {tm.registration_no}
+                                </td>
+                                <td style={{ padding: "10px 12px" }}>
+                                  {[tm.applicant_name, tm.holder_name && tm.holder_name !== tm.applicant_name ? `→ ${tm.holder_name}` : null]
+                                    .filter(Boolean)
+                                    .join(" ") || "—"}
+                                </td>
+                                <td style={{ padding: "10px 12px", fontFamily: "var(--font-mono), monospace" }}>
+                                  {tm.filing_date || tm.registration_date || "—"}
+                                </td>
+                                <td style={{ padding: "10px 12px" }}>{tm.status || "—"}</td>
+                                <td style={{ padding: "10px 12px" }}>
+                                  {src?.url ? (
+                                    <TrackedSourceLink href={src.url} brandSlug={brand.slug} sourceId={src.id}>
+                                      {src.publisher}
+                                    </TrackedSourceLink>
+                                  ) : (
+                                    src?.publisher || "—"
+                                  )}
+                                </td>
+                              </tr>
+                            );
+                          })}
+                        </tbody>
+                      </table>
+                    </div>
+                  </section>
+                )}
+              </div>
+            ) : null}
+
+            {/* De-emphasized collapsed block when manufacturing or trademarks are empty */}
+            {(manufacturing.length === 0 || trademarks.length === 0) && (
+              <details
                 style={{
                   background: ORIGIN_COLORS.card,
                   border: `1px solid ${ORIGIN_COLORS.border}`,
-                  borderRadius: 16,
-                  padding: 20,
-                  marginBottom: 14,
+                  borderRadius: 14,
+                  padding: "14px 18px",
+                  fontSize: 13.5,
+                  color: ORIGIN_COLORS.t60,
                 }}
               >
-                <div style={{ fontSize: 13, fontWeight: 700, marginBottom: 8, color: ORIGIN_COLORS.t60 }}>
-                  Historical Catalog Claims (pre-audit legacy metadata)
+                <summary style={{ cursor: "pointer", fontWeight: 600, color: ORIGIN_COLORS.t80 }}>
+                  Additional records ({manufacturing.length === 0 ? "Manufacturing" : ""}
+                  {manufacturing.length === 0 && trademarks.length === 0 ? " & " : ""}
+                  {trademarks.length === 0 ? "Trademark filings" : ""} — pending verification)
+                </summary>
+                <div style={{ marginTop: 10, display: "grid", gap: 8, lineHeight: 1.55 }}>
+                  {manufacturing.length === 0 && (
+                    <p style={{ margin: 0 }}>
+                      <strong>Manufacturing:</strong> No SKU-specific manufacturing disclosures are currently recorded for {brand.name}.
+                    </p>
+                  )}
+                  {trademarks.length === 0 && (
+                    <p style={{ margin: 0 }}>
+                      <strong>Trademarks:</strong> No specific trademark registration records have been linked for {brand.name} yet.
+                    </p>
+                  )}
                 </div>
-                <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 6, fontSize: 13.5, color: ORIGIN_COLORS.t60 }}>
-                  {legacyClaims.map((c) => (
-                    <li key={c.id}>
-                      {c.claim_text}
-                      {c.supersession_reason ? ` — Superseded: ${c.supersession_reason}` : ""}
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              </details>
             )}
 
-            {changes.length > 0 && (
-              <div
+            {/* Explicit Separation: Brand Self-Statements vs Legacy Claims vs Public Corrections */}
+            {(brandClaimsSelf.length > 0 || legacyClaims.length > 0 || changes.length > 0) && (
+              <section
                 style={{
                   background: "#FFFFFF",
                   border: `1px solid ${ORIGIN_COLORS.border}`,
-                  borderRadius: 16,
-                  padding: 20,
+                  borderRadius: 18,
+                  padding: 24,
+                  display: "grid",
+                  gap: 14,
                 }}
               >
-                <div style={{ fontSize: 13, fontWeight: 700, marginBottom: 10, color: ORIGIN_COLORS.t80 }}>
-                  Public Corrections Log
-                </div>
-                <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8, fontSize: 13.5 }}>
-                  {changes.map((chg) => (
-                    <li key={chg.id}>
-                      <strong>{new Date(chg.changed_at).toISOString().slice(0, 10)}</strong> ·{" "}
-                      <code>{chg.field_key}</code>: {JSON.stringify(chg.old_value)} → {JSON.stringify(chg.new_value)} —{" "}
-                      {chg.public_note || chg.reason}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            )}
-          </section>
-        )}
+                <h2 style={{ fontFamily: "var(--font-display), serif", fontSize: 22, margin: 0 }}>
+                  Self-statements, historical claims & corrections
+                </h2>
 
-        {/* Official Links, Related Diffr Scenes & App CTA */}
-        <section style={{ marginBottom: 42 }}>
-          <h2 style={{ fontFamily: "var(--font-display), serif", fontSize: 26, margin: "0 0 14px" }}>
-            Official links & Related Diffr Scenes
-          </h2>
-          <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginBottom: 22 }}>
-            {brand.website_url?.startsWith("http") && (
-              <TrackedSourceLink href={brand.website_url} brandSlug={brand.slug}>
-                Official Website ({new URL(brand.website_url).hostname})
-              </TrackedSourceLink>
-            )}
-            {brand.ig_handle && (
-              <TrackedSourceLink
-                href={`https://www.instagram.com/${brand.ig_handle.replace(/^@/, "")}`}
-                brandSlug={brand.slug}
-              >
-                Instagram (@{brand.ig_handle.replace(/^@/, "")})
-              </TrackedSourceLink>
-            )}
-            {brand.x_handle && (
-              <TrackedSourceLink
-                href={`https://x.com/${brand.x_handle.replace(/^@/, "")}`}
-                brandSlug={brand.slug}
-              >
-                X (@{brand.x_handle.replace(/^@/, "")})
-              </TrackedSourceLink>
-            )}
-          </div>
-
-          {relatedScenes.length > 0 && (
-            <div style={{ marginBottom: 24 }}>
-              <h3 style={{ fontSize: 17, margin: "0 0 10px", fontFamily: "var(--font-display), serif" }}>
-                Related Diffr Scenes featuring {brand.name}
-              </h3>
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(250px, 1fr))", gap: 12 }}>
-                {relatedScenes.map((sc) => (
-                  <Link
-                    key={sc.presetId}
-                    href={`/diffr/start/${sc.slug}`}
+                {brandClaimsSelf.length > 0 && (
+                  <div
                     style={{
-                      background: "#FFFFFF",
+                      background: ORIGIN_COLORS.card,
                       border: `1px solid ${ORIGIN_COLORS.border}`,
                       borderRadius: 12,
                       padding: 16,
-                      textDecoration: "none",
-                      color: ORIGIN_COLORS.text,
-                      display: "grid",
-                      gap: 4,
                     }}
                   >
-                    <strong style={{ fontSize: 15 }}>{sc.name}</strong>
-                    {sc.description && (
-                      <span style={{ fontSize: 13, color: ORIGIN_COLORS.t60 }}>
-                        {sc.description.slice(0, 110)}
-                        {sc.description.length > 110 ? "…" : ""}
-                      </span>
-                    )}
-                  </Link>
-                ))}
+                    <div style={{ fontSize: 12.5, fontWeight: 700, marginBottom: 8, color: ORIGIN_COLORS.amberText }}>
+                      Brand Self-Statements & Marketing Claims (distinct from verified facts)
+                    </div>
+                    <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8, fontSize: 13.5, color: ORIGIN_COLORS.t80 }}>
+                      {brandClaimsSelf.map((c) => {
+                        const src = c.source_id ? evidenceMap.get(c.source_id) : null;
+                        return (
+                          <li key={c.id}>
+                            <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: 11.5, color: ORIGIN_COLORS.t60 }}>
+                              [{c.claim_type} · {c.claimed_by}]
+                            </span>{" "}
+                            {c.claim_text}
+                            {c.supersession_reason && (
+                              <span style={{ fontSize: 12, color: ORIGIN_COLORS.disputeText }}>
+                                {" "}
+                                (Note: {c.supersession_reason})
+                              </span>
+                            )}
+                            {src?.url && (
+                              <>
+                                {" "}
+                                (
+                                <TrackedSourceLink href={src.url} brandSlug={brand.slug} sourceId={src.id}>
+                                  source
+                                </TrackedSourceLink>
+                                )
+                              </>
+                            )}
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </div>
+                )}
+
+                {legacyClaims.length > 0 && (
+                  <details
+                    style={{
+                      background: ORIGIN_COLORS.card,
+                      border: `1px solid ${ORIGIN_COLORS.border}`,
+                      borderRadius: 12,
+                      padding: "12px 16px",
+                    }}
+                  >
+                    <summary style={{ cursor: "pointer", fontSize: 13, fontWeight: 600, color: ORIGIN_COLORS.t60 }}>
+                      Historical Catalog Claims ({legacyClaims.length} pre-audit legacy metadata)
+                    </summary>
+                    <ul style={{ margin: "10px 0 0", paddingLeft: 18, display: "grid", gap: 6, fontSize: 13, color: ORIGIN_COLORS.t60 }}>
+                      {legacyClaims.map((c) => (
+                        <li key={c.id}>
+                          {c.claim_text}
+                          {c.supersession_reason ? ` — Superseded: ${c.supersession_reason}` : ""}
+                        </li>
+                      ))}
+                    </ul>
+                  </details>
+                )}
+
+                {changes.length > 0 && (
+                  <div
+                    style={{
+                      background: ORIGIN_COLORS.card,
+                      border: `1px solid ${ORIGIN_COLORS.border}`,
+                      borderRadius: 12,
+                      padding: 16,
+                    }}
+                  >
+                    <div style={{ fontSize: 12.5, fontWeight: 700, marginBottom: 8, color: ORIGIN_COLORS.t80 }}>
+                      Public Corrections Log
+                    </div>
+                    <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8, fontSize: 13 }}>
+                      {changes.map((chg) => (
+                        <li key={chg.id}>
+                          <strong>{new Date(chg.changed_at).toISOString().slice(0, 10)}</strong> ·{" "}
+                          <code>{chg.field_key}</code>: {JSON.stringify(chg.old_value)} → {JSON.stringify(chg.new_value)} —{" "}
+                          {chg.public_note || chg.reason}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+              </section>
+            )}
+
+            <section id="report-correction">
+              <ReportCorrectionForm
+                brandId={brand.id}
+                brandSlug={brand.slug}
+                brandName={brand.name}
+              />
+            </section>
+          </div>
+
+          {/* RIGHT SIDEBAR: Sticky Brand Origin Facts Dossier + Official Links + App CTA */}
+          <aside className="lg:sticky lg:top-24" style={{ display: "grid", gap: 20 }}>
+            <section
+              aria-labelledby="origin-facts-heading"
+              style={{
+                background: "#FFFFFF",
+                border: `1px solid ${ORIGIN_COLORS.border}`,
+                borderRadius: 18,
+                padding: 20,
+              }}
+            >
+              <div
+                style={{
+                  display: "flex",
+                  justifyContent: "space-between",
+                  alignItems: "baseline",
+                  gap: 8,
+                  marginBottom: 12,
+                  paddingBottom: 10,
+                  borderBottom: `1px solid ${ORIGIN_COLORS.border}`,
+                }}
+              >
+                <h2
+                  id="origin-facts-heading"
+                  style={{ fontFamily: "var(--font-display), serif", fontSize: 20, margin: 0 }}
+                >
+                  Brand Origin Facts
+                </h2>
+                <Link
+                  href="/diffr/brand-origin/methodology"
+                  style={{ fontSize: 11.5, color: ORIGIN_COLORS.blue, textDecoration: "underline" }}
+                >
+                  Methodology
+                </Link>
               </div>
-            </div>
-          )}
 
-          <TrackedAppStoreOriginCta brandSlug={brand.slug} />
-        </section>
+              <dl style={{ margin: 0, display: "grid", gap: 0 }}>
+                {factsRows.map((row) => (
+                  <div
+                    key={row.label}
+                    style={{
+                      padding: "11px 0",
+                      borderBottom: `1px solid ${ORIGIN_COLORS.border}`,
+                    }}
+                  >
+                    <dt style={{ fontWeight: 700, fontSize: 12, textTransform: "uppercase", letterSpacing: "0.03em", color: ORIGIN_COLORS.t60, marginBottom: 3 }}>
+                      {row.label}
+                    </dt>
+                    <dd style={{ margin: 0, fontSize: 14, color: ORIGIN_COLORS.text }}>
+                      <div>{row.value}</div>
+                      <EvidenceDrawer
+                        brandSlug={brand.slug}
+                        sources={row.sources}
+                        assertions={row.assertions}
+                      />
+                    </dd>
+                  </div>
+                ))}
 
-        <section id="report-correction">
-          <ReportCorrectionForm
-            brandId={brand.id}
-            brandSlug={brand.slug}
-            brandName={brand.name}
-          />
-        </section>
+                <div style={{ paddingTop: 12 }}>
+                  <dt style={{ fontWeight: 700, fontSize: 12, textTransform: "uppercase", letterSpacing: "0.03em", color: ORIGIN_COLORS.t60, marginBottom: 4 }}>
+                    Last reviewed
+                  </dt>
+                  <dd style={{ margin: 0, fontSize: 13, fontFamily: "var(--font-mono), monospace", color: ORIGIN_COLORS.t80 }}>
+                    {audit?.reviewed_at
+                      ? new Date(audit.reviewed_at).toISOString().slice(0, 10)
+                      : "Not yet reviewed"}
+                    {audit?.next_review_at
+                      ? ` · Next: ${new Date(audit.next_review_at).toISOString().slice(0, 10)}`
+                      : ""}
+                  </dd>
+                </div>
+              </dl>
+            </section>
+
+            {/* Official Links & App CTA */}
+            <section
+              style={{
+                background: "#FFFFFF",
+                border: `1px solid ${ORIGIN_COLORS.border}`,
+                borderRadius: 18,
+                padding: 20,
+                display: "grid",
+                gap: 14,
+              }}
+            >
+              <h2 style={{ fontFamily: "var(--font-display), serif", fontSize: 19, margin: 0 }}>
+                Official links
+              </h2>
+              <div style={{ display: "flex", gap: 10, flexWrap: "wrap", fontSize: 13.5 }}>
+                {brand.website_url?.startsWith("http") && (
+                  <TrackedSourceLink href={brand.website_url} brandSlug={brand.slug}>
+                    Official Website ({new URL(brand.website_url).hostname})
+                  </TrackedSourceLink>
+                )}
+                {brand.ig_handle && (
+                  <TrackedSourceLink
+                    href={`https://www.instagram.com/${brand.ig_handle.replace(/^@/, "")}`}
+                    brandSlug={brand.slug}
+                  >
+                    Instagram (@{brand.ig_handle.replace(/^@/, "")})
+                  </TrackedSourceLink>
+                )}
+                {brand.x_handle && (
+                  <TrackedSourceLink
+                    href={`https://x.com/${brand.x_handle.replace(/^@/, "")}`}
+                    brandSlug={brand.slug}
+                  >
+                    X (@{brand.x_handle.replace(/^@/, "")})
+                  </TrackedSourceLink>
+                )}
+                {!brand.website_url?.startsWith("http") && !brand.ig_handle && !brand.x_handle && (
+                  <span style={{ fontSize: 13, color: ORIGIN_COLORS.t60 }}>No official links attached yet.</span>
+                )}
+              </div>
+
+              <div style={{ paddingTop: 10, borderTop: `1px solid ${ORIGIN_COLORS.border}` }}>
+                <TrackedAppStoreOriginCta brandSlug={brand.slug} />
+              </div>
+            </section>
+          </aside>
+        </div>
       </div>
     </main>
   );
