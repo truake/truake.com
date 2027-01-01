@@ -824,9 +824,10 @@ export async function getGuideBySlug(urlSlug: string): Promise<DomainGuide | nul
   const dbSlug = urlSlug.replace(/-/g, "_");
   const res = await fetch(
     `${SUPABASE_URL}/rest/v1/domain_guides?domain_slug=eq.${dbSlug}&select=*&limit=1`,
-    { headers, next: { revalidate: 3600 } }
+    { headers, next: { revalidate: 3600 }, signal: AbortSignal.timeout(5000) }
   );
-  if (!res.ok) return null;
+  // Throw on transient DB/network errors so ISR keeps serving stale cache instead of caching a false 404.
+  if (!res.ok) throw new Error(`Failed to fetch guide ${dbSlug}: ${res.status}`);
   const rows: DomainGuide[] = await res.json();
   return rows[0] ?? null;
 }

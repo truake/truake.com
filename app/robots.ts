@@ -25,7 +25,6 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/diffr/blog/*/og"],
       },
     ],
     sitemap: "https://truake.com/sitemap.xml",

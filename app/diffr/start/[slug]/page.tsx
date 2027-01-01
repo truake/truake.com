@@ -30,6 +30,8 @@ function shareImagesForBlogTwin(blogSlug: string | undefined, alt: string) {
 /** Blog twin scenes share kit HTML with /diffr/blog/* — noindex the funnel URL. */
 const BLOG_TWIN_ROBOTS: Metadata["robots"] = { index: false, follow: true };
 
+export const revalidate = 3600;
+
 // ── Static generation ─────────────────────────────────────────
 export async function generateStaticParams() {
   const guides = await getAllGuides();
