@@ -644,156 +644,149 @@ export default async function BrandOriginDetailPage({
           style={{
             background: "#FFFFFF",
             border: `1px solid ${ORIGIN_COLORS.border}`,
-            borderRadius: 20,
-            padding: "24px 26px",
+            borderRadius: 22,
+            padding: "26px",
             marginBottom: 28,
             boxShadow: "0 2px 12px rgba(42,38,32,0.03)",
           }}
         >
-          <header
-            style={{
-              display: "flex",
-              gap: 20,
-              alignItems: "center",
-              flexWrap: "wrap",
-              marginBottom: 20,
-            }}
-          >
+          <div className={brand.supabase_logo_url ? "grid grid-cols-1 lg:grid-cols-[512px_minmax(0,1fr)] gap-7 items-center" : ""}>
             {brand.supabase_logo_url && (
               <div
+                className="w-full max-w-[512px] aspect-square mx-auto lg:mx-0"
                 style={{
-                  width: 120,
-                  height: 120,
-                  borderRadius: 22,
+                  borderRadius: 24,
                   background: ORIGIN_COLORS.card,
                   border: `1px solid ${ORIGIN_COLORS.border}`,
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",
-                  padding: 14,
-                  flexShrink: 0,
+                  padding: 28,
                 }}
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={brand.supabase_logo_url}
                   alt={`${brand.name} logo`}
-                  width={92}
-                  height={92}
+                  width={456}
+                  height={456}
                   style={{ width: "100%", height: "100%", objectFit: "contain" }}
                 />
               </div>
             )}
-            <div style={{ flex: "1 1 320px" }}>
-              <div style={{ display: "flex", gap: 10, alignItems: "center", flexWrap: "wrap", marginBottom: 8 }}>
-                <StatusBadge status={overallStatus} />
-                <ConfidencePill confidence={audit?.confidence ?? "unknown"} />
-                {brand.diffr_primary_category && industrySlug && (
-                  <Link
-                    href={`/diffr/brand-origin/industries/${industrySlug}`}
-                    style={{ fontSize: 12, fontFamily: "var(--font-mono), monospace", color: ORIGIN_COLORS.blue }}
-                  >
-                    · {brand.diffr_primary_category}
-                  </Link>
+
+            <div style={{ display: "grid", gap: 18, minWidth: 0 }}>
+              <header>
+                <div style={{ display: "flex", gap: 10, alignItems: "center", flexWrap: "wrap", marginBottom: 10 }}>
+                  <StatusBadge status={overallStatus} />
+                  <ConfidencePill confidence={audit?.confidence ?? "unknown"} />
+                  {brand.diffr_primary_category && industrySlug && (
+                    <Link
+                      href={`/diffr/brand-origin/industries/${industrySlug}`}
+                      style={{ fontSize: 12, fontFamily: "var(--font-mono), monospace", color: ORIGIN_COLORS.blue }}
+                    >
+                      · {brand.diffr_primary_category}
+                    </Link>
+                  )}
+                </div>
+                <h1
+                  style={{
+                    fontFamily: "var(--font-display), serif",
+                    fontSize: "clamp(28px, 4vw, 42px)",
+                    lineHeight: 1.12,
+                    margin: 0,
+                  }}
+                >
+                  {brand.name} — Brand Origin & History
+                </h1>
+                {brand.canonical_entity_name && (
+                  <div style={{ fontSize: 13.5, color: ORIGIN_COLORS.t60, marginTop: 6 }}>
+                    Canonical legal entity: <strong>{brand.canonical_entity_name}</strong>
+                  </div>
                 )}
+              </header>
+
+              {/* At-a-Glance Verdict Strip */}
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div
+                  style={{
+                    background: ORIGIN_COLORS.card,
+                    border: `1px solid ${ORIGIN_COLORS.border}`,
+                    borderRadius: 12,
+                    padding: "12px 14px",
+                  }}
+                >
+                  <div style={{ fontSize: 11, fontFamily: "var(--font-mono), monospace", textTransform: "uppercase", color: ORIGIN_COLORS.t60, marginBottom: 4 }}>
+                    Founding Origin
+                  </div>
+                  <div style={{ fontSize: 15, fontWeight: 700, color: ORIGIN_COLORS.text }}>
+                    {foundedLocationDisplay}
+                  </div>
+                  {yearFieldVerified && brand.founded_year && (
+                    <div style={{ fontSize: 12, color: ORIGIN_COLORS.t60, marginTop: 2 }}>
+                      Est. {brand.founded_year}
+                    </div>
+                  )}
+                </div>
+
+                <div
+                  style={{
+                    background: ORIGIN_COLORS.card,
+                    border: `1px solid ${ORIGIN_COLORS.border}`,
+                    borderRadius: 12,
+                    padding: "12px 14px",
+                  }}
+                >
+                  <div style={{ fontSize: 11, fontFamily: "var(--font-mono), monospace", textTransform: "uppercase", color: ORIGIN_COLORS.t60, marginBottom: 4 }}>
+                    Ultimate Control
+                  </div>
+                  <div style={{ fontSize: 15, fontWeight: 700, color: ORIGIN_COLORS.text }}>
+                    {ultimateControlDisplay}
+                  </div>
+                  {currentOwnerDisplay && currentOwnerDisplay !== ultimateControlDisplay && (
+                    <div style={{ fontSize: 12, color: ORIGIN_COLORS.t60, marginTop: 2 }}>
+                      Owner: {currentOwnerDisplay}
+                    </div>
+                  )}
+                </div>
+
+                <div
+                  style={{
+                    background: ORIGIN_COLORS.card,
+                    border: `1px solid ${ORIGIN_COLORS.border}`,
+                    borderRadius: 12,
+                    padding: "12px 14px",
+                  }}
+                >
+                  <div style={{ fontSize: 11, fontFamily: "var(--font-mono), monospace", textTransform: "uppercase", color: ORIGIN_COLORS.t60, marginBottom: 4 }}>
+                    Editorial Audit
+                  </div>
+                  <div style={{ fontSize: 15, fontWeight: 700, color: ORIGIN_COLORS.text }}>
+                    {overallStatus}
+                  </div>
+                  <div style={{ fontSize: 12, fontFamily: "var(--font-mono), monospace", color: ORIGIN_COLORS.t60, marginTop: 2 }}>
+                    {audit?.reviewed_at ? `Reviewed ${new Date(audit.reviewed_at).toISOString().slice(0, 10)}` : "Pending review"}
+                  </div>
+                </div>
               </div>
-              <h1
-                style={{
-                  fontFamily: "var(--font-display), serif",
-                  fontSize: "clamp(28px, 4vw, 42px)",
-                  lineHeight: 1.12,
-                  margin: 0,
-                }}
-              >
-                {brand.name} — Brand Origin & History
-              </h1>
-              {brand.canonical_entity_name && (
-                <div style={{ fontSize: 13.5, color: ORIGIN_COLORS.t60, marginTop: 6 }}>
-                  Canonical legal entity: <strong>{brand.canonical_entity_name}</strong>
+
+              {audit?.public_summary && (
+                <div
+                  style={{
+                    background: ORIGIN_COLORS.bg,
+                    borderLeft: `4px solid ${ORIGIN_COLORS.blue}`,
+                    borderRadius: 10,
+                    padding: "14px 18px",
+                    fontSize: 15,
+                    lineHeight: 1.6,
+                    color: ORIGIN_COLORS.t80,
+                  }}
+                >
+                  {audit.public_summary}
                 </div>
               )}
-            </div>
-          </header>
-
-          {/* At-a-Glance Verdict Strip */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3" style={{ marginBottom: audit?.public_summary ? 18 : 0 }}>
-            <div
-              style={{
-                background: ORIGIN_COLORS.card,
-                border: `1px solid ${ORIGIN_COLORS.border}`,
-                borderRadius: 12,
-                padding: "12px 14px",
-              }}
-            >
-              <div style={{ fontSize: 11, fontFamily: "var(--font-mono), monospace", textTransform: "uppercase", color: ORIGIN_COLORS.t60, marginBottom: 4 }}>
-                Founding Origin
-              </div>
-              <div style={{ fontSize: 15, fontWeight: 700, color: ORIGIN_COLORS.text }}>
-                {foundedLocationDisplay}
-              </div>
-              {yearFieldVerified && brand.founded_year && (
-                <div style={{ fontSize: 12, color: ORIGIN_COLORS.t60, marginTop: 2 }}>
-                  Est. {brand.founded_year}
-                </div>
-              )}
-            </div>
-
-            <div
-              style={{
-                background: ORIGIN_COLORS.card,
-                border: `1px solid ${ORIGIN_COLORS.border}`,
-                borderRadius: 12,
-                padding: "12px 14px",
-              }}
-            >
-              <div style={{ fontSize: 11, fontFamily: "var(--font-mono), monospace", textTransform: "uppercase", color: ORIGIN_COLORS.t60, marginBottom: 4 }}>
-                Ultimate Control
-              </div>
-              <div style={{ fontSize: 15, fontWeight: 700, color: ORIGIN_COLORS.text }}>
-                {ultimateControlDisplay}
-              </div>
-              {currentOwnerDisplay && currentOwnerDisplay !== ultimateControlDisplay && (
-                <div style={{ fontSize: 12, color: ORIGIN_COLORS.t60, marginTop: 2 }}>
-                  Owner: {currentOwnerDisplay}
-                </div>
-              )}
-            </div>
-
-            <div
-              style={{
-                background: ORIGIN_COLORS.card,
-                border: `1px solid ${ORIGIN_COLORS.border}`,
-                borderRadius: 12,
-                padding: "12px 14px",
-              }}
-            >
-              <div style={{ fontSize: 11, fontFamily: "var(--font-mono), monospace", textTransform: "uppercase", color: ORIGIN_COLORS.t60, marginBottom: 4 }}>
-                Editorial Audit
-              </div>
-              <div style={{ fontSize: 15, fontWeight: 700, color: ORIGIN_COLORS.text }}>
-                {overallStatus}
-              </div>
-              <div style={{ fontSize: 12, fontFamily: "var(--font-mono), monospace", color: ORIGIN_COLORS.t60, marginTop: 2 }}>
-                {audit?.reviewed_at ? `Reviewed ${new Date(audit.reviewed_at).toISOString().slice(0, 10)}` : "Pending review"}
-              </div>
             </div>
           </div>
-
-          {audit?.public_summary && (
-            <div
-              style={{
-                background: ORIGIN_COLORS.bg,
-                borderLeft: `4px solid ${ORIGIN_COLORS.blue}`,
-                borderRadius: 10,
-                padding: "14px 18px",
-                fontSize: 15,
-                lineHeight: 1.6,
-                color: ORIGIN_COLORS.t80,
-              }}
-            >
-              {audit.public_summary}
-            </div>
-          )}
         </section>
 
         {/* Entity Disambiguation Notice (e.g. Volvo Cars vs Volvo Group) */}
