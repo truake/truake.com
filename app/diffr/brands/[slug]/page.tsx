@@ -650,26 +650,26 @@ export default async function BrandOriginDetailPage({
             boxShadow: "0 2px 12px rgba(42,38,32,0.03)",
           }}
         >
-          <div className={brand.supabase_logo_url ? "grid grid-cols-1 lg:grid-cols-[512px_minmax(0,1fr)] gap-7 items-center" : ""}>
+          <div className={brand.supabase_logo_url ? "grid grid-cols-1 lg:grid-cols-[256px_minmax(0,1fr)] gap-7 items-center" : ""}>
             {brand.supabase_logo_url && (
               <div
-                className="w-full max-w-[512px] aspect-square mx-auto lg:mx-0"
+                className="w-full max-w-[256px] aspect-square mx-auto lg:mx-0"
                 style={{
-                  borderRadius: 24,
+                  borderRadius: 20,
                   background: ORIGIN_COLORS.card,
                   border: `1px solid ${ORIGIN_COLORS.border}`,
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",
-                  padding: 28,
+                  padding: 20,
                 }}
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={brand.supabase_logo_url}
                   alt={`${brand.name} logo`}
-                  width={456}
-                  height={456}
+                  width={216}
+                  height={216}
                   style={{ width: "100%", height: "100%", objectFit: "contain" }}
                 />
               </div>
