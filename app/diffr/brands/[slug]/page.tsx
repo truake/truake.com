@@ -662,15 +662,15 @@ export default async function BrandOriginDetailPage({
             {brand.supabase_logo_url && (
               <div
                 style={{
-                  width: 84,
-                  height: 84,
-                  borderRadius: 18,
+                  width: 120,
+                  height: 120,
+                  borderRadius: 22,
                   background: ORIGIN_COLORS.card,
                   border: `1px solid ${ORIGIN_COLORS.border}`,
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",
-                  padding: 12,
+                  padding: 14,
                   flexShrink: 0,
                 }}
               >
@@ -678,9 +678,9 @@ export default async function BrandOriginDetailPage({
                 <img
                   src={brand.supabase_logo_url}
                   alt={`${brand.name} logo`}
-                  width={60}
-                  height={60}
-                  style={{ maxWidth: "100%", maxHeight: "100%", objectFit: "contain" }}
+                  width={92}
+                  height={92}
+                  style={{ width: "100%", height: "100%", objectFit: "contain" }}
                 />
               </div>
             )}
