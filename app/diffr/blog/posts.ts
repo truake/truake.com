@@ -968,8 +968,8 @@ export const posts: BlogPost[] = [
   },
   {
     slug: 'alo-yoga-vs-lululemon-brand-guide',
-    title: 'Alo vs Lululemon (2026): Which Lasts Longer After 6 Months?',
-    description: 'Lululemon Wunder Train (Everlux) outlasts Alo Airbrush in sweat & wash tests, while Alo Airlift wins sleek Pilates compression. Full 6-month durability & sizing verdict.',
+    title: 'Alo vs Lululemon (2027): 6-Month Wash Test & Which Lasts Longer',
+    description: 'We compared Lululemon Wunder Train vs Alo Airlift & Airbrush after 6 months of sweat and washes—see which pills, which holds compression, and exact sizing.',
     date: '2026-11-16',
     readTime: '7 min read',
     tags: ['alo yoga vs lululemon', 'alo vs lululemon', 'alo airlift vs lululemon align', 'lululemon wunder train', 'athleisure', 'womens activewear', 'one brand rule'],
@@ -1250,8 +1250,8 @@ export const posts: BlogPost[] = [
   },
   {
     slug: 'vuori-vs-alo-brand-guide',
-    title: 'Vuori vs Alo (2026): Why Vuori Outlasts Alo Fleece (Pilling Test)',
-    description: 'Vuori DreamKnit resists pilling and wins travel, joggers & men’s gear; Alo Airlift wins sleek studio leggings—while Accolade fleece pills. Full 2026 fabric & fit verdict.',
+    title: 'Vuori vs Alo (2027): Pilling Test, DreamKnit Longevity & Fit Verdict',
+    description: 'Does Alo Accolade fleece really pill faster than Vuori DreamKnit? Side-by-side fabric longevity, joggers, studio leggings, and men’s sizing verdict for 2027.',
     date: '2026-11-17',
     readTime: '6 min read',
     tags: ['vuori vs alo', 'alo vs vuori', 'vuori vs alo yoga', 'athleisure', 'one brand rule'],

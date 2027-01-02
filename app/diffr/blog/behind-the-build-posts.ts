@@ -15,8 +15,8 @@ export const behindTheBuildPosts: BlogPost[] = [
   },
   {
     slug: "behind-the-build-burj-khalifa",
-    title: "Who Built the Burj Khalifa? Contractors, Owner & 6 Suppliers (2026)",
-    description: "Samsung C&T led construction with BESIX and Arabtec for owner Emaar Properties. Full list of 6 verified specialists: Otis elevators, Voltas HVAC, Empower & more.",
+    title: "Who Built the Burj Khalifa? The 6 Engineering Firms Behind It (2027)",
+    description: "It wasn't built by one firm alone—see the Korean-led joint venture, developer, and 6 verified B2B specialists (elevators, facade, cooling) behind the 828m tower.",
     date: '2026-07-08',
     readTime: '6 min read',
     tags: ["behind the build", "burj khalifa", "B2B suppliers", "verified sources", "one brand per slot"],
